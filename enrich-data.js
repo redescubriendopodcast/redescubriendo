@@ -27,7 +27,13 @@ const PHOTOS = {};
 if (fs.existsSync(FACES_DIR)) {
   for (const f of fs.readdirSync(FACES_DIR)) {
     const m = f.match(/^(.+)\.(jpg|jpeg|png|webp)$/i);
-    if (m) PHOTOS[m[1]] = 'assets/faces/' + f;
+    if (m) {
+      // Cache-busting: la versión = tamaño en bytes del archivo. Si el operador
+      // sustituye una foto, su tamaño cambia y la URL cambia sola, forzando que
+      // navegadores y CDN recarguen la nueva (no se quedan con la cacheada).
+      const size = fs.statSync(path.join(FACES_DIR, f)).size;
+      PHOTOS[m[1]] = 'assets/faces/' + f + '?v=' + size;
+    }
   }
 }
 
