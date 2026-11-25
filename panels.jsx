@@ -211,24 +211,24 @@ function DetailPanel({ node, data, onSelect, onClose, lang }) {
 // ============== SIDEBAR (search + filters + legend) ==============
 
 const CANAL_LIST = [
-  { id: 1,  name: "Corbell + Knapp",        short: "Corbell/Knapp" },
-  { id: 2,  name: "Jason Samosa",           short: "Samosa" },
-  { id: 3,  name: "Area52 / DEBRIEFED",     short: "Area52" },
-  { id: 4,  name: "UAP Gerb",               short: "UAP Gerb" },
-  { id: 5,  name: "The Sol Foundation",     short: "Sol Foundation" },
-  { id: 6,  name: "American Alchemy",       short: "Michels" },
-  { id: 7,  name: "Richard Dolan",          short: "Dolan" },
-  { id: 8,  name: "Ashton Forbes",          short: "Forbes" },
-  { id: 9,  name: "NewsNation / Coulthart", short: "NewsNation" },
-  { id: 10, name: "That UFO Podcast",       short: "That UFO" },
-  { id: 11, name: "Polarity",               short: "Polarity" },
-  { id: 12, name: "VETTED",                 short: "VETTED" },
-  { id: 13, name: "Dr. Steven Greer",       short: "Greer" },
-  { id: 14, name: "Third Eye Drops",        short: "Third Eye" },
-  { id: 15, name: "Generation Zed",         short: "Gen Zed" },
-  { id: 16, name: "The James Fox Files",    short: "James Fox" },
-  { id: 17, name: "Psicoactivo Podcast",    short: "Psicoactivo" },
-  { id: 18, name: "Safe Aerospace Podcast", short: "Safe Aero" }
+  { id: 1,  name: "Corbell + Knapp",        short: "Corbell/Knapp", node: "ch_weaponized_jeremy_corbell_george_knapp" },
+  { id: 2,  name: "Jason Samosa",           short: "Samosa",        node: "ch_jason_samosa" },
+  { id: 3,  name: "Area52 / DEBRIEFED",     short: "Area52",        node: "ch_area52" },
+  { id: 4,  name: "UAP Gerb",               short: "UAP Gerb",      node: "ch_uap_gerb" },
+  { id: 5,  name: "The Sol Foundation",     short: "Sol Foundation",node: "ch_the_sol_foundation" },
+  { id: 6,  name: "American Alchemy",       short: "Michels",       node: "ch_jesse_michels" },
+  { id: 7,  name: "Richard Dolan",          short: "Dolan",         node: "ch_richard_dolan_intelligent_disclosure" },
+  { id: 8,  name: "Ashton Forbes",          short: "Forbes",        node: "ch_ashton_forbes" },
+  { id: 9,  name: "NewsNation / Coulthart", short: "NewsNation",    node: "ch_newsnation" },
+  { id: 10, name: "That UFO Podcast",       short: "That UFO",      node: "ch_that_ufo_podcast" },
+  { id: 11, name: "Polarity",               short: "Polarity",      node: "ch_polarity" },
+  { id: 12, name: "VETTED",                 short: "VETTED",        node: "ch_vetted" },
+  { id: 13, name: "Dr. Steven Greer",       short: "Greer",         node: "ch_dr_steven_greer" },
+  { id: 14, name: "Third Eye Drops",        short: "Third Eye",     node: "ch_third_eye_drops" },
+  { id: 15, name: "Generation Zed",         short: "Gen Zed",       node: "ch_generation_zed" },
+  { id: 16, name: "The James Fox Files",    short: "James Fox",     node: "ch_the_james_fox_files" },
+  { id: 17, name: "Psicoactivo Podcast",    short: "Psicoactivo",   node: "ch_psicoactivo" },
+  { id: 18, name: "Safe Aerospace Podcast", short: "Safe Aero",     node: "ch_safe_aerospace" }
 ];
 
 function Sidebar({ data, query, setQuery, filters, setFilters, onSelect, selectedId, onThread, threadId }) {
@@ -332,8 +332,9 @@ function Sidebar({ data, query, setQuery, filters, setFilters, onSelect, selecte
         <div className="canal-list">
           {CANAL_LIST.map(c => (
             <button key={c.id}
-              className={`canal-btn ${filters.blocs[c.id] ? "on" : ""}`}
-              onClick={() => toggleBloc(c.id)}>
+              className={`canal-btn ${selectedId === c.node ? "on" : ""}`}
+              onClick={() => onSelect(c.node)}
+              title={t("filter.goToChannel")}>
               <span className="canal-num">{String(c.id).padStart(2,"0")}</span>
               <span className="canal-name">{c.name}</span>
               <span className="canal-count">{blocCounts[c.id] || 0}</span>

@@ -24,6 +24,7 @@ window.I18N = {
     "filter.types":            "Tipos",
     "filter.all":              "todos",
     "filter.channels":         "Canales / fuentes",
+    "filter.goToChannel":      "Ver el canal en la galaxia",
     "filter.threads":          "Hilos transversales",
 
     // ── Type labels (sidebar buttons) ────────────────────────
@@ -197,6 +198,7 @@ window.I18N = {
     "filter.types":            "Types",
     "filter.all":              "all",
     "filter.channels":         "Channels / sources",
+    "filter.goToChannel":      "View the channel in the galaxy",
     "filter.threads":          "Cross-cutting Threads",
 
     // ── Type labels (sidebar buttons) ────────────────────────
