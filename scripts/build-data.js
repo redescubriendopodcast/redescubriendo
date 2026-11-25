@@ -84,7 +84,20 @@ const CHANNELS = [
   { id: 'ch_dr_steven_greer',                     name: 'Dr. Steven Greer',                    corpusName: 'Dr. Steven Greer',                             bloc: 13 },
   { id: 'ch_third_eye_drops',                     name: 'Third Eye Drops · Michael Phillip',   corpusName: 'THIRD EYE DROPS with Michael Phillip',         bloc: 14 },
   { id: 'ch_generation_zed',                      name: 'Generation Zed',                      corpusName: 'Generation Zed',                               bloc: 15 },
-  { id: 'ch_the_james_fox_files',                 name: 'The James Fox Files',                 corpusName: 'The James Fox Files',                          bloc: 16 }
+  { id: 'ch_the_james_fox_files',                 name: 'The James Fox Files',                 corpusName: 'The James Fox Files',                          bloc: 16 },
+  // Canales independientes (sin vídeos del corpus): se enlazan por MANUAL_EDGES.
+  { id: 'ch_psicoactivo',                         name: 'Psicoactivo Podcast',                 corpusName: 'Psicoactivo Podcast',                          bloc: 17 },
+  { id: 'ch_safe_aerospace',                      name: 'Safe Aerospace Podcast',              corpusName: 'Safe Aerospace Podcast',                       bloc: 18 }
+];
+
+// Aristas curadas a mano: conectan nodos que el algoritmo no enlazaría solo
+// (p. ej. canales independientes sin vídeos del corpus). [a, b, tipo, etiqueta].
+const MANUAL_EDGES = [
+  ['ch_safe_aerospace', 'ryan_graves',                     'related', 'Presentado por Ryan Graves'],
+  ['ch_safe_aerospace', 'americans_for_safe_aerospace_asa','related', 'Americans for Safe Aerospace'],
+  ['ch_psicoactivo',    'the_phenomenon',                  'related', 'Cobertura diaria del fenómeno'],
+  ['ch_psicoactivo',    'ch_newsnation',                   'related', 'Canal de noticias del fenómeno'],
+  ['ch_psicoactivo',    'ch_that_ufo_podcast',             'related', 'Canal de divulgación del fenómeno']
 ];
 
 const CHANNEL_BY_CORPUS_NAME = Object.fromEntries(CHANNELS.map(c => [c.corpusName, c]));
@@ -686,6 +699,16 @@ for (const ch of channelNodes) {
     if (n < CHAN_MIN) continue;
     edges.push([ch.id, nodeId, 'mentioned_by', `${n} mencion${n === 1 ? '' : 'es'}`]);
   }
+}
+
+// Aristas curadas a mano (se ignoran las que referencian ids inexistentes).
+const validIdsForManual = new Set([...rawNodes.map(n => n.id), ...channelNodes.map(c => c.id), PHENOMENON_NODE.id]);
+for (const [a, b, type, label] of MANUAL_EDGES) {
+  if (!validIdsForManual.has(a) || !validIdsForManual.has(b)) {
+    console.warn(`      WARN manual edge ignorada (id inexistente): ${a} ↔ ${b}`);
+    continue;
+  }
+  edges.push([a, b, type, label]);
 }
 
 console.log(`[3/6] Edges co-ocurrencia: ${edges.filter(e => e[2] === 'related').length}, edges canal→nodo: ${edges.filter(e => e[2] === 'mentioned_by').length}`);

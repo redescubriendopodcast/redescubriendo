@@ -121,7 +121,13 @@ const YOUTUBE = {
     desc_en: 'Dr. Steven Greer — disclosure advocacy and the CE-5 contact protocol.' },
   ch_third_eye_drops: { url: 'https://www.youtube.com/@THIRDEYEDROPS',
     desc: 'Third Eye Drops · Michael Phillip — conversaciones sobre conciencia, fenómeno y experiencia.',
-    desc_en: 'Third Eye Drops · Michael Phillip — conversations on consciousness, the phenomenon, and experience.' }
+    desc_en: 'Third Eye Drops · Michael Phillip — conversations on consciousness, the phenomenon, and experience.' },
+  ch_psicoactivo: { url: 'https://www.youtube.com/@psicoactivopodcast',
+    desc: 'Psicoactivo Podcast — Pavel, reportero que sigue a diario las últimas noticias e informaciones del fenómeno y lo paranormal.',
+    desc_en: 'Psicoactivo Podcast — Pavel, a reporter who follows the latest news and information on the phenomenon and the paranormal on a daily basis.' },
+  ch_safe_aerospace: { url: 'https://www.youtube.com/@safeaerospace',
+    desc: 'Safe Aerospace Podcast — presentado por el expiloto de F/A-18 Ryan Graves (Americans for Safe Aerospace): aviadores, pilotos y controladores sobre UAP en espacio aéreo controlado.',
+    desc_en: 'Safe Aerospace Podcast — hosted by former F/A-18 pilot Ryan Graves (Americans for Safe Aerospace): aviators, pilots and controllers on UAP in controlled airspace.' }
 };
 
 // ── 4. COHERENCE COMPLEMENT (extra useful info from the timeline) ────────────

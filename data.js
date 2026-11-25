@@ -1,5 +1,5 @@
 // REDESCUBRIENDO — Dataset
-// Nodes: 249 — Edges: 712 — Threads: 12
+// Nodes: 251 — Edges: 716 — Threads: 12
 // Generado automáticamente por scripts/build-data.js. NO EDITAR A MANO.
 // Para regenerar: npm run build
 
@@ -1581,7 +1581,7 @@ window.RDC_DATA = {
       ],
       "videoCount": 9,
       "canal": 1,
-      "degree": 7,
+      "degree": 8,
       "name_en": "Ryan Graves",
       "role_en": "",
       "bio_en": "Year of Encounters and Public Testimony: 2014-2015 (UAP Encounters); 2023 (Congressional Testimony).\n\nProfessional Background: Former U.S. Navy F/A-18 Super Hornet pilot and Squadron Commander. Graves and his squadron, the VFA-11 ('Red Rippers'), were stationed aboard the USS Theodore Roosevelt and conducting high-level training exercises in the U.S. East Coast Training Area (W-72), a restricted and highly controlled airspace.\n\nKey Publications & Statements: Graves has reported that between 2014 and 2015, his squadron detected UAPs almost daily over a period of several months. These objects were typically described as a 'dark or translucent sphere enclosing a cube' ('cube-inside-a-sphere'). They could hold stationary against winds over 120 knots and accelerate to supersonic speeds. In response, Graves founded Americans for Safe Aerospace (ASA), a non-profit advocacy organization dedicated to addressing the flight safety risk that UAPs represent, advocating for the destigmatization of pilot reports.\n\nMedia Appearances: Graves testified alongside David Fravor and David Grusch at the landmark Congressional hearing in July 2023. He has shared his story in depth on The Joe Rogan Experience (#2086) and is a frequent guest on the Weaponized podcast.",
@@ -4814,7 +4814,8 @@ window.RDC_DATA = {
       "name_en": "Paul Smith",
       "role_en": "Psychic Spy of the Stargate Program",
       "bio_en": "Year of his testimony in the corpus: 2026 (Area52 / DEBRIEFED ep.106).\n\nWho he is: A retired U.S. Army Major and one of the longest-serving remote viewers of the classified Stargate program (Fort Meade, ~7 years from 1983). A PhD in consciousness and parapsychology, with over 1,000 sessions.\n\nWhat he describes: Extraordinary remote-viewing missions: the USS Nimitz (Tic Tac) encounter perceived in 2011, six years before the New York Times revealed it; the 'lunar sessions' with an apparently sentient craft that reacted to him; and the remote location of four alleged extraterrestrial military bases on Earth. He mentions Ingo Swann and his 'Penetration'.\n\nRelevance: He brings the operational angle of remote viewing as an intelligence asset (Stargate), linking psi, consciousness and the UAP file.",
-      "group_en": "Whistleblowers & Witnesses"
+      "group_en": "Whistleblowers & Witnesses",
+      "photo": "assets/faces/paul_smith.PNG"
     },
     {
       "id": "jim_penniston",
@@ -4853,7 +4854,8 @@ window.RDC_DATA = {
       "name_en": "Jim Penniston",
       "role_en": "The Bentwaters Sergeant Who Touched the Craft",
       "bio_en": "Year of the incident: 1980 (Rendlesham/Bentwaters; testimony in 2026 for The James Fox Files).\n\nWho he is: A USAF security sergeant involved in the Rendlesham/Bentwaters incident (December 1980), NATO's largest twin base.\n\nWhat he describes: He investigated a craft that 'landed, it wasn't a crash' (~9 ft long, ~6.5 ft high), with an opaque black surface across which 'electricity' moved, engraved symbols he touched, and which remained on the ground for about 45 minutes before up to 90 witnesses. He describes the order of silence, the official 'downed aircraft' cover story and Colonel Halt's memo.\n\nRelevance: One of the best-documented military physical-contact testimonies, a cornerstone of the Rendlesham case.",
-      "group_en": "Whistleblowers & Witnesses"
+      "group_en": "Whistleblowers & Witnesses",
+      "photo": "assets/faces/jim_penniston.PNG"
     },
     {
       "id": "jeffrey_kripal",
@@ -4900,7 +4902,8 @@ window.RDC_DATA = {
       "name_en": "Jeffrey Kripal",
       "role_en": "Disclosure as Apocalypse",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels and That UFO Podcast).\n\nWho he is: A professor of religious studies at Rice University and founder of the 'Archives of the Impossible' (over a million documents).\n\nWhat he brings: He recounts his own 1989 'kundalini awakening' and argues for taking paranormal/UFO experiences ontologically seriously. He holds that 'disclosure' is, literally, the apocalypse (a revelation of reality), proposes 'impossible thinking', sees religious phenomena as 'special effects', and took on completing John Mack's unfinished book.\n\nRelevance: He brings the humanities-academic framework: the phenomenon as an 'ontological other' that communicates through our cultural frames.",
-      "group_en": "Scientists & Researchers"
+      "group_en": "Scientists & Researchers",
+      "photo": "assets/faces/jeffrey_kripal.PNG"
     },
     {
       "id": "jonathan_caplan",
@@ -4939,7 +4942,8 @@ window.RDC_DATA = {
       "name_en": "Jonathan Caplan",
       "role_en": "The Jurist of British Secrecy",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels and Weaponized / Corbell & Knapp).\n\nWho he is: A British barrister (King's Counsel), author of 'Not To Be Published: UFOs, the World's Best Kept Secret'.\n\nWhat he brings: He recounts delivering 'Flying Saucer Review' to Prince Philip's office 50 years ago (Philip even interviewed witnesses at the palace), traces the origin of the secrecy to the meeting with James Forrestal (Oct 1, 1947) and the Tizard committee, discusses the Majestic 12 documents and Haim Eshed's 'agreement with aliens', and, as a jurist, argues that in certain cases there could even be grounds to speak of murder.\n\nRelevance: He brings the legal and British angle (royalty, elite funding) of UAP secrecy.",
-      "group_en": "Scientists & Researchers"
+      "group_en": "Scientists & Researchers",
+      "photo": "assets/faces/jonathan_caplan.PNG"
     },
     {
       "id": "yasuhiro_hamada",
@@ -4978,7 +4982,8 @@ window.RDC_DATA = {
       "name_en": "Yasuhiro Hamada",
       "role_en": "Japan's Former Defense Minister",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels).\n\nWho he is: Japan's former Defense Minister (responsible for the biggest shift in Japanese defense policy since 1945) and the first Defense Minister to bring UAP to parliament; he chairs the Japanese UAP caucus.\n\nWhat he describes: He admits that extraterrestrial visitation is a reasonable hypothesis. He addresses UFOs over nuclear plants (Genkai, Kyushu), radar data from the Japan Airlines case (10,000 G acceleration) and the 1975 Lockheed scandal.\n\nRelevance: The highest-ranking Japanese official to publicly acknowledge the phenomenon, opening the Asian front of the file.",
-      "group_en": "Political Figure"
+      "group_en": "Political Figure",
+      "photo": "assets/faces/yasuhiro_hamada.PNG"
     },
     {
       "id": "nick_cook",
@@ -5024,7 +5029,8 @@ window.RDC_DATA = {
       "name_en": "Nick Cook",
       "role_en": "The Hunt for Zero Point",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jason Samosa).\n\nWho he is: An aerospace journalist, former editor at Jane's Defence Weekly and author of 'The Hunt for Zero Point'.\n\nWhat he brings: He recounts how an old magazine page ('The G-Engines Are Coming') led him to investigate Western, Nazi and contractor advances in antigravity; he believes there has been a real breakthrough, whether through a human program or recovered technology. He discusses the 'Nazi saucers', the foo fighters, the 'Windhund' sensor and the compartmentalized SS empire.\n\nRelevance: He introduces the advanced-propulsion/antigravity hypothesis and the hidden technological legacy, in line with the MH370/ZPE cluster.",
-      "group_en": "Key Journalists"
+      "group_en": "Key Journalists",
+      "photo": "assets/faces/nick_cook.PNG"
     },
     {
       "id": "dan_farah",
@@ -5062,7 +5068,8 @@ window.RDC_DATA = {
       "name_en": "Dan Farah",
       "role_en": "The Filmmaker of 'The Age of Disclosure'",
       "bio_en": "Year of his testimony in the corpus: 2026 (Hang Out with Sean Hannity, alongside Jay Stratton).\n\nWho he is: A filmmaker and producer, director of the documentary 'The Age of Disclosure' (No. 1 on Prime Video).\n\nWhat he brings: Alongside Jay Stratton, he lays out '80 years of UFO secrets': the claim that the U.S. holds more than a dozen recovered craft of non-human origin, the handoff of classified material to contractors for reverse engineering, and the difference between a classified program and a 'black' one (an unacknowledged SAP).\n\nRelevance: He brings the file to the general public through the most far-reaching documentary of the moment.",
-      "group_en": "Key Journalists"
+      "group_en": "Key Journalists",
+      "photo": "assets/faces/dan_farah.PNG"
     },
     {
       "id": "caso_magenta_italia",
@@ -8682,7 +8689,7 @@ window.RDC_DATA = {
       ],
       "videoCount": 38,
       "canal": 5,
-      "degree": 36,
+      "degree": 35,
       "name_en": "The Sol Foundation",
       "role_en": "Academic Think Tank for UAP Disclosure",
       "bio_en": "Overview: The Sol Foundation is an independent nonprofit research organisation founded in 2022, based at Stanford University, dedicated to the scientific and policy study of UAPs (Unidentified Aerial Phenomena) and their implications. Its advisory and research boards include senior scientists, intelligence professionals and policy experts.\n\nKey Figures: The Sol Foundation brings together figures including immunologist and Stanford professor Garry Nolan, physicist Hal Puthoff, former intelligence officer Karl Nell, anthropologist Diana Walsh Pasulka, astrophysicist Beatriz Villarroel, and policy experts Christopher Mellon and Leslie Kean — creating a uniquely credentialed interdisciplinary hub for UAP research.\n\nActivities: Sol Foundation organises private academic symposia (Sol Forums), produces policy reports and position papers, and provides a credentialing framework that allows scientists to engage with UAP research without professional stigma. Its 2023 and 2024 symposia produced significant public statements from participants on the reality of the phenomenon.\n\nRelevance: The Sol Foundation represents the institutionalisation of UAP research within mainstream academic culture — the creation of a legitimate scientific venue where the phenomenon can be studied without career risk.",
@@ -12017,7 +12024,7 @@ window.RDC_DATA = {
       ],
       "videoCount": 50,
       "canal": 9,
-      "degree": 25,
+      "degree": 26,
       "name_en": "NewsNation / Reality Check",
       "role_en": "Mainstream Investigative UAP Coverage",
       "bio_en": "NewsNation is a U.S. television network that, through journalist Ross Coulthart's Reality Check program, became the leading mainstream news outlet covering the UAP phenomenon seriously. Coulthart's 46+ episodes of Reality Check provided nationally broadcast television coverage of major UAP developments including the Grusch testimony, Jake Barber's whistleblower claims, Immaculate Constellation, the Trump UAP archives, and multiple other developments.",
@@ -12116,7 +12123,7 @@ window.RDC_DATA = {
       ],
       "videoCount": 33,
       "canal": 10,
-      "degree": 24,
+      "degree": 25,
       "name_en": "That UFO Podcast",
       "role_en": "Spanish-Language UAP Coverage",
       "bio_en": "Spanish-language UAP podcast and YouTube channel covering major developments in the field with a focus on accessibility for Spanish-speaking audiences. Features interviews with researchers including Garry Nolan, Jim Semivan, Joe McMoneagle, Diana Walsh Pasulka, Karl Nell, John Ramirez and others, providing Spanish-language access to primary source material.",
@@ -12479,6 +12486,62 @@ window.RDC_DATA = {
       "role_en": "Canal / Fuente",
       "bio_en": "",
       "group_en": "Canal"
+    },
+    {
+      "id": "ch_psicoactivo",
+      "name": "Psicoactivo Podcast",
+      "role": "Canal / Fuente",
+      "type": "channel",
+      "group": "Canal",
+      "bio": "",
+      "year": null,
+      "media": null,
+      "mediaCredit": "",
+      "mediaCaption": "",
+      "blocs": [
+        17
+      ],
+      "videos": [],
+      "videoCount": 0,
+      "canal": 17,
+      "degree": 3,
+      "name_en": "Psicoactivo Podcast",
+      "role_en": "Canal / Fuente",
+      "bio_en": "",
+      "group_en": "Canal",
+      "youtube": {
+        "url": "https://www.youtube.com/@psicoactivopodcast",
+        "desc": "Psicoactivo Podcast — Pavel, reportero que sigue a diario las últimas noticias e informaciones del fenómeno y lo paranormal.",
+        "desc_en": "Psicoactivo Podcast — Pavel, a reporter who follows the latest news and information on the phenomenon and the paranormal on a daily basis."
+      }
+    },
+    {
+      "id": "ch_safe_aerospace",
+      "name": "Safe Aerospace Podcast",
+      "role": "Canal / Fuente",
+      "type": "channel",
+      "group": "Canal",
+      "bio": "",
+      "year": null,
+      "media": null,
+      "mediaCredit": "",
+      "mediaCaption": "",
+      "blocs": [
+        18
+      ],
+      "videos": [],
+      "videoCount": 0,
+      "canal": 18,
+      "degree": 2,
+      "name_en": "Safe Aerospace Podcast",
+      "role_en": "Canal / Fuente",
+      "bio_en": "",
+      "group_en": "Canal",
+      "youtube": {
+        "url": "https://www.youtube.com/@safeaerospace",
+        "desc": "Safe Aerospace Podcast — presentado por el expiloto de F/A-18 Ryan Graves (Americans for Safe Aerospace): aviadores, pilotos y controladores sobre UAP en espacio aéreo controlado.",
+        "desc_en": "Safe Aerospace Podcast — hosted by former F/A-18 pilot Ryan Graves (Americans for Safe Aerospace): aviators, pilots and controllers on UAP in controlled airspace."
+      }
     }
   ],
   "edges": [
@@ -15975,6 +16038,36 @@ window.RDC_DATA = {
       "2 menciones"
     ],
     [
+      "ch_safe_aerospace",
+      "ryan_graves",
+      "related",
+      "Presentado por Ryan Graves"
+    ],
+    [
+      "ch_safe_aerospace",
+      "americans_for_safe_aerospace_asa",
+      "related",
+      "Americans for Safe Aerospace"
+    ],
+    [
+      "ch_psicoactivo",
+      "the_phenomenon",
+      "related",
+      "Cobertura diaria del fenómeno"
+    ],
+    [
+      "ch_psicoactivo",
+      "ch_newsnation",
+      "related",
+      "Canal de noticias del fenómeno"
+    ],
+    [
+      "ch_psicoactivo",
+      "ch_that_ufo_podcast",
+      "related",
+      "Canal de divulgación del fenómeno"
+    ],
+    [
       "ralph_blumenthal",
       "richard_dolan",
       "related",
@@ -16511,12 +16604,6 @@ window.RDC_DATA = {
     [
       "raytheon_bbn_technologies",
       "lockheed_martin_skunk_works",
-      "related",
-      "Misma categoría"
-    ],
-    [
-      "americans_for_safe_aerospace_asa",
-      "sol_foundation",
       "related",
       "Misma categoría"
     ],
