@@ -79,6 +79,36 @@ const V3 = {
     bio_en: "Event Description: Between 1977 and 1978, the island of Colares and the Pará region (northern Brazil) experienced a wave of encounters known as the 'Chupa-Chupa': luminous objects that descended at night and projected beams of light onto the inhabitants, causing burns, marks and, in several cases, blood extraction and anemia. Hundreds of villagers were affected.\n\nThe official investigation: Amid the alarm, the Brazilian Air Force opened Operation Prato (Operação Prato), led by Captain Uyrangê Hollanda, which collected photographs, reports and testimonies; much of the material remained classified for decades.\n\nRelevance: It is one of the best state-documented cases of physical contact, vindicated in 2026 by former Defense Minister Aldo Rebelo."
   },
 
+  // ── Lote #426–#453 (personas nuevas) ──────────────────────────────────
+  "paul_smith": {
+    role_en: "Psychic Spy of the Stargate Program",
+    bio_en: "Year of his testimony in the corpus: 2026 (Area52 / DEBRIEFED ep.106).\n\nWho he is: A retired U.S. Army Major and one of the longest-serving remote viewers of the classified Stargate program (Fort Meade, ~7 years from 1983). A PhD in consciousness and parapsychology, with over 1,000 sessions.\n\nWhat he describes: Extraordinary remote-viewing missions: the USS Nimitz (Tic Tac) encounter perceived in 2011, six years before the New York Times revealed it; the 'lunar sessions' with an apparently sentient craft that reacted to him; and the remote location of four alleged extraterrestrial military bases on Earth. He mentions Ingo Swann and his 'Penetration'.\n\nRelevance: He brings the operational angle of remote viewing as an intelligence asset (Stargate), linking psi, consciousness and the UAP file."
+  },
+  "jim_penniston": {
+    role_en: "The Bentwaters Sergeant Who Touched the Craft",
+    bio_en: "Year of the incident: 1980 (Rendlesham/Bentwaters; testimony in 2026 for The James Fox Files).\n\nWho he is: A USAF security sergeant involved in the Rendlesham/Bentwaters incident (December 1980), NATO's largest twin base.\n\nWhat he describes: He investigated a craft that 'landed, it wasn't a crash' (~9 ft long, ~6.5 ft high), with an opaque black surface across which 'electricity' moved, engraved symbols he touched, and which remained on the ground for about 45 minutes before up to 90 witnesses. He describes the order of silence, the official 'downed aircraft' cover story and Colonel Halt's memo.\n\nRelevance: One of the best-documented military physical-contact testimonies, a cornerstone of the Rendlesham case."
+  },
+  "jeffrey_kripal": {
+    role_en: "Disclosure as Apocalypse",
+    bio_en: "Year of his testimony in the corpus: 2026 (Jesse Michels and That UFO Podcast).\n\nWho he is: A professor of religious studies at Rice University and founder of the 'Archives of the Impossible' (over a million documents).\n\nWhat he brings: He recounts his own 1989 'kundalini awakening' and argues for taking paranormal/UFO experiences ontologically seriously. He holds that 'disclosure' is, literally, the apocalypse (a revelation of reality), proposes 'impossible thinking', sees religious phenomena as 'special effects', and took on completing John Mack's unfinished book.\n\nRelevance: He brings the humanities-academic framework: the phenomenon as an 'ontological other' that communicates through our cultural frames."
+  },
+  "jonathan_caplan": {
+    role_en: "The Jurist of British Secrecy",
+    bio_en: "Year of his testimony in the corpus: 2026 (Jesse Michels and Weaponized / Corbell & Knapp).\n\nWho he is: A British barrister (King's Counsel), author of 'Not To Be Published: UFOs, the World's Best Kept Secret'.\n\nWhat he brings: He recounts delivering 'Flying Saucer Review' to Prince Philip's office 50 years ago (Philip even interviewed witnesses at the palace), traces the origin of the secrecy to the meeting with James Forrestal (Oct 1, 1947) and the Tizard committee, discusses the Majestic 12 documents and Haim Eshed's 'agreement with aliens', and, as a jurist, argues that in certain cases there could even be grounds to speak of murder.\n\nRelevance: He brings the legal and British angle (royalty, elite funding) of UAP secrecy."
+  },
+  "yasuhiro_hamada": {
+    role_en: "Japan's Former Defense Minister",
+    bio_en: "Year of his testimony in the corpus: 2026 (Jesse Michels).\n\nWho he is: Japan's former Defense Minister (responsible for the biggest shift in Japanese defense policy since 1945) and the first Defense Minister to bring UAP to parliament; he chairs the Japanese UAP caucus.\n\nWhat he describes: He admits that extraterrestrial visitation is a reasonable hypothesis. He addresses UFOs over nuclear plants (Genkai, Kyushu), radar data from the Japan Airlines case (10,000 G acceleration) and the 1975 Lockheed scandal.\n\nRelevance: The highest-ranking Japanese official to publicly acknowledge the phenomenon, opening the Asian front of the file."
+  },
+  "nick_cook": {
+    role_en: "The Hunt for Zero Point",
+    bio_en: "Year of his testimony in the corpus: 2026 (Jason Samosa).\n\nWho he is: An aerospace journalist, former editor at Jane's Defence Weekly and author of 'The Hunt for Zero Point'.\n\nWhat he brings: He recounts how an old magazine page ('The G-Engines Are Coming') led him to investigate Western, Nazi and contractor advances in antigravity; he believes there has been a real breakthrough, whether through a human program or recovered technology. He discusses the 'Nazi saucers', the foo fighters, the 'Windhund' sensor and the compartmentalized SS empire.\n\nRelevance: He introduces the advanced-propulsion/antigravity hypothesis and the hidden technological legacy, in line with the MH370/ZPE cluster."
+  },
+  "dan_farah": {
+    role_en: "The Filmmaker of 'The Age of Disclosure'",
+    bio_en: "Year of his testimony in the corpus: 2026 (Hang Out with Sean Hannity, alongside Jay Stratton).\n\nWho he is: A filmmaker and producer, director of the documentary 'The Age of Disclosure' (No. 1 on Prime Video).\n\nWhat he brings: Alongside Jay Stratton, he lays out '80 years of UFO secrets': the claim that the U.S. holds more than a dozen recovered craft of non-human origin, the handoff of classified material to contractors for reverse engineering, and the difference between a classified program and a 'black' one (an unacknowledged SAP).\n\nRelevance: He brings the file to the general public through the most far-reaching documentary of the moment."
+  },
+
   // ── Roles (subtítulos) que faltaban por traducir ──────────────────────
   "kevin_knuth":            { role_en: "The Physicist Who Quantified the Tic Tac's Impossibility" },
   "almirante_thomas_wilson":{ role_en: "The DIA Deputy Director Who Was Denied Access" },

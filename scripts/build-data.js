@@ -82,7 +82,9 @@ const CHANNELS = [
   { id: 'ch_polarity',                            name: 'Polarity',                            corpusName: 'Polarity',                                     bloc: 11 },
   { id: 'ch_vetted',                              name: 'VETTED',                              corpusName: 'VETTED',                                       bloc: 12 },
   { id: 'ch_dr_steven_greer',                     name: 'Dr. Steven Greer',                    corpusName: 'Dr. Steven Greer',                             bloc: 13 },
-  { id: 'ch_third_eye_drops',                     name: 'Third Eye Drops · Michael Phillip',   corpusName: 'THIRD EYE DROPS with Michael Phillip',         bloc: 14 }
+  { id: 'ch_third_eye_drops',                     name: 'Third Eye Drops · Michael Phillip',   corpusName: 'THIRD EYE DROPS with Michael Phillip',         bloc: 14 },
+  { id: 'ch_generation_zed',                      name: 'Generation Zed',                      corpusName: 'Generation Zed',                               bloc: 15 },
+  { id: 'ch_the_james_fox_files',                 name: 'The James Fox Files',                 corpusName: 'The James Fox Files',                          bloc: 16 }
 ];
 
 const CHANNEL_BY_CORPUS_NAME = Object.fromEntries(CHANNELS.map(c => [c.corpusName, c]));
@@ -201,6 +203,15 @@ const ALIASES_BY_ID = {
   jeffrey_mishlove:                    ['jeffrey mishlove', 'mishlove'],
   brandon_fugal:                       ['brandon fugal', 'fugal'],
 
+  // Personas nuevas del lote #426–#453 (altas en Personas.xlsx)
+  paul_smith:                          ['paul smith', 'paul h smith'],
+  jim_penniston:                       ['jim penniston', 'penniston', 'james penniston'],
+  jeffrey_kripal:                      ['jeffrey kripal', 'kripal'],
+  jonathan_caplan:                     ['jonathan caplan', 'caplan'],
+  yasuhiro_hamada:                     ['yasuhiro hamada', 'hamada'],
+  nick_cook:                           ['nick cook', 'nicholas cook'],
+  dan_farah:                           ['dan farah', 'farah', 'daniel farah'],
+
   // Eventos / casos — palabras clave reconocibles
   roswell_nuevo_mexico:                ['roswell'],
   caso_magenta_italia:                 ['magenta', 'magenta italia'],
@@ -291,7 +302,9 @@ const BANNED_WORDS = new Set([
   'corporacion', 'corporación', 'empresa', 'compania', 'compañía',
   'centro', 'instituto', 'agencia', 'comite', 'comité',
   'sin',
-  'woods'   // demasiado genérico como apellido suelto; Mario Woods usa alias completo
+  'woods',  // demasiado genérico como apellido suelto; Mario Woods usa alias completo
+  'smith',  // idem; Paul Smith usa 'paul smith' / 'paul h smith'
+  'cook'    // idem; Nick Cook usa 'nick cook' / 'nicholas cook'
 ]);
 
 // ============================================================
@@ -324,7 +337,7 @@ const THREADS = [
     id: 't_stargate',
     title: 'Stargate / visión remota / psionics',
     desc: 'Stargate (CIA/DIA, 1972-1995) institucionalizó la visión remota como activo de inteligencia operativa durante más de dos décadas. Hal Puthoff y Russell Targ lideraron el ala científica en SRI, Joe McMoneagle fue el visor estrella, Skip Atwater coordinó, y Sgt. Lyn Buchanan y John B. Alexander entrenaron operadores. No es un programa periférico: es la prueba documentada de que el aparato de seguridad nacional invirtió recursos sostenidos en psionics como infraestructura real.',
-    nodes: ['proyecto_stargate_cia_dia','sgt_lyn_buchanan','skip_atwater','john_b_alexander','hal_puthoff_y_el_programa_baass','prof_garry_nolan','joe_mcmoneagle','russell_targ','julia_mossbridge','jeffrey_mishlove']
+    nodes: ['proyecto_stargate_cia_dia','sgt_lyn_buchanan','skip_atwater','john_b_alexander','hal_puthoff_y_el_programa_baass','prof_garry_nolan','joe_mcmoneagle','russell_targ','julia_mossbridge','jeffrey_mishlove','paul_smith']
   },
   {
     id: 't_sol',
@@ -342,7 +355,7 @@ const THREADS = [
     id: 't_mh370',
     title: 'MH370 / ZPE / warp',
     desc: 'El cluster de Ashton Forbes conecta el caso MH370 con física teórica heterodoxa pero documentada: las patentes USPTO de Salvatore Pais (zero-point energy, propulsión por campo electromagnético de alta frecuencia), Casimir, Sakharov 1967, GEM theory y los trabajos de Thomas Townsend Brown sobre electrogravitación. Es la perspectiva "agencias 3-letras" (CIA, FBI, DOE) que el resto del corpus no cubre — material especulativo pero con anclajes verificables en patentes y papers.',
-    nodes: ['ch_ashton_forbes','salvatore_pais','thomas_townsend_brown']
+    nodes: ['ch_ashton_forbes','salvatore_pais','thomas_townsend_brown','nick_cook']
   },
   {
     id: 't_corpora',
@@ -360,7 +373,7 @@ const THREADS = [
     id: 't_military',
     title: 'Avistamientos militares confirmados',
     desc: 'Casos con radar, FLIR, audio ATC y testimonio bajo juramento: USS Nimitz 2004 (Fravor y el Tic-Tac), Ryan Graves y los avistamientos diarios del USS Roosevelt 2014-2015, Malmstrom 1967 (apagado simultáneo de 10 misiles ICBM con Bob Salas), Rendlesham 1980 (memo Halt junto a almacenamiento nuclear), Japan Air Lines 1628 sobre Alaska, Manises 1979 (España), Mantell 1948, Westall 1966 (Australia) y las luces de Phoenix 1997. Es el suelo evidencial duro del expediente moderno.',
-    nodes: ['uss_nimitz','japan_air_lines_1628','malmstrom_afb','rendlesham_forest_uk','las_luces_de_phoenix','caso_manises','caso_mantell','westall_australia','david_fravor','ryan_graves','roy_teague']
+    nodes: ['uss_nimitz','japan_air_lines_1628','malmstrom_afb','rendlesham_forest_uk','las_luces_de_phoenix','caso_manises','caso_mantell','westall_australia','david_fravor','ryan_graves','roy_teague','jim_penniston']
   },
   {
     id: 't_journalism',

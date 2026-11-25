@@ -224,7 +224,9 @@ const CANAL_LIST = [
   { id: 11, name: "Polarity",               short: "Polarity" },
   { id: 12, name: "VETTED",                 short: "VETTED" },
   { id: 13, name: "Dr. Steven Greer",       short: "Greer" },
-  { id: 14, name: "Third Eye Drops",        short: "Third Eye" }
+  { id: 14, name: "Third Eye Drops",        short: "Third Eye" },
+  { id: 15, name: "Generation Zed",         short: "Gen Zed" },
+  { id: 16, name: "The James Fox Files",    short: "James Fox" }
 ];
 
 function Sidebar({ data, query, setQuery, filters, setFilters, onSelect, selectedId, onThread, threadId }) {

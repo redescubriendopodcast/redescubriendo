@@ -1,5 +1,5 @@
 // REDESCUBRIENDO — Dataset
-// Nodes: 240 — Edges: 653 — Threads: 12
+// Nodes: 249 — Edges: 712 — Threads: 12
 // Generado automáticamente por scripts/build-data.js. NO EDITAR A MANO.
 // Para regenerar: npm run build
 
@@ -161,9 +161,9 @@ window.RDC_DATA = {
           "d": "32:25"
         }
       ],
-      "videoCount": 25,
+      "videoCount": 26,
       "canal": 9,
-      "degree": 22,
+      "degree": 23,
       "name_en": "Luis Elizondo",
       "role_en": "Going Public",
       "bio_en": "Professional Background: Former U.S. Army Counterterrorism intelligence officer and investigator with a 20-year career that included sensitive missions in South Asia and Latin America. Within the Department of Defense, he was assigned to the Office of the Undersecretary of Defense for Intelligence, where he became the de facto director of the Advanced Aerospace Threat Identification Program (AATIP), a UAP research program funded from 2007 to 2012. His 2017 resignation, through a letter citing internal bureaucracy and opposition to disclosure, catapulted him to public fame.\n\nKey Publications & Statements: Elizondo was the key source behind the 2017 New York Times articles that exposed the existence of AATIP. He was instrumental in the declassification and release of the now-famous Navy videos: 'FLIR' (Tic Tac), 'Gimbal' and 'GoFast'. To frame the phenomenon, he coined the '5 Observables' framework: 1) Lift without aerodynamic surfaces, 2) Sudden Acceleration, 3) Hypersonic Travel, 4) Low Observability (stealth), and 5) Transmedium Capability (traveling unimpeded between air, water and space). His book, Impossible (2024), addresses the evidence of a non-human intelligence. He has consistently maintained that UAPs represent a national security 'unknown' and a scientific opportunity.\n\nMedia Appearances: He was a central piece of the 60 Minutes UFO report. He starred in the History Channel series Unidentified: Inside America's UFO Investigation. He is a frequent guest on podcasts and news programs.",
@@ -231,11 +231,18 @@ window.RDC_DATA = {
           "c": "Richard Dolan Intelligent Disclosure",
           "u": "https://www.youtube.com/watch?v=fYGyDy_RAF0",
           "d": "24:38"
+        },
+        {
+          "n": 452,
+          "t": "Jay Stratton’s UFO Book: What Does It Really Reveal?",
+          "c": "That UFO Podcast",
+          "u": "https://www.youtube.com/watch?v=ArO8qiGeb1k",
+          "d": "59:17"
         }
       ],
-      "videoCount": 6,
-      "canal": 4,
-      "degree": 6,
+      "videoCount": 7,
+      "canal": 10,
+      "degree": 7,
       "name_en": "Christopher Mellon",
       "role_en": "Support from Defense",
       "bio_en": "Professional Background: Member of the influential Mellon family and intelligence community professional. He held senior positions as Deputy Assistant Secretary of Defense for Intelligence during the Clinton and Bush administrations, and as Staff Director of the Senate Select Committee on Intelligence. This unique combination of experience in the inner workings of the Pentagon and legislative oversight grants him unmatched credibility and access. He is the quintessential 'establishment' link within the modern disclosure movement.\n\nKey Publications & Statements: Mellon uses his position to advocate for a formal, transparent government process. He was one of the founders of To The Stars Academy of Arts & Science (TTSA), the vehicle that helped Luis Elizondo come to light. He has written numerous op-eds for media such as The Washington Post and Politico, and wrote the foreword to Leslie Kean's foundational book, UFOs: Generals, Pilots, and Government Officials Go on the Record. His central argument is that UAPs represent an 'intelligence process failure' and a potential national security threat that Congress must thoroughly investigate, criticizing excessive compartmentalization and the stigma within the Pentagon.\n\nMedia Appearances: Mellon is a frequent and highly sought-after commentator on news networks such as CNN and NewsNation. Like Elizondo, he was a key figure in the 60 Minutes segment and has participated in numerous documentaries, including The Phenomenon (2020).",
@@ -398,9 +405,9 @@ window.RDC_DATA = {
           "d": "47:56"
         }
       ],
-      "videoCount": 21,
+      "videoCount": 23,
       "canal": 2,
-      "degree": 23,
+      "degree": 26,
       "name_en": "Jacques Vallée",
       "role_en": "Passport to Magonia",
       "bio_en": "Professional Background: Computer scientist, astrophysicist, venture capitalist and UFO researcher. French-born, he worked on the first digital map of Mars for NASA and was the real-life prototype for the French scientist character, Claude Lacombe, in Steven Spielberg's Close Encounters of the Third Kind. Together with J. Allen Hynek, he created the 'Close Encounters' classification system. He is arguably the deepest and most influential thinker in the history of ufology.\n\nKey Publications & Statements: Vallée is the primary proponent of the 'Interdimensional Hypothesis' or 'Control System'. In his groundbreaking book Passport to Magonia, he argued that encounters with 'UFOs' and their 'occupants' are not a new 20th-century phenomenon, but the modern manifestation of encounters with fairies, elves and other beings from folklore tradition. He suggests that this non-human intelligence operates as a 'control system', manipulating human reality and beliefs over time, presenting itself in forms that adapt to the cultural and scientific framework of each era. This is not simply about extraterrestrial visitors in physical craft, but a subtler form of consciousness, possibly native to other dimensions of reality, that interacts with the human psyche.\n\nMedia Appearances: Vallée is a central figure in the acclaimed documentary The Phenomenon (2020). He has given extensive interviews on podcasts such as The Joe Rogan Experience.",
@@ -491,11 +498,18 @@ window.RDC_DATA = {
           "c": "That UFO Podcast",
           "u": "https://www.youtube.com/watch?v=MW5I6AEPYPU",
           "d": "86:27"
+        },
+        {
+          "n": 443,
+          "t": "UFO SPHERES: Seen for 500 Years. What Are They?",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=Qi_y-JDE20o",
+          "d": "87:20"
         }
       ],
-      "videoCount": 9,
+      "videoCount": 12,
       "canal": 1,
-      "degree": 11,
+      "degree": 14,
       "name_en": "George Knapp",
       "role_en": "The Journalist Who Exposed Everything",
       "bio_en": "Professional Background: Investigative journalist for KLAS-TV in Las Vegas and radio host on Coast to Coast AM.\n\nKey Publications & Statements: He is the journalist who 'discovered' Bob Lazar in 1989 and has continued investigating his story for decades. He has also conducted exhaustive investigations into Area 51, Skinwalker Ranch and Bigelow's BAASS program. His archival work is a goldmine of information.\n\nMedia Appearances: His reports for KLAS-TV are legendary. Co-host of the Weaponized podcast with Jeremy Corbell.",
@@ -615,6 +629,7 @@ window.RDC_DATA = {
         6,
         7,
         8,
+        10,
         12,
         14
       ],
@@ -690,9 +705,9 @@ window.RDC_DATA = {
           "d": "62:30"
         }
       ],
-      "videoCount": 12,
+      "videoCount": 15,
       "canal": 5,
-      "degree": 12,
+      "degree": 15,
       "name_en": "Hal Puthoff & the BAASS Program",
       "role_en": "",
       "bio_en": "Professional Background: Physicist with a doctorate from Stanford University. He is a legendary figure in the world of frontier science. During the Cold War, he directed the remote viewing research program for the CIA and DIA at Stanford Research Institute (SRI International), known as Project Stargate. He is co-founder of the Institute for Advanced Studies at Austin. His career has focused on the limits of physics and consciousness.\n\nKey Publications & Statements: Puthoff was, together with physicist James T. Lacatski, one of the directors of the AATIP program. The multi-million dollar contract was awarded to Bigelow's company, Bigelow Aerospace Advanced Space Studies (BAASS), and Puthoff was one of the principal scientific minds. He is co-author of numerous scientific papers on advanced physics topics, including the influential 'Traversable Wormholes, Stargates, and Negative Energy', which explores the theoretical basis for technologies that seem lifted from science fiction. His interest in the UAP phenomenon centers on the possibility that it uses physical principles not yet understood by mainstream science, possibly related to spacetime manipulation or the quantum vacuum.\n\nMedia Appearances: Puthoff has appeared in numerous documentaries and conferences, often explaining the more esoteric aspects of the physics behind the UAP phenomenon.",
@@ -729,7 +744,8 @@ window.RDC_DATA = {
         9,
         10,
         11,
-        14
+        14,
+        15
       ],
       "videos": [
         {
@@ -803,9 +819,9 @@ window.RDC_DATA = {
           "d": "46:55"
         }
       ],
-      "videoCount": 20,
+      "videoCount": 23,
       "canal": 4,
-      "degree": 30,
+      "degree": 33,
       "name_en": "Eric W. Davis",
       "role_en": "\"Vehicles Not Made on This Earth\"",
       "bio_en": "Professional Background: Renowned astrophysicist with a doctorate from the University of Arizona. He is an expert in advanced propulsion theory, including concepts such as the warp drive, traversable wormholes and zero-point energy physics. He is Chief Scientist at EarthTech International, Inc. and has worked as a senior consultant for the U.S. Department of Defense and the Air Force, as well as a subcontractor for the Pentagon's AATIP program.\n\nKey Publications & Statements: According to a 2020 New York Times report, Eric Davis stated in a classified Pentagon briefing in 2019 that he had examined materials from recovered artifacts and described them as 'of non-human origin' and 'not made by man'. The article also cited a memorandum in which Davis briefed a Pentagon official about having conducted a briefing for an Air Force contractor about the recovery of a crashed vehicle 'not of this world'. His work, though largely non-public, focuses on the implications of fundamental physics for propulsion and materials, and his association with AATIP and his statements place him at the epicenter of the most extraordinary claims about reverse engineering.\n\nMedia Appearances: Davis is notably reserved and avoids public appearances. However, his claims have been reported and verified by high-level investigative journalists such as Leslie Kean and Ralph Blumenthal of the New York Times.",
@@ -831,6 +847,7 @@ window.RDC_DATA = {
       "mediaCaption": "Whistleblowers y Testigos",
       "blocs": [
         1,
+        2,
         4,
         5,
         6,
@@ -912,9 +929,9 @@ window.RDC_DATA = {
           "d": "214:48"
         }
       ],
-      "videoCount": 39,
-      "canal": 4,
-      "degree": 47,
+      "videoCount": 41,
+      "canal": 6,
+      "degree": 50,
       "name_en": "David Grusch",
       "role_en": "Historic Congressional Testimony",
       "bio_en": "Year of Key Testimony: 2023 (Public statements and sworn testimony before Congress).\n\nProfessional Background: U.S. Air Force intelligence officer with 14 years of service, holding Top Secret/SCI clearances. He served in prominent roles within the National Geospatial-Intelligence Agency (NGA) and the National Reconnaissance Office (NRO). His most relevant position for the UAP phenomenon was his assignment to the Department of Defense's UAP Synchronization Management Group (UAP Task Force), where he served as co-lead until 2021. His transition from government insider to public whistleblower has made him the most significant figure in modern disclosure.\n\nKey Publications & Statements: Grusch has not published books, but his testimony — delivered under oath and after an exhaustive review by the Office of the Director of National Intelligence to remove classified information — is monumental. Through journalist Leslie Kean, he alleged the existence of an illegal 'misappropriation' program using public funds to finance a recovery and reverse-engineering program of vehicles of non-human origin. Specifically, he stated that the U.S. possesses a fleet of intact or partially intact craft, as well as the bodies of their pilots. He also described a sophisticated disinformation and intimidation program to silence witnesses.\n\nMedia Appearances: His first in-depth televised interview was with Ross Coulthart on NewsNation. The culmination of his disclosure was his sworn testimony before the House Oversight Committee's Cybersecurity and Information Technology Subcommittee on July 26, 2023 — a historic nationally-televised hearing that placed the UAP topic at the center of U.S. political debate.\n\n2025 — Congressional Advisor: In 2025, Representative Eric Burlison (R-MO) brought Grusch on as Special Advisor to the House Oversight Committee staff, making him the first former intelligence officer with an ICIG complaint to transition from public witness to formal legislative advisor.",
@@ -1266,9 +1283,9 @@ window.RDC_DATA = {
           "d": "133:27"
         }
       ],
-      "videoCount": 23,
+      "videoCount": 26,
       "canal": 1,
-      "degree": 20,
+      "degree": 24,
       "name_en": "Jeremy Corbell",
       "role_en": "",
       "bio_en": "Year of Impact Documentary: 2018 (Release of 'Bob Lazar: Area 51 & Flying Saucers').\n\nProfessional Background: Documentary filmmaker, UFO/UAP investigator and media personality. Corbell describes himself as a 'cinematic investigator' and has positioned himself as a bridge between government insiders and the general public. He is the creator and host of the Weaponized podcast, alongside former Pentagon official George Knapp, and is a frequent contributor to the radio program Coast to Coast AM.\n\nKey Publications & Statements: Corbell is known for obtaining and leaking classified or restricted visual material related to UAPs. Some of his most significant releases include the Navy videos 'GOFAST' and 'GIMBAL' (which he helped verify and popularize), the video of the 'triangular UAP' over a Navy destroyer, and images of so-called 'cube-in-sphere drones' that affected an aircraft carrier. His documentary about Bob Lazar revitalized public interest in the most controversial figure in the field. More recently, he has presented cases such as the 'Jellyfish UAPs' and interviewed whistleblowers like David Grusch.\n\nWeaponized and the Whistleblower Network: Since 2022 Corbell co-hosts with George Knapp the Weaponized podcast, which has produced over 200 episodes and has become the primary communication channel between UAP whistleblowers and the public. Corbell was the first journalist to verify and publish David Grusch's identity before his public declaration, the first to extensively interview Matthew Brown (Immaculate Constellation), Jake Barber (crash retrieval and NDE), Michael Herrera (Sumatra 2009) and Dylan Borland. His methodology involves verifying credentials before publishing.\n\nMedia Appearances: Jeremy Corbell is a constant presence in the UAP media ecosystem. He is a regular guest on news programs such as NewsNation and on high-audience podcasts like The Joe Rogan Experience.",
@@ -1293,7 +1310,8 @@ window.RDC_DATA = {
         6,
         7,
         9,
-        10
+        10,
+        15
       ],
       "videos": [
         {
@@ -1367,9 +1385,9 @@ window.RDC_DATA = {
           "d": "119:48"
         }
       ],
-      "videoCount": 15,
+      "videoCount": 16,
       "canal": 3,
-      "degree": 15,
+      "degree": 17,
       "name_en": "Bob Lazar",
       "role_en": "The Singular Figure of Modern UAP",
       "bio_en": "The foundational case: In 1989, physicist (or technician, according to critics) Bob Lazar publicly claimed to have worked at Site S-4 — an underground facility approximately 15 km south of Area 51 — where he allegedly studied nine gravitational propulsion craft of non-human origin under the project 'Galileo'. The interview was conducted by journalist George Knapp, who before publishing it performed independent verification: he took Lazar to the Los Alamos laboratory, where Lazar moved comfortably around the campus, was identified by former supervisors and his name was found in an old internal telephone directory.\n\nVerifiable details: Lazar described in 1989 the operational mechanics of S-4 — including a hand scanner at the entrance, hangar configuration, security procedures — which in the documentary film Bob Lazar: Area 51 & Flying Saucers (Jeremy Corbell, 2018) and in the Project Gravitar are corroborated with a level of detail that could hardly be invented. The five behavioral observables he described for the craft (instantaneous antigravity, absence of acoustic signature, inertia-free maneuvers, submersion capability, vector reversal without curve) are today the Pentagon's technical reference framework for cataloging UAPs.\n\nDisputed credentials: Lazar's academic credentials — masters from MIT and Caltech — do not appear in the records of those institutions. A supposed professor at Caltech turned out to teach at Pierce Junior College. At Los Alamos he worked as a contractor technician. Lazar explains the absence of records as part of an identity-erasure operation preceding his hiring; his critics interpret it as fabrication.\n\nElement 115: Lazar described the propulsion system using a stable isotope of element 115. The element was synthesized in 2003 (moscovium), but the known isotopes are highly unstable. However, Lazar always specified that it was a stable isotope — one that science has not yet synthesized. Nuclear physics does not rule out the existence of stable isotopes of superheavy elements in the so-called 'island of stability' theoretically predicted. The prediction remains the only one of Lazar's claims without definitive verification or refutation.\n\nEvidence level: ★ Singular case — historical foundational figure with partially verified details and unconfirmed academic credentials.",
@@ -1552,10 +1570,17 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=fsse0ZYw31s",
           "d": "20:58"
+        },
+        {
+          "n": 443,
+          "t": "UFO SPHERES: Seen for 500 Years. What Are They?",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=Qi_y-JDE20o",
+          "d": "87:20"
         }
       ],
-      "videoCount": 8,
-      "canal": 6,
+      "videoCount": 9,
+      "canal": 1,
       "degree": 7,
       "name_en": "Ryan Graves",
       "role_en": "",
@@ -1795,9 +1820,9 @@ window.RDC_DATA = {
           "d": "57:11"
         }
       ],
-      "videoCount": 48,
+      "videoCount": 50,
       "canal": 7,
-      "degree": 22,
+      "degree": 29,
       "name_en": "Richard Dolan",
       "role_en": "",
       "bio_en": "Professional Background: Historian, author and researcher specializing in the UFO phenomenon. He holds a master's degree in History from the University of Rochester and did doctoral work at Oxford University before dedicating himself fully to UFO research. Dolan is considered one of the most important and meticulous historians of the phenomenon, known for his scholarly and analytical approach to government documentation and historical context.\n\nKey Publications & Statements: Dolan is best known for his monumental multi-volume work, UFOs and the National Security State. Volume 1 (2000) covers 1941-1973, Volume 2 (2009) 1973-1991, and a third is in development. This trilogy is considered the most complete political and military history of the UFO cover-up, meticulously tracing the response of intelligence agencies and the military to the phenomenon. Dolan coined the term 'National Security State' to describe the alliance between intelligence agencies, military corporations and private elements that, according to him, manages the UFO secret independently of elected government. His voice provides academic depth and a long-term perspective on the phenomenon, arguing that it is the 'greatest secret' in human history.\n\nMedia Appearances: Richard Dolan is a frequent and highly respected guest at UFO conferences, documentaries and podcasts. He has his own YouTube channel where he offers in-depth analysis of UFO news and history.",
@@ -2130,11 +2155,25 @@ window.RDC_DATA = {
           "c": "Jesse Michels",
           "u": "https://www.youtube.com/watch?v=09KP8XVf5nY",
           "d": "228:57"
+        },
+        {
+          "n": 428,
+          "t": "The Japanese Monk That Stole NASA’s UFO Footage! [BANNED FROM THE U.S.]",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=NO-z5BaM61U",
+          "d": "94:40"
+        },
+        {
+          "n": 431,
+          "t": "Japan’s Defense Minister BREAKS SILENCE On UFOs",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=U3bNSUiCvPg",
+          "d": "59:37"
         }
       ],
-      "videoCount": 1,
+      "videoCount": 3,
       "canal": 6,
-      "degree": 1,
+      "degree": 2,
       "name_en": "Harald Malmgren",
       "role_en": "",
       "bio_en": "Year of Death and Public Legacy: 2023 (Death); 2017–2023 (Period of his most specific UAP statements).\n\nProfessional Background: High-level economist and geopolitical analyst with exceptional credentials. He served as Special Assistant to President Lyndon B. Johnson and as U.S. Deputy Trade Representative. Malmgren was a prominent international consultant whose clients included foreign governments and multinational corporations. His deep experience at the intersection of politics, economics and national security, together with his access to top governmental circles for decades, positioned him as an unusual and well-connected information source in the later years of his life.\n\nKey Publications & Statements: Although not a central public figure in ufology, Malmgren came to prominence within the community after researcher Richard Dolan revealed private conversations with him. According to Dolan, Malmgren claimed to have first-hand knowledge — through his high-level intelligence contacts — that the UAP phenomenon was absolutely real and of non-human origin. Specifically, Malmgren allegedly stated that a 'mothership' of enormous dimensions was located in the solar system and that several world powers, including the U.S., Russia and China, were aware of its presence. His statements, filtered through Dolan, carried significant weight due to his credible track record in matters of state.\n\nMedia Appearances: Harald Malmgren did not give extensive public interviews on the UAP topic. His impact occurred almost entirely through his private communications with Richard Dolan.",
@@ -2368,7 +2407,8 @@ window.RDC_DATA = {
         4,
         5,
         6,
-        8
+        8,
+        15
       ],
       "videos": [
         {
@@ -2426,9 +2466,16 @@ window.RDC_DATA = {
           "c": "Ashton Forbes",
           "u": "https://www.youtube.com/watch?v=qFNuiPCAj5s",
           "d": "122:29"
+        },
+        {
+          "n": 436,
+          "t": "Dr. Salvatore Pais: Nikola Tesla, M.I.T., John Trump, Rep. Burlison Meeting & More",
+          "c": "Generation Zed",
+          "u": "https://www.youtube.com/watch?v=9c3Ia6-hQ8Y",
+          "d": "57:40"
         }
       ],
-      "videoCount": 8,
+      "videoCount": 9,
       "canal": 1,
       "degree": 7,
       "name_en": "Salvatore Pais",
@@ -2464,7 +2511,9 @@ window.RDC_DATA = {
       "mediaCaption": "Whistleblowers y Testigos",
       "blocs": [
         1,
-        6
+        6,
+        7,
+        10
       ],
       "videos": [
         {
@@ -2487,11 +2536,60 @@ window.RDC_DATA = {
           "c": "Jeremy Corbell",
           "u": "https://www.youtube.com/watch?v=HB5e4mgJX2Q",
           "d": "93:37"
+        },
+        {
+          "n": 439,
+          "t": "Inside the BAASS Papers: What the New UAP Files Reveal",
+          "c": "Richard Dolan Intelligent Disclosure",
+          "u": "https://www.youtube.com/watch?v=LeS2PJ3hdlI",
+          "d": "58:34"
+        },
+        {
+          "n": 445,
+          "t": "Jay Stratton’s FIRST-EVER Interview - Before The World Knew His Name",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=9GblwqzGFAY",
+          "d": "56:00"
+        },
+        {
+          "n": 449,
+          "t": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
+          "c": "Jack Osbourne",
+          "u": "https://www.youtube.com/watch?v=FLsJjxsoW6s",
+          "d": "98:45"
+        },
+        {
+          "n": 450,
+          "t": "Former U.S. intel official alleges UAP government cover-up",
+          "c": "CBS News",
+          "u": "https://www.youtube.com/watch?v=EjVJFKq4I2I",
+          "d": "6:32"
+        },
+        {
+          "n": 451,
+          "t": "WE ARE NOT ALONE? Ex-intelligence official says he's CERTAIN alien life exists",
+          "c": "Fox News",
+          "u": "https://www.youtube.com/watch?v=QpB0gbrF0Yk",
+          "d": "11:45"
+        },
+        {
+          "n": 452,
+          "t": "Jay Stratton’s UFO Book: What Does It Really Reveal?",
+          "c": "That UFO Podcast",
+          "u": "https://www.youtube.com/watch?v=ArO8qiGeb1k",
+          "d": "59:17"
+        },
+        {
+          "n": 453,
+          "t": "Jay Stratton & Dan Farah Expose 80 Years of UFO Secrets | Hang Out with Sean Hannity",
+          "c": "Hang Out with Sean Hannity",
+          "u": "https://www.youtube.com/watch?v=V0JWsyvhX9Y",
+          "d": "81:33"
         }
       ],
-      "videoCount": 3,
+      "videoCount": 10,
       "canal": 1,
-      "degree": 5,
+      "degree": 11,
       "name_en": "Jay Stratton",
       "role_en": "",
       "bio_en": "Professional Background: Naval intelligence expert with a long and distinguished career. He served as Director of Intelligence at Naval Information Warfare Systems Command (NAVWAR). His most relevant role for the UAP phenomenon was as the founding interim director of the Department of Defense's UAP Synchronization Management Group (UAP Task Force - UAPTF), preceding his successor Sean Kirkpatrick. Stratton was fundamental in the creation and launch of this official body, establishing initial protocols for the collection and analysis of data on anomalous objects. He also previously led the Naval Intelligence Office (ONI)'s Unidentified Aerial Phenomena Task Force, a less well-known but critical effort that paved the way for the UAPTF.\n\nKey Publications & Statements: In his 2021 interview with John Greenewald Jr. of 'The Black Vault', Stratton provided unprecedented insider views of the government process on UAPs. He confirmed that the famous 'GOFAST' video was captured by an F/A-18 Super Hornet aircraft in 2015 off the U.S. East Coast. He detailed how his team at the ONI initiated a serious investigation after pilots reported encounters with UAPs they described as 'cubes inside spheres'. Stratton emphasized that these objects represented a significant flight safety risk and an 'intelligence gap' that it was his duty to fill. His testimony is crucial because it demonstrates that the Navy's concern about UAPs was genuine, systematic, and dates back years before the topic became public.\n\nMedia Appearances: Jay Stratton's interview at 'The Black Vault' is his most significant public appearance and a foundational piece of evidence. Unlike other officials, he spoke openly about operational details and the timeline of the Navy's internal investigation.",
@@ -2565,6 +2663,7 @@ window.RDC_DATA = {
       "mediaCredit": "Senior CIA Officer: Jim Semivan - Lehto Files",
       "mediaCaption": "Figuras Militares",
       "blocs": [
+        2,
         5,
         10
       ],
@@ -2589,11 +2688,18 @@ window.RDC_DATA = {
           "c": "That UFO Podcast",
           "u": "https://www.youtube.com/watch?v=g-LFwd1U6nE",
           "d": "119:05"
+        },
+        {
+          "n": 446,
+          "t": "3.5 hours of Jacques Vallee’s UFO Theories & Warnings About UFO “Disclosure” (The Government Lied)",
+          "c": "Jason Samosa",
+          "u": "https://www.youtube.com/watch?v=CLSFkCvBl-s",
+          "d": "213:09"
         }
       ],
-      "videoCount": 3,
+      "videoCount": 4,
       "canal": 5,
-      "degree": 4,
+      "degree": 6,
       "name_en": "Jim Semivan",
       "role_en": "",
       "bio_en": "Professional Background: Former senior officer of the Central Intelligence Agency (CIA) with a 25-year career in the clandestine service (Directorate of Operations). Semivan specialized in covert foreign operations, asset handling and counterintelligence. After his CIA retirement, he became co-founder and board member of To The Stars Academy of Arts & Science (TTSA), the vehicle that helped Luis Elizondo and others bring the UAP phenomenon to the mainstream.\n\nKey Publications & Statements: Semivan is co-author of the book Truth (2023) with his wife. In it and in his public statements, he provides a unique perspective that fuses his intelligence experience with a deep personal acceptance of the reality of the phenomenon. He not only confirms that the UAP phenomenon is real and has been of intelligence community interest, but goes further by affirming that it has a fundamental 'paranormal' or 'interdimensional' component. Semivan has recounted personal and family experiences with poltergeist phenomena, apparitions and non-human presences, suggesting that the intelligence behind UAPs may interact with human consciousness and the domestic environment in ways that transcend the merely physical — a position similar to that of Jacques Vallée.\n\nMedia Appearances: Jim Semivan has been a less high-profile figure than other TTSA members, but his appearances carry high impact due to his credentials. He has given in-depth interviews for documentaries and podcasts such as Weaponized and Micah Hanks Program.",
@@ -2975,7 +3081,7 @@ window.RDC_DATA = {
       ],
       "videoCount": 14,
       "canal": 9,
-      "degree": 17,
+      "degree": 16,
       "name_en": "Jake Barber",
       "role_en": "",
       "bio_en": "Professional Background: Former U.S. Army Special Forces helicopter pilot and avionics systems technician. He served in the 160th Special Operations Aviation Regiment (SOAR), known as the 'Night Stalkers', an elite unit tasked with conducting covert and high-risk aviation missions for Special Forces. He subsequently worked as a civilian contractor and avionics technician for the U.S. Air Force's Special Systems Program, involved in the maintenance and testing of classified aircraft technologies, including advanced sensor systems such as the AN/ASQ-236 'Dragon Pod'.\n\nKey Publications & Statements: In his January 2025 interview with Ross Coulthart on NewsNation, Barber claimed under oath that while working as a contractor around 2012, he had access to classified radar data from the 'Dragon Pod' that captured a massive cylindrical object, approximately the size of a football field, flying at hypersonic speeds. He said the object performed impossible maneuvers, including stopping instantly from Mach 2 and then accelerating in a perpendicular direction. He declared that his superiors ordered him to erase all data related to the incident and warned him to forget what he had seen. Barber testified that he was subsequently investigated by the Air Force Office of Special Investigations (AFOSI) and that his home was raided. He stated he was willing '100%' to testify under oath before Congress.\n\nMedia Appearances: Jake Barber's exclusive interview on NewsNation's Reality Check is his main public appearance and has accumulated millions of views.",
@@ -2995,6 +3101,7 @@ window.RDC_DATA = {
       "mediaCaption": "Figuras Militares",
       "blocs": [
         1,
+        2,
         4,
         5,
         6,
@@ -3056,9 +3163,16 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=FFV4mSzFBcU&list=PL6PrA6lo8rJLDQ29IhfY8na0heR9zD-Fu&index=31",
           "d": "21:30"
+        },
+        {
+          "n": 446,
+          "t": "3.5 hours of Jacques Vallee’s UFO Theories & Warnings About UFO “Disclosure” (The Government Lied)",
+          "c": "Jason Samosa",
+          "u": "https://www.youtube.com/watch?v=CLSFkCvBl-s",
+          "d": "213:09"
         }
       ],
-      "videoCount": 8,
+      "videoCount": 9,
       "canal": 5,
       "degree": 4,
       "name_en": "Karl Nell",
@@ -3229,7 +3343,8 @@ window.RDC_DATA = {
       "blocs": [
         3,
         4,
-        13
+        13,
+        15
       ],
       "videos": [
         {
@@ -3259,9 +3374,16 @@ window.RDC_DATA = {
           "c": "Dr. Steven Greer",
           "u": "https://www.youtube.com/watch?v=jAfTY7NuceQ",
           "d": "20:14"
+        },
+        {
+          "n": 437,
+          "t": "Dr. Eric W. Davis | Understanding Z.P.E, Glenn Gaffney, Roswell, Los Alamos & State of Disclosure",
+          "c": "Generation Zed",
+          "u": "https://www.youtube.com/watch?v=pZFrv2lPlcg",
+          "d": "98:33"
         }
       ],
-      "videoCount": 4,
+      "videoCount": 5,
       "canal": 13,
       "degree": 3,
       "name_en": "Colonel Philip J. Corso",
@@ -3352,6 +3474,7 @@ window.RDC_DATA = {
       "mediaCredit": "",
       "mediaCaption": "Científicos e Investigadores",
       "blocs": [
+        1,
         5,
         6,
         9
@@ -3391,9 +3514,16 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=Ylw_NRxJEgM&list=PL6PrA6lo8rJLDQ29IhfY8na0heR9zD-Fu&index=86",
           "d": "55:53"
+        },
+        {
+          "n": 443,
+          "t": "UFO SPHERES: Seen for 500 Years. What Are They?",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=Qi_y-JDE20o",
+          "d": "87:20"
         }
       ],
-      "videoCount": 5,
+      "videoCount": 6,
       "canal": 6,
       "degree": 3,
       "name_en": "Beatriz Villarroel",
@@ -3578,11 +3708,18 @@ window.RDC_DATA = {
           "c": "The Sol Foundation",
           "u": "https://www.youtube.com/watch?v=9azht9pCDwg",
           "d": "18:37"
+        },
+        {
+          "n": 445,
+          "t": "Jay Stratton’s FIRST-EVER Interview - Before The World Knew His Name",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=9GblwqzGFAY",
+          "d": "56:00"
         }
       ],
-      "videoCount": 7,
+      "videoCount": 8,
       "canal": 1,
-      "degree": 11,
+      "degree": 13,
       "name_en": "James Lacatski",
       "role_en": "The 'Doctor of Disclosure' Who Directed the Real UAP Program",
       "bio_en": "Who he is: Dr. James Lacatski is a former intelligence official and rocket scientist from the Defense Intelligence Agency (DIA). He is the creator and director of the Advanced Aerospace Weapon System Applications Program (AAWSAP), the largest-budgeted recognized modern government UAP program: $22 million, active between 2008 and 2012. The name 'AATIP' was actually an alias used for security reasons — AAWSAP is the real program.\n\nWhat he did: Under Lacatski's direction, the program investigated the Tic Tac incident (USS Nimitz), multiple UAP intrusions at U.S. military bases, and centralized scientific research on Skinwalker Ranch for years. In 2021 he published together with Colm Kelleher and George Knapp the book Skinwalkers at the Pentagon: An Insiders' Account of the Secret Government UFO Program, considered by investigative journalism to be the first book written from inside by a former federal UAP program director. In 2024 he published Future Visions with the same co-authors.\n\nWhy it matters: Lacatski represents the first public confirmation by a former federal UAP program director that the United States possesses craft of unknown origin — and of having personally entered one of them. His technical-scientific profile (PhD in Engineering) makes the testimony very difficult to dismiss as sensationalism.\n\nEvidence level: ✅ 5 Confirmed — book published 2021, DIA profile verifiable; claims about recovered craft: 🟢 4 Partially verifiable.",
@@ -3743,7 +3880,9 @@ window.RDC_DATA = {
       "blocs": [
         1,
         3,
-        5
+        5,
+        6,
+        10
       ],
       "videos": [
         {
@@ -3773,11 +3912,25 @@ window.RDC_DATA = {
           "c": "The Sol Foundation",
           "u": "https://www.youtube.com/watch?v=rvV9AHvEyHw",
           "d": "29:29"
+        },
+        {
+          "n": 430,
+          "t": "Founder Of Israeli Space Force Says We Have Agreement With Aliens",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=jMJDFndJAwc",
+          "d": "99:10"
+        },
+        {
+          "n": 435,
+          "t": "What If We’re Wrong About UFOs? | Jeffrey Kripal",
+          "c": "That UFO Podcast",
+          "u": "https://www.youtube.com/watch?v=12Ag2PYcyiA",
+          "d": "83:21"
         }
       ],
-      "videoCount": 4,
+      "videoCount": 6,
       "canal": 1,
-      "degree": 1,
+      "degree": 2,
       "name_en": "John E. Mack",
       "role_en": "The Harvard Psychiatrist Who Paid for Taking Abductions Seriously",
       "bio_en": "Professional Background: Professor of Psychiatry at Harvard Medical School and Pulitzer Prize winner (A Prince of Our Disorder, 1977). Founded the Program for Extraordinary Experience Research (PEER) at Harvard in 1993. He died in September 2004 in London, struck by a drunk driver.\n\nKey Publications & Statements: Mack's books Abduction: Human Encounters with Aliens (1994) and Passport to the Cosmos (1999) presented his clinical analysis of over 200 'experiencers' — individuals who reported alien abduction. Rather than dismissing these accounts as delusion or fabrication, Mack treated them as genuine experiences deserving rigorous phenomenological investigation, while carefully distinguishing between the reality of the experience and its ultimate ontological nature.\n\nHarvard Review: Mack's research triggered an unprecedented review by Harvard Medical School in 1994, seeking grounds to discipline or dismiss him. After 14 months, the Dean of the Medical School sent him a letter reaffirming his academic freedom — the only documented case of Harvard attempting to discipline a tenured professor for the subject matter of their research. The outcome was widely seen as a vindication.\n\nRelevance: John Mack represents the entry of first-tier academic psychiatry into serious engagement with the abduction phenomenon — and the institutional resistance that serious engagement provoked. His Ruwa, Zimbabwe investigation (1994) remains among the most rigorous multi-witness documentation of a collective contact experience.",
@@ -3859,11 +4012,25 @@ window.RDC_DATA = {
           "c": "Jesse Michels",
           "u": "https://www.youtube.com/watch?v=uVVqFg2v7ro",
           "d": "154:06"
+        },
+        {
+          "n": 427,
+          "t": "Astronauts & Aliens: The Full Story",
+          "c": "Area52",
+          "u": "https://www.youtube.com/watch?v=IClps-J_jWk",
+          "d": "55:40"
+        },
+        {
+          "n": 428,
+          "t": "The Japanese Monk That Stole NASA’s UFO Footage! [BANNED FROM THE U.S.]",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=NO-z5BaM61U",
+          "d": "94:40"
         }
       ],
-      "videoCount": 8,
-      "canal": 5,
-      "degree": 11,
+      "videoCount": 10,
+      "canal": 6,
+      "degree": 13,
       "name_en": "Anna Paulina Luna",
       "role_en": "The Congresswoman Who Coordinated the Trump Declassification",
       "bio_en": "Republican Representative for Florida's 13th district, in office since 2023. Air Force veteran and member of the House Oversight Committee. Luna has been one of the most aggressive Congressional advocates for full UAP disclosure, co-leading with Tim Burchett and Eric Burlison the effort to access classified UAP sites and documents.\n\nKey Actions: Luna was part of the delegation of Representatives who visited a classified UAP-related site in 2024 (the visit confirmed by Eric Burlison), and who Jeremy Corbell interviewed after the visit. She has been outspoken about the existence of classified programs beyond Congressional oversight, framing the issue as a matter of constitutional accountability — Congress's right to know what the executive branch is doing with taxpayer funds.\n\nRelevance: As a military veteran (Air Force) and member of the oversight committee, Luna combines personal military credibility with institutional oversight authority — making her part of the most credible congressional bloc on UAP issues.",
@@ -3887,7 +4054,8 @@ window.RDC_DATA = {
         5,
         6,
         9,
-        12
+        12,
+        15
       ],
       "videos": [
         {
@@ -3945,9 +4113,16 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=HZiEFA2h79U",
           "d": "63:16"
+        },
+        {
+          "n": 436,
+          "t": "Dr. Salvatore Pais: Nikola Tesla, M.I.T., John Trump, Rep. Burlison Meeting & More",
+          "c": "Generation Zed",
+          "u": "https://www.youtube.com/watch?v=9c3Ia6-hQ8Y",
+          "d": "57:40"
         }
       ],
-      "videoCount": 8,
+      "videoCount": 9,
       "canal": 1,
       "degree": 9,
       "name_en": "Eric Burlison",
@@ -4000,7 +4175,9 @@ window.RDC_DATA = {
       "mediaCredit": "",
       "mediaCaption": "Figuras Militares",
       "blocs": [
-        2
+        1,
+        2,
+        6
       ],
       "videos": [
         {
@@ -4009,10 +4186,24 @@ window.RDC_DATA = {
           "c": "Jason Samosa",
           "u": "https://www.youtube.com/watch?v=xWmhOHN1HyI",
           "d": "39:33"
+        },
+        {
+          "n": 430,
+          "t": "Founder Of Israeli Space Force Says We Have Agreement With Aliens",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=jMJDFndJAwc",
+          "d": "99:10"
+        },
+        {
+          "n": 444,
+          "t": "Britain's UFO Secrets: The Royal Family, Alien Craft & a Sinister Agenda",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=h0PgbpWVoEM",
+          "d": "76:41"
         }
       ],
-      "videoCount": 1,
-      "canal": 2,
+      "videoCount": 3,
+      "canal": 1,
       "degree": 1,
       "name_en": "Haim Eshed",
       "role_en": "The Israeli General Who Spoke of the 'Galactic Federation'",
@@ -4032,7 +4223,8 @@ window.RDC_DATA = {
       "mediaCredit": "",
       "mediaCaption": "Figuras Militares",
       "blocs": [
-        3
+        3,
+        16
       ],
       "videos": [
         {
@@ -4041,9 +4233,16 @@ window.RDC_DATA = {
           "c": "Area52",
           "u": "https://www.youtube.com/watch?v=B6WFLOIkyho",
           "d": "136:13"
+        },
+        {
+          "n": 441,
+          "t": "Former MOD UFO Investigator Nick Pope's Last Interview with James Fox",
+          "c": "The James Fox Files",
+          "u": "https://www.youtube.com/watch?v=t5ciYmUVaqU",
+          "d": "79:45"
         }
       ],
-      "videoCount": 1,
+      "videoCount": 2,
       "canal": 3,
       "degree": 1,
       "name_en": "Nick Pope",
@@ -4064,7 +4263,8 @@ window.RDC_DATA = {
       "mediaCredit": "",
       "mediaCaption": "Científicos e Investigadores",
       "blocs": [
-        7
+        7,
+        10
       ],
       "videos": [
         {
@@ -4080,9 +4280,16 @@ window.RDC_DATA = {
           "c": "Richard Dolan Intelligent Disclosure",
           "u": "https://www.youtube.com/watch?v=e-mq9lNPsD8",
           "d": "59:58"
+        },
+        {
+          "n": 434,
+          "t": "Remembering Russell Targ | Remote Viewing, the CIA & ESP",
+          "c": "That UFO Podcast",
+          "u": "https://www.youtube.com/watch?v=fXtMxewpgRI",
+          "d": "96:05"
         }
       ],
-      "videoCount": 2,
+      "videoCount": 3,
       "canal": 7,
       "degree": 3,
       "name_en": "Russell Targ",
@@ -4579,6 +4786,285 @@ window.RDC_DATA = {
       "photo": "assets/faces/brandon_fugal.PNG"
     },
     {
+      "id": "paul_smith",
+      "name": "Paul Smith",
+      "role": "Espía psíquico del programa Stargate",
+      "type": "person",
+      "group": "Whistleblowers y Testigos",
+      "bio": "Año de su testimonio en el corpus: 2026 (Area52 / DEBRIEFED ep.106).\n\nQuién es: Mayor retirado del Ejército de EE. UU. y uno de los visores remotos más veteranos del programa clasificado Stargate (Fort Meade, ~7 años desde 1983). Doctor en consciencia y parapsicología, con más de 1.000 sesiones.\n\nQué cuenta: Relata misiones extraordinarias de visión remota: el encuentro del USS Nimitz (Tic Tac) percibido en 2011, seis años antes de que el New York Times lo revelara; las 'sesiones lunares' con una nave aparentemente sintiente que reaccionaba a él; y la localización remota de cuatro supuestas bases militares extraterrestres en la Tierra. Menciona a Ingo Swann y su 'Penetration'.\n\nRelevancia: Aporta el ángulo operativo de la visión remota como activo de inteligencia (Stargate), conectando psi, consciencia y el expediente UAP.",
+      "year": 2026,
+      "media": "https://www.youtube.com/watch?v=bYEpMSSayKE",
+      "mediaCredit": "Dr. Paul Smith - Area52 (DEBRIEFED ep.106)",
+      "mediaCaption": "Whistleblowers y Testigos",
+      "blocs": [
+        3
+      ],
+      "videos": [
+        {
+          "n": 426,
+          "t": "They Located FOUR Extraterrestrial Bases - Dr. Paul Smith | ep.106",
+          "c": "Area52",
+          "u": "https://www.youtube.com/watch?v=bYEpMSSayKE",
+          "d": "181:36"
+        }
+      ],
+      "videoCount": 1,
+      "canal": 3,
+      "degree": 1,
+      "name_en": "Paul Smith",
+      "role_en": "Psychic Spy of the Stargate Program",
+      "bio_en": "Year of his testimony in the corpus: 2026 (Area52 / DEBRIEFED ep.106).\n\nWho he is: A retired U.S. Army Major and one of the longest-serving remote viewers of the classified Stargate program (Fort Meade, ~7 years from 1983). A PhD in consciousness and parapsychology, with over 1,000 sessions.\n\nWhat he describes: Extraordinary remote-viewing missions: the USS Nimitz (Tic Tac) encounter perceived in 2011, six years before the New York Times revealed it; the 'lunar sessions' with an apparently sentient craft that reacted to him; and the remote location of four alleged extraterrestrial military bases on Earth. He mentions Ingo Swann and his 'Penetration'.\n\nRelevance: He brings the operational angle of remote viewing as an intelligence asset (Stargate), linking psi, consciousness and the UAP file.",
+      "group_en": "Whistleblowers & Witnesses"
+    },
+    {
+      "id": "jim_penniston",
+      "name": "Jim Penniston",
+      "role": "El sargento de Bentwaters que tocó el craft",
+      "type": "person",
+      "group": "Whistleblowers y Testigos",
+      "bio": "Año del incidente: 1980 (Rendlesham/Bentwaters; testimonio en 2026 para The James Fox Files).\n\nQuién es: Sargento de seguridad de la USAF implicado en el incidente de Rendlesham/Bentwaters (diciembre de 1980), la mayor base gemela de la OTAN.\n\nQué cuenta: Investigó un craft 'aterrizado, no estrellado' (~2,7 m de largo, ~2 m de alto), de superficie negra opaca por la que se movía 'electricidad', con símbolos grabados que tocó, y que permaneció en tierra unos 45 minutos ante hasta 90 testigos. Describe la orden de silencio, la historia tapadera oficial de un 'avión caído' y el memo del coronel Halt.\n\nRelevancia: Uno de los testimonios militares de contacto físico mejor documentados, piedra angular del caso Rendlesham.",
+      "year": 1980,
+      "media": "https://www.youtube.com/watch?v=IRP0j_eGH-c",
+      "mediaCredit": "Jim Penniston - The James Fox Files",
+      "mediaCaption": "Whistleblowers y Testigos",
+      "blocs": [
+        3,
+        16
+      ],
+      "videos": [
+        {
+          "n": 200,
+          "t": "Alien Encounters With The Real Life X-Files Agent - Nick Pope - DEBRIEFED ep. 34",
+          "c": "Area52",
+          "u": "https://www.youtube.com/watch?v=B6WFLOIkyho",
+          "d": "136:13"
+        },
+        {
+          "n": 442,
+          "t": "\"It Landed, It Wasn't a Crash\" Bentwaters Security Sergeant Jim Penniston",
+          "c": "The James Fox Files",
+          "u": "https://www.youtube.com/watch?v=IRP0j_eGH-c",
+          "d": "53:07"
+        }
+      ],
+      "videoCount": 2,
+      "canal": 3,
+      "degree": 2,
+      "name_en": "Jim Penniston",
+      "role_en": "The Bentwaters Sergeant Who Touched the Craft",
+      "bio_en": "Year of the incident: 1980 (Rendlesham/Bentwaters; testimony in 2026 for The James Fox Files).\n\nWho he is: A USAF security sergeant involved in the Rendlesham/Bentwaters incident (December 1980), NATO's largest twin base.\n\nWhat he describes: He investigated a craft that 'landed, it wasn't a crash' (~9 ft long, ~6.5 ft high), with an opaque black surface across which 'electricity' moved, engraved symbols he touched, and which remained on the ground for about 45 minutes before up to 90 witnesses. He describes the order of silence, the official 'downed aircraft' cover story and Colonel Halt's memo.\n\nRelevance: One of the best-documented military physical-contact testimonies, a cornerstone of the Rendlesham case.",
+      "group_en": "Whistleblowers & Witnesses"
+    },
+    {
+      "id": "jeffrey_kripal",
+      "name": "Jeffrey Kripal",
+      "role": "La divulgación como apocalipsis",
+      "type": "person",
+      "group": "Científicos e Investigadores",
+      "bio": "Año de su testimonio en el corpus: 2026 (Jesse Michels y That UFO Podcast).\n\nQuién es: Catedrático de estudios religiosos en la Universidad Rice y fundador de los 'Archives of the Impossible' (más de un millón de documentos).\n\nQué aporta: Relata su propio 'despertar kundalini' (1989) y defiende tomar en serio ontológicamente las experiencias paranormales/OVNI. Sostiene que la 'divulgación' es, literalmente, el apocalipsis (revelación de la realidad), propone el 'pensamiento imposible', ve los fenómenos religiosos como 'efectos especiales' y asumió completar el libro inacabado de John Mack.\n\nRelevancia: Aporta el marco humanístico-académico: el fenómeno como 'otro ontológico' que se comunica a través de nuestros marcos culturales.",
+      "year": 2026,
+      "media": "https://www.youtube.com/watch?v=wuVIWaU2k_A",
+      "mediaCredit": "Dr. Jeffrey Kripal - Jesse Michels (American Alchemy)",
+      "mediaCaption": "Científicos e Investigadores",
+      "blocs": [
+        5,
+        6,
+        10
+      ],
+      "videos": [
+        {
+          "n": 237,
+          "t": "Jeff Kripal on Paradoxical Thoughts on the UFO Phenomenon from a Historian of Religions",
+          "c": "The Sol Foundation",
+          "u": "https://www.youtube.com/watch?v=lngv8bUkVpQ",
+          "d": "32:49"
+        },
+        {
+          "n": 433,
+          "t": "Religious Scholar: “UFO Disclosure Is THE APOCALYPSE!” (Jeffrey Kripal)",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=wuVIWaU2k_A",
+          "d": "176:21"
+        },
+        {
+          "n": 435,
+          "t": "What If We’re Wrong About UFOs? | Jeffrey Kripal",
+          "c": "That UFO Podcast",
+          "u": "https://www.youtube.com/watch?v=12Ag2PYcyiA",
+          "d": "83:21"
+        }
+      ],
+      "videoCount": 3,
+      "canal": 5,
+      "degree": 1,
+      "name_en": "Jeffrey Kripal",
+      "role_en": "Disclosure as Apocalypse",
+      "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels and That UFO Podcast).\n\nWho he is: A professor of religious studies at Rice University and founder of the 'Archives of the Impossible' (over a million documents).\n\nWhat he brings: He recounts his own 1989 'kundalini awakening' and argues for taking paranormal/UFO experiences ontologically seriously. He holds that 'disclosure' is, literally, the apocalypse (a revelation of reality), proposes 'impossible thinking', sees religious phenomena as 'special effects', and took on completing John Mack's unfinished book.\n\nRelevance: He brings the humanities-academic framework: the phenomenon as an 'ontological other' that communicates through our cultural frames.",
+      "group_en": "Scientists & Researchers"
+    },
+    {
+      "id": "jonathan_caplan",
+      "name": "Jonathan Caplan",
+      "role": "El jurista del secreto británico",
+      "type": "person",
+      "group": "Científicos e Investigadores",
+      "bio": "Año de su testimonio en el corpus: 2026 (Jesse Michels y Weaponized / Corbell & Knapp).\n\nQuién es: Abogado británico (King's Counsel), autor de 'Not To Be Published: UFOs, the World's Best Kept Secret'.\n\nQué aporta: Relata que hace 50 años entregaba 'Flying Saucer Review' al despacho del Príncipe Felipe (que llegó a entrevistar testigos en palacio), remonta el origen del secretismo a la reunión con James Forrestal (1 oct 1947) y al comité Tizard, discute los documentos Majestic 12 y el 'acuerdo con alienígenas' de Haim Eshed, y, como jurista, sostiene que en ciertos casos cabría hablar incluso de asesinato.\n\nRelevancia: Aporta la perspectiva jurídica y británica (realeza, financiación de élites) del secretismo UAP.",
+      "year": 2026,
+      "media": "https://www.youtube.com/watch?v=jMJDFndJAwc",
+      "mediaCredit": "Jonathan Caplan KC - Jesse Michels (American Alchemy)",
+      "mediaCaption": "Científicos e Investigadores",
+      "blocs": [
+        1,
+        6
+      ],
+      "videos": [
+        {
+          "n": 430,
+          "t": "Founder Of Israeli Space Force Says We Have Agreement With Aliens",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=jMJDFndJAwc",
+          "d": "99:10"
+        },
+        {
+          "n": 444,
+          "t": "Britain's UFO Secrets: The Royal Family, Alien Craft & a Sinister Agenda",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=h0PgbpWVoEM",
+          "d": "76:41"
+        }
+      ],
+      "videoCount": 2,
+      "canal": 1,
+      "degree": 1,
+      "name_en": "Jonathan Caplan",
+      "role_en": "The Jurist of British Secrecy",
+      "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels and Weaponized / Corbell & Knapp).\n\nWho he is: A British barrister (King's Counsel), author of 'Not To Be Published: UFOs, the World's Best Kept Secret'.\n\nWhat he brings: He recounts delivering 'Flying Saucer Review' to Prince Philip's office 50 years ago (Philip even interviewed witnesses at the palace), traces the origin of the secrecy to the meeting with James Forrestal (Oct 1, 1947) and the Tizard committee, discusses the Majestic 12 documents and Haim Eshed's 'agreement with aliens', and, as a jurist, argues that in certain cases there could even be grounds to speak of murder.\n\nRelevance: He brings the legal and British angle (royalty, elite funding) of UAP secrecy.",
+      "group_en": "Scientists & Researchers"
+    },
+    {
+      "id": "yasuhiro_hamada",
+      "name": "Yasuhiro Hamada",
+      "role": "El exministro de Defensa de Japón",
+      "type": "person",
+      "group": "Figura política",
+      "bio": "Año de su testimonio en el corpus: 2026 (Jesse Michels).\n\nQuién es: Exministro de Defensa de Japón (responsable del mayor giro de la política defensiva japonesa desde 1945) y primer ministro de Defensa que llevó el tema UAP al parlamento; preside el caucus UAP japonés.\n\nQué cuenta: Admite que la visita extraterrestre es una hipótesis razonable. Aborda OVNIs sobre centrales nucleares (Genkai, Kyushu), datos de radar del caso Japan Airlines (aceleración de 10.000 G) y el escándalo Lockheed de 1975.\n\nRelevancia: El cargo japonés de mayor rango que ha reconocido públicamente el fenómeno, abriendo el frente asiático del expediente.",
+      "year": 2026,
+      "media": "https://www.youtube.com/watch?v=U3bNSUiCvPg",
+      "mediaCredit": "Yasuhiro Hamada - Jesse Michels (American Alchemy)",
+      "mediaCaption": "Figura política",
+      "blocs": [
+        6,
+        9
+      ],
+      "videos": [
+        {
+          "n": 257,
+          "t": "UAP hotspots: Are the US and Japan working together to research UAPs? | Reality Check",
+          "c": "NewsNation",
+          "u": "https://www.youtube.com/watch?v=fHez40_8hUQ",
+          "d": "47:06"
+        },
+        {
+          "n": 431,
+          "t": "Japan’s Defense Minister BREAKS SILENCE On UFOs",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=U3bNSUiCvPg",
+          "d": "59:37"
+        }
+      ],
+      "videoCount": 2,
+      "canal": 6,
+      "degree": 1,
+      "name_en": "Yasuhiro Hamada",
+      "role_en": "Japan's Former Defense Minister",
+      "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels).\n\nWho he is: Japan's former Defense Minister (responsible for the biggest shift in Japanese defense policy since 1945) and the first Defense Minister to bring UAP to parliament; he chairs the Japanese UAP caucus.\n\nWhat he describes: He admits that extraterrestrial visitation is a reasonable hypothesis. He addresses UFOs over nuclear plants (Genkai, Kyushu), radar data from the Japan Airlines case (10,000 G acceleration) and the 1975 Lockheed scandal.\n\nRelevance: The highest-ranking Japanese official to publicly acknowledge the phenomenon, opening the Asian front of the file.",
+      "group_en": "Political Figure"
+    },
+    {
+      "id": "nick_cook",
+      "name": "Nick Cook",
+      "role": "La caza del punto cero",
+      "type": "person",
+      "group": "Periodistas Clave",
+      "bio": "Año de su testimonio en el corpus: 2026 (Jason Samosa).\n\nQuién es: Periodista aeroespacial, exredactor de Jane's Defence Weekly y autor de 'The Hunt for Zero Point'.\n\nQué aporta: Relata cómo una vieja página de revista ('The G-Engines Are Coming') lo llevó a investigar los avances occidentales, nazis y de contratistas en antigravedad; cree que ha habido un avance real, por un programa humano o por tecnología recuperada. Discute los 'platillos nazis', los foo fighters, el sensor 'Windhund' y el imperio SS compartimentado.\n\nRelevancia: Introduce la hipótesis de la propulsión avanzada/antigravedad y el legado tecnológico oculto, en la línea del cluster MH370/ZPE.",
+      "year": 2026,
+      "media": "https://www.youtube.com/watch?v=XlQHxrk7z7k",
+      "mediaCredit": "Nick Cook - Jason Samosa",
+      "mediaCaption": "Periodistas Clave",
+      "blocs": [
+        2,
+        6
+      ],
+      "videos": [
+        {
+          "n": 134,
+          "t": "“We Have Antigravity UFOs!” (ft. Nick Cook)",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=G7Ns4Aq1tVc",
+          "d": "80:12"
+        },
+        {
+          "n": 432,
+          "t": "There’s A Cosmic War Going On Above Your Head (Jason Jorjani Part 3)",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=QjU7FfTcACE",
+          "d": "156:45"
+        },
+        {
+          "n": 448,
+          "t": "\"We've had Anti-Gravity for Decades!\" - Aerospace Expert Blows Whistle on Secret Tech (ft Nick Cook)",
+          "c": "Jason Samosa",
+          "u": "https://www.youtube.com/watch?v=XlQHxrk7z7k",
+          "d": "163:28"
+        }
+      ],
+      "videoCount": 3,
+      "canal": 6,
+      "degree": 2,
+      "name_en": "Nick Cook",
+      "role_en": "The Hunt for Zero Point",
+      "bio_en": "Year of his testimony in the corpus: 2026 (Jason Samosa).\n\nWho he is: An aerospace journalist, former editor at Jane's Defence Weekly and author of 'The Hunt for Zero Point'.\n\nWhat he brings: He recounts how an old magazine page ('The G-Engines Are Coming') led him to investigate Western, Nazi and contractor advances in antigravity; he believes there has been a real breakthrough, whether through a human program or recovered technology. He discusses the 'Nazi saucers', the foo fighters, the 'Windhund' sensor and the compartmentalized SS empire.\n\nRelevance: He introduces the advanced-propulsion/antigravity hypothesis and the hidden technological legacy, in line with the MH370/ZPE cluster.",
+      "group_en": "Key Journalists"
+    },
+    {
+      "id": "dan_farah",
+      "name": "Dan Farah",
+      "role": "El cineasta de 'The Age of Disclosure'",
+      "type": "person",
+      "group": "Periodistas Clave",
+      "bio": "Año de su testimonio en el corpus: 2026 (Hang Out with Sean Hannity, junto a Jay Stratton).\n\nQuién es: Cineasta y productor, director del documental 'The Age of Disclosure' (nº1 en Prime Video).\n\nQué aporta: Junto a Jay Stratton, expone '80 años de secretos OVNI': la afirmación de que EE. UU. posee más de doce craft recuperados de origen no humano, el paso de lo clasificado a contratistas para ingeniería inversa y la diferencia entre un programa clasificado y uno 'negro' (SAP no reconocido).\n\nRelevancia: Lleva el expediente al gran público a través del documental de mayor alcance del momento.",
+      "year": 2026,
+      "media": "https://www.youtube.com/watch?v=V0JWsyvhX9Y",
+      "mediaCredit": "Dan Farah - Hang Out with Sean Hannity",
+      "mediaCaption": "Periodistas Clave",
+      "blocs": [
+        9
+      ],
+      "videos": [
+        {
+          "n": 255,
+          "t": "Marco Rubio, government leaders break silence in 'Age of Disclosure' | Reality Check",
+          "c": "NewsNation",
+          "u": "https://www.youtube.com/watch?v=zR5I8w98srI",
+          "d": "32:25"
+        },
+        {
+          "n": 453,
+          "t": "Jay Stratton & Dan Farah Expose 80 Years of UFO Secrets | Hang Out with Sean Hannity",
+          "c": "Hang Out with Sean Hannity",
+          "u": "https://www.youtube.com/watch?v=V0JWsyvhX9Y",
+          "d": "81:33"
+        }
+      ],
+      "videoCount": 2,
+      "canal": 9,
+      "degree": 1,
+      "name_en": "Dan Farah",
+      "role_en": "The Filmmaker of 'The Age of Disclosure'",
+      "bio_en": "Year of his testimony in the corpus: 2026 (Hang Out with Sean Hannity, alongside Jay Stratton).\n\nWho he is: A filmmaker and producer, director of the documentary 'The Age of Disclosure' (No. 1 on Prime Video).\n\nWhat he brings: Alongside Jay Stratton, he lays out '80 years of UFO secrets': the claim that the U.S. holds more than a dozen recovered craft of non-human origin, the handoff of classified material to contractors for reverse engineering, and the difference between a classified program and a 'black' one (an unacknowledged SAP).\n\nRelevance: He brings the file to the general public through the most far-reaching documentary of the moment.",
+      "group_en": "Key Journalists"
+    },
+    {
       "id": "caso_magenta_italia",
       "name": "Caso Magenta, Italia",
       "role": "El Primer Crash Europeo Documentado",
@@ -4663,7 +5149,8 @@ window.RDC_DATA = {
         7,
         9,
         10,
-        13
+        13,
+        15
       ],
       "videos": [
         {
@@ -4737,9 +5224,9 @@ window.RDC_DATA = {
           "d": "79:30"
         }
       ],
-      "videoCount": 23,
+      "videoCount": 25,
       "canal": 4,
-      "degree": 26,
+      "degree": 29,
       "name_en": "Roswell, New Mexico",
       "role_en": "The Foundational Case of the Modern Era",
       "bio_en": "Event Description: In July 1947, something impacted on rancher Mac Brazel's property, approximately 75 km north of Roswell, New Mexico. Brazel reported the discovery of large swaths of strange, lightweight metallic material to the local sheriff, who contacted the 509th Bomb Group at Roswell Army Air Field — the only air unit in the world at that time in possession of nuclear bombs. Intelligence officer Jesse Marcel Sr. inspected the field and transported the remains to the base. On July 8, public affairs officer Walter Haut, on the orders of base commander Colonel William Blanchard, issued an official press release confirming the recovery of a 'flying disc'. Hours later, General Roger Ramey retracted the statement and presented the remains to the press as a weather balloon.\n\nKey Witnesses: The case has accumulated over one hundred direct and indirect testimonies over decades. Among the most significant: Jesse Marcel Sr. himself, who until his death affirmed having held material that 'was not of this world'; local funeral director Glenn Dennis, who recounted receiving calls from the base hospital asking about small hermetic coffins; and Walter Haut's post-mortem affidavit (signed in 2002, opened after his death in 2005), in which he claimed to have seen both the remains and the recovered bodies in a base hangar.\n\nRelevance & Connections: Roswell is the central pivot of the entire institutional cover-up narrative. The retraction within 24 hours of an official communiqué signed by a colonel of the world's most secret nuclear unit, the immediate classification of military personnel testimonies, and the substitution of the explanation with the Mogul balloon theory constitute the core of the cover-up argument. Congressman Tim Burchett and Senator Marco Rubio have explicitly cited Roswell in 2023 Congressional hearings.\n\nBattelle Memorial Institute and memory metal: From 1948, the Battelle Memorial Institute, the USAF's primary materials research contractor at Wright-Patterson AFB, received contracts for analysis of titanium-nickel alloys with 'shape memory' properties — the same type of material that Major Jesse Marcel and his witnesses described recovering: lightweight sheets that recovered their original shape after being bent.",
@@ -4941,7 +5428,8 @@ window.RDC_DATA = {
       "blocs": [
         3,
         5,
-        9
+        9,
+        16
       ],
       "videos": [
         {
@@ -4971,11 +5459,18 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=21yW_XZR2LU",
           "d": "69:11"
+        },
+        {
+          "n": 442,
+          "t": "\"It Landed, It Wasn't a Crash\" Bentwaters Security Sergeant Jim Penniston",
+          "c": "The James Fox Files",
+          "u": "https://www.youtube.com/watch?v=IRP0j_eGH-c",
+          "d": "53:07"
         }
       ],
-      "videoCount": 4,
+      "videoCount": 5,
       "canal": 9,
-      "degree": 2,
+      "degree": 4,
       "name_en": "Rendlesham Forest, UK",
       "role_en": "The British Roswell",
       "bio_en": "Event Description: Between December 26-28, 1980, military personnel from the twin USAF bases at Bentwaters and Woodbridge, Suffolk, England, experienced a series of encounters with unidentified luminous objects in Rendlesham Forest separating both bases. On the first night, Sergeant Jim Penniston and Airman First Class John Burroughs approached a triangular object resting in the forest, described as a craft approximately three meters tall with hieroglyphs on its surface. Penniston claimed to have touched the object and felt a smooth, warm texture. On the third night, Lieutenant Colonel Charles Halt, the deputy base commander, led a team that documented ground marks at the first landing site and observed luminous objects moving through the forest, including one that sent light beams directly over the base's nuclear weapons storage facility.\n\nOfficial Documentation: Lieutenant Colonel Halt recorded the third-night sighting in real time on an audio cassette that was subsequently declassified and is publicly accessible. Halt also wrote an official memorandum to the British Ministry of Defence that was declassified in 1983 and describes events with notable sobriety. In 2010, Halt signed an affidavit stating that the objects were of extraterrestrial origin and that both the U.S. and U.K. governments had covered up the incident.\n\nRelevance: Rendlesham is the best-documented landing and contact case with military personnel in history, with multiple high-credibility witnesses, real-time audio recording, declassified official documentation and verified ground marks. The fact that one of the objects specifically targeted the nuclear weapons storage facility replicates the pattern of the American nuclear incidents.",
@@ -5000,6 +5495,7 @@ window.RDC_DATA = {
         6,
         7,
         9,
+        10,
         11
       ],
       "videos": [
@@ -5074,9 +5570,9 @@ window.RDC_DATA = {
           "d": "31:59"
         }
       ],
-      "videoCount": 13,
+      "videoCount": 17,
       "canal": 5,
-      "degree": 27,
+      "degree": 31,
       "name_en": "USS Nimitz",
       "role_en": "The Tic Tac and the 5 Observables",
       "bio_en": "Event Description: On November 14, 2004, during training exercises by the Carrier Strike Group 11 off the coast of San Diego, the USS Princeton cruiser's radar had been detecting objects for several days that descended from above 24,000 meters to nearly sea level in seconds, then stopped and remained stationary. Commander David Fravor and Lieutenant Alex Dietrich, in their respective F/A-18F Super Hornets, were dispatched to investigate. Fravor described a white oval object approximately 12 meters long, without control surfaces, without visible propulsion, that disturbed the water beneath it. When Fravor attempted to approach in a spiral, the object reacted and positioned itself in front of his aircraft in fractions of a second, before disappearing. Minutes later, the Princeton located the same object over 100 km away — at the prearranged rendezvous point of the naval exercises, a detail the pilots described as particularly disturbing.\n\nTechnical Evidence: The FLIR (Forward-Looking Infrared) sensor of the support aircraft captured what became known as the 'FLIR1' or 'Tic Tac' video, officially declassified by the Department of Defense in April 2020. This is the most well-known of the three DoD-declassified videos and was the trigger for the 2017 New York Times article that changed the global narrative.\n\nPhysical Calculations (Dr. Knuth, 2019): Physicist Kevin Knuth published in the journal Entropy a quantitative analysis: the Tic Tac descended from 28,000 feet to sea level in 78 seconds, implying a minimum acceleration of 5,400 G (a human pilot loses consciousness at 16 G; an F-35 structurally disintegrates at 13 G) and an estimated power of 1,100 gigawatts — more than 10 times the total nuclear output of the United States. The kinetic energy paradox of its deceleration without observable emission makes the case an open physics problem.",
@@ -5186,7 +5682,8 @@ window.RDC_DATA = {
       "blocs": [
         3,
         5,
-        9
+        9,
+        16
       ],
       "videos": [
         {
@@ -5216,11 +5713,18 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=21yW_XZR2LU",
           "d": "69:11"
+        },
+        {
+          "n": 442,
+          "t": "\"It Landed, It Wasn't a Crash\" Bentwaters Security Sergeant Jim Penniston",
+          "c": "The James Fox Files",
+          "u": "https://www.youtube.com/watch?v=IRP0j_eGH-c",
+          "d": "53:07"
         }
       ],
-      "videoCount": 4,
+      "videoCount": 5,
       "canal": 9,
-      "degree": 7,
+      "degree": 9,
       "name_en": "Rendlesham-Woodbridge",
       "role_en": "The Nuclear Storage Area and the Light Beams",
       "bio_en": "Event Description: On the third night of the Rendlesham Forest incident, Lieutenant Colonel Charles Halt and his team observed a luminous object sending surgically precise light beams directly toward the Weapons Storage Area (WSA) of RAF Woodbridge base — the NATO tactical nuclear weapons storage facility on British soil. This WSA stored dozens of B61 gravity nuclear bombs assigned to USAF in Europe at the time. According to Halt, the precision of the beams was such that they appeared to be deliberately scanning the storage facilities.\n\nStrategic Context: Woodbridge was in 1980 one of NATO's most important tactical nuclear storage facilities in Europe, during the heightened tension of the Second Cold War following the Soviet invasion of Afghanistan (1979). The object's apparent specific interest in the nuclear storage replicating exactly the Malmstrom pattern was not overlooked in subsequent analyses.\n\nRelevance and Connections: The pattern of interaction between unidentified objects and nuclear arsenals on both sides of the Atlantic, over decades and regardless of the political context, is one of the strongest arguments for the coherence and intelligence of the phenomenon. This was formally presented at the Citizen Hearing on Disclosure (Washington D.C., 2013) by Robert Hastings and six former military officers.",
@@ -5564,7 +6068,8 @@ window.RDC_DATA = {
         7,
         9,
         10,
-        13
+        13,
+        15
       ],
       "videos": [
         {
@@ -5638,9 +6143,9 @@ window.RDC_DATA = {
           "d": "20:19"
         }
       ],
-      "videoCount": 24,
+      "videoCount": 25,
       "canal": 4,
-      "degree": 28,
+      "degree": 29,
       "name_en": "Bob Lazar and Area 51",
       "role_en": "The First Major Technical Leak",
       "bio_en": "Event Description: In 1989, self-declared physicist Bob Lazar was interviewed by journalist George Knapp of KLAS-TV in Las Vegas, initially hiding his identity. Lazar claimed to have worked at a classified facility designated S-4, located at Papoose Lake adjacent to the known Area 51 (Groom Lake), for the Department of the Navy. According to his account, his task was reverse engineering of a propulsion system based on gravitational field manipulation, using an unknown fuel element with properties matching those of Element 115 (Moscovium) — not synthesised until 2003, fourteen years after his claims.\n\nThe Element 115 Prediction: Lazar's 1989 description of Element 115 with properties including antimatter emission was made when the element was theoretical and its synthesis considered decades away. Its 2003 synthesis by Russian and Swedish researchers, though not confirming the exotic properties Lazar described, is the most frequently cited point by his defenders as evidence of genuine technical knowledge.\n\nCredibility and Controversy: Lazar's academic records (he claims degrees from MIT and Caltech) cannot be verified. However, Knapp verified he had a work contract from the Department of the Navy at Area 51, and several witnesses corroborated having seen him at the facilities. The Lazar case remains among the most polarising: either the greatest fraud in the history of ufology, or the most significant technical leak ever made. No satisfying middle ground exists.",
@@ -5941,6 +6446,7 @@ window.RDC_DATA = {
       "mediaCaption": "Audiencias y Divulgación",
       "blocs": [
         1,
+        2,
         4,
         5,
         6,
@@ -6022,9 +6528,9 @@ window.RDC_DATA = {
           "d": "214:48"
         }
       ],
-      "videoCount": 39,
-      "canal": 4,
-      "degree": 57,
+      "videoCount": 41,
+      "canal": 6,
+      "degree": 59,
       "name_en": "David Grusch",
       "role_en": "The Whistleblower Who Changed Everything",
       "bio_en": "See the David Grusch person node for full biography. This node represents the event of Grusch's 2023 public testimony and its aftermath.",
@@ -6940,7 +7446,8 @@ window.RDC_DATA = {
         5,
         6,
         7,
-        13
+        13,
+        16
       ],
       "videos": [
         {
@@ -7014,9 +7521,9 @@ window.RDC_DATA = {
           "d": "18:37"
         }
       ],
-      "videoCount": 13,
+      "videoCount": 15,
       "canal": 4,
-      "degree": 10,
+      "degree": 16,
       "name_en": "Project Sign, Grudge and Blue Book",
       "role_en": "The Official Cover-up Trilogy",
       "bio_en": "Overview: The three successive U.S. Air Force programs to officially investigate UFO sightings, spanning 1947–1969.\n\nProject Sign (1947–1949): The first formal USAF investigation. Its initial 'Estimate of the Situation' reportedly concluded the extraterrestrial hypothesis was the most plausible — a conclusion rejected and destroyed by General Hoyt Vandenberg.\n\nProject Grudge (1949–1951): Sign's successor, with an explicit 'debunking' mandate. Its final report concluded that all UFO sightings could be explained as conventional phenomena. The scientific conclusion was predetermined.\n\nProject Blue Book (1952–1969): The longest-running official program. Led most famously by J. Allen Hynek (initially as a skeptic, later a critic), it catalogued over 12,000 cases, leaving 701 as officially 'unidentified'. The program was closed in 1969 following the Condon Report. The Bolander memo revealed that the most sensitive cases were being handled outside Blue Book through separate channels.\n\nRelevance: The trilogy is the institutional foundation of the stigma: three successive programs designed not to find the truth but to manage public perception, sacrificing scientific integrity for national security optics.",
@@ -7133,11 +7640,18 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=HZiEFA2h79U",
           "d": "63:16"
+        },
+        {
+          "n": 430,
+          "t": "Founder Of Israeli Space Force Says We Have Agreement With Aliens",
+          "c": "Jesse Michels",
+          "u": "https://www.youtube.com/watch?v=jMJDFndJAwc",
+          "d": "99:10"
         }
       ],
-      "videoCount": 9,
+      "videoCount": 10,
       "canal": 4,
-      "degree": 11,
+      "degree": 14,
       "name_en": "MJ-12 / Majestic 12",
       "role_en": "The Alleged Secret Committee",
       "bio_en": "Overview: MJ-12 (also known as Majestic 12, MAJIC, or Majority 12) refers to an alleged secret committee supposedly established by President Truman after the Roswell crash in 1947 to manage recovered UAP materials and technology. The committee allegedly consisted of 12 senior government officials, military officers and scientists including Vannevar Bush, James Forrestal, Roscoe Hillenkoetter and Nathan Twining.\n\nThe Documents: In 1984, researcher Jaime Shandera received a roll of undeveloped film containing what purported to be classified documents describing MJ-12's creation and operations. These 'MJ-12 documents' have been the subject of intense debate: some researchers (Stanton Friedman) argued they were authentic; others (Philip Klass, Joe Nickell) argued they were fabrications. The FBI investigated and concluded the documents were 'bogus'.\n\nRelevance: Regardless of the documents' authenticity, the MJ-12 concept has proven influential. Multiple credible sources — including Eric Davis and Karl Nell — have confirmed the existence of compartmentalised UAP programs operating outside normal oversight channels, suggesting the core concept (secret management of recovered materials) may be accurate even if the specific documents are forgeries.",
@@ -7235,9 +7749,9 @@ window.RDC_DATA = {
           "d": "168:44"
         }
       ],
-      "videoCount": 16,
+      "videoCount": 17,
       "canal": 6,
-      "degree": 20,
+      "degree": 22,
       "name_en": "AATIP",
       "role_en": "Advanced Aerospace Threat Identification Program",
       "bio_en": "Overview: AATIP (Advanced Aerospace Threat Identification Program) was a classified U.S. Department of Defense program, running from 2007 to 2012, with an annual budget of $22 million. It was reportedly the public-facing name for the deeper AAWSAP program run by James Lacatski and contracted to Robert Bigelow's company BAASS (Bigelow Aerospace Advanced Space Studies).\n\nKey Activities: AATIP investigated UAP encounters reported by military personnel, analysed sensor data from events like the USS Nimitz Tic Tac, and produced a series of scientific studies (the DIRDs — Defense Intelligence Reference Documents) on advanced propulsion concepts. These studies, written by leading physicists including Hal Puthoff, Eric Davis and others, explored theoretical bases for UAP capabilities.\n\nLuis Elizondo's Role: Elizondo served as de facto director of AATIP within the Pentagon. His 2017 resignation letter to Secretary Mattis, criticising bureaucratic obstruction of UAP research, was the catalyst for the New York Times exposé. The revelation of AATIP's existence in December 2017 permanently shifted the public and institutional conversation about UAPs.\n\nRelevance: AATIP is the bridge between decades of informal UFO investigation and the modern era of formal Congressional oversight.",
@@ -7337,7 +7851,7 @@ window.RDC_DATA = {
           "d": "71:23"
         }
       ],
-      "videoCount": 28,
+      "videoCount": 29,
       "canal": 1,
       "degree": 42,
       "name_en": "UAPTF and AARO",
@@ -7437,9 +7951,9 @@ window.RDC_DATA = {
           "d": "139:08"
         }
       ],
-      "videoCount": 21,
+      "videoCount": 23,
       "canal": 6,
-      "degree": 10,
+      "degree": 11,
       "name_en": "Project Stargate (CIA/DIA)",
       "role_en": "Psychic Spying as Intelligence Asset",
       "bio_en": "Overview: Project Stargate was a classified U.S. government program that investigated remote viewing (extrasensory perception) as a potential intelligence-gathering tool. Active from approximately 1972 to 1995, it was funded and operated by the CIA and DIA (Defense Intelligence Agency), and conducted primarily at Stanford Research Institute (SRI International) under physicists Hal Puthoff and Russell Targ.\n\nKey Activities: Remote viewers — including Joe McMoneagle (Remote Viewer #001), Ingo Swann, Pat Price and others — were trained and used for operational intelligence tasks: locating hostages, identifying foreign military installations, and investigating anomalous phenomena including UFOs. The program's existence was publicly acknowledged when it was declassified in 1995.\n\nScientific Evidence: A 1995 review by the American Institutes for Research concluded the program had produced statistically significant results in controlled experiments but that 'the information provided has not been useful' for operational intelligence. Proponents argued the review's criteria were biased against positive results.\n\nRelevance: Stargate proves that the U.S. national security apparatus took seriously phenomena — extrasensory perception, consciousness beyond the brain — that mainstream science dismissed. For UAP researchers, this willingness to invest sustained resources in 'impossible' capabilities is evidence of a broader pattern of studying phenomena that officially 'don't exist'.",
@@ -7559,7 +8073,7 @@ window.RDC_DATA = {
           "d": "58:21"
         }
       ],
-      "videoCount": 29,
+      "videoCount": 30,
       "canal": 6,
       "degree": 29,
       "name_en": "The CIA and the UFO Phenomenon",
@@ -7580,8 +8094,10 @@ window.RDC_DATA = {
       "mediaCaption": "Contratistas de Defensa",
       "blocs": [
         1,
+        2,
         4,
         5,
+        6,
         7,
         9,
         11,
@@ -7659,9 +8175,9 @@ window.RDC_DATA = {
           "d": "57:51"
         }
       ],
-      "videoCount": 15,
+      "videoCount": 19,
       "canal": 4,
-      "degree": 27,
+      "degree": 32,
       "name_en": "Lockheed Martin / Skunk Works",
       "role_en": "The World's Most Advanced Classified Programs",
       "bio_en": "Overview: Lockheed Martin's Advanced Development Programs (ADP), known as Skunk Works, is the legendary classified aircraft development division responsible for the U-2, SR-71 Blackbird and F-117 Nighthawk. Multiple whistleblowers have alleged that Skunk Works has also been involved in the reverse engineering of recovered UAP technology.\n\nKey Whistleblower Testimony: Ben Rich, the second director of Skunk Works (1975–1991), reportedly made statements before his death in 1995 suggesting the program had indeed worked on non-human technology. Most famously, he allegedly wrote in a letter: 'We already have the means to travel among the stars, but these technologies are locked up in black projects and it would take an Act of God to ever get them out to benefit humanity.' The letter's authenticity is disputed.\n\nDavid Grusch's Allegations: In his 2023 Congressional testimony, Grusch specifically mentioned Lockheed Martin as one of the private contractors to which UAP programs and materials had allegedly been transferred, beyond Congressional oversight.\n\nRelevance: Skunk Works represents the intersection of legitimate advanced aviation research and alleged UAP reverse engineering — the plausible institutional framework within which non-human technology could have been studied in strict secrecy for decades.",
@@ -7680,6 +8196,7 @@ window.RDC_DATA = {
       "mediaCaption": "Contratistas de Defensa",
       "blocs": [
         1,
+        2,
         4,
         13
       ],
@@ -7725,11 +8242,25 @@ window.RDC_DATA = {
           "c": "Dr. Steven Greer",
           "u": "https://www.youtube.com/watch?v=ua0MMXJl3FM",
           "d": "72:05"
+        },
+        {
+          "n": 445,
+          "t": "Jay Stratton’s FIRST-EVER Interview - Before The World Knew His Name",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=9GblwqzGFAY",
+          "d": "56:00"
+        },
+        {
+          "n": 446,
+          "t": "3.5 hours of Jacques Vallee’s UFO Theories & Warnings About UFO “Disclosure” (The Government Lied)",
+          "c": "Jason Samosa",
+          "u": "https://www.youtube.com/watch?v=CLSFkCvBl-s",
+          "d": "213:09"
         }
       ],
-      "videoCount": 6,
+      "videoCount": 8,
       "canal": 4,
-      "degree": 12,
+      "degree": 15,
       "name_en": "Northrop Grumman and Tejon Ranch",
       "role_en": "The Hidden Programs in the Desert",
       "bio_en": "Overview: Northrop Grumman (previously Northrop Corporation) is one of the largest U.S. defense contractors and developer of advanced stealth and aerospace systems including the B-2 Spirit and B-21 Raider. It has been linked to UAP programs through multiple independent channels.\n\nTejon Ranch Connection: Multiple sources — including UAP researcher UAP Gerb and testimony compiled by investigative journalists — have alleged that Northrop Grumman's Tejon Ranch facility in California's Tehachapi Mountains houses classified programs involving recovered UAP technology, accessed through underground facilities. The area is known locally for unusual aerial sightings.\n\nWhistleblower Allegations: In Grusch's Congressional testimony, Northrop Grumman was among the contractors specifically named as allegedly holding recovered UAP materials. Former military personnel who worked near Tejon have described unusual aircraft and technology that does not correspond to any publicly acknowledged program.\n\nRelevance: The Northrop-Tejon connection represents the 'legacy programs' concept: ongoing classified research into recovered UAP technology that has been transferred to the private sector and is therefore beyond normal Congressional budget oversight.",
@@ -7854,9 +8385,16 @@ window.RDC_DATA = {
           "c": "Dr. Steven Greer",
           "u": "https://www.youtube.com/watch?v=ua0MMXJl3FM",
           "d": "72:05"
+        },
+        {
+          "n": 453,
+          "t": "Jay Stratton & Dan Farah Expose 80 Years of UFO Secrets | Hang Out with Sean Hannity",
+          "c": "Hang Out with Sean Hannity",
+          "u": "https://www.youtube.com/watch?v=V0JWsyvhX9Y",
+          "d": "81:33"
         }
       ],
-      "videoCount": 9,
+      "videoCount": 10,
       "canal": 4,
       "degree": 7,
       "name_en": "Boeing and the Ghost of Advanced Propulsion",
@@ -7955,9 +8493,9 @@ window.RDC_DATA = {
           "d": "168:38"
         }
       ],
-      "videoCount": 10,
+      "videoCount": 12,
       "canal": 5,
-      "degree": 10,
+      "degree": 15,
       "name_en": "Bigelow Aerospace / BAASS",
       "role_en": "The Billionaire's UAP Laboratory",
       "bio_en": "Overview: Bigelow Aerospace, founded by real estate billionaire Robert Bigelow, was the primary contractor for the Pentagon's AAWSAP UAP research program (2008–2012). Its subsidiary BAASS (Bigelow Aerospace Advanced Space Studies) received $22 million in government contracts to conduct UAP investigation, including the study of Skinwalker Ranch.\n\nBigelow's Public Statements: In a 2017 CBS 60 Minutes interview, Bigelow stated he was 'absolutely convinced' that extraterrestrials exist and have visited Earth, and that there is an 'invisible' reality alongside ours. He stated money he spent on UAP research was 'an enormous amount' beyond the government contracts.\n\nThe BAASS Work: Under the AAWSAP contract, BAASS produced over 100 technical reports, employed physicists, biologists and psychologists, and investigated Skinwalker Ranch as a 'living laboratory' of anomalous phenomena. The full scope of the BAASS reports remains classified.\n\nRelevance: Bigelow/BAASS represents the privatisation of UAP research — a billionaire funding serious scientific investigation of phenomena the mainstream scientific establishment refused to study, through a classified government contract that kept the work outside academic scrutiny.",
@@ -8037,9 +8575,16 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=F2NfXgv8x1E",
           "d": "41:43"
+        },
+        {
+          "n": 446,
+          "t": "3.5 hours of Jacques Vallee’s UFO Theories & Warnings About UFO “Disclosure” (The Government Lied)",
+          "c": "Jason Samosa",
+          "u": "https://www.youtube.com/watch?v=CLSFkCvBl-s",
+          "d": "213:09"
         }
       ],
-      "videoCount": 8,
+      "videoCount": 9,
       "canal": 2,
       "degree": 7,
       "name_en": "To The Stars Academy (TTSA)",
@@ -8468,9 +9013,9 @@ window.RDC_DATA = {
           "d": "55:24"
         }
       ],
-      "videoCount": 13,
-      "canal": 1,
-      "degree": 21,
+      "videoCount": 17,
+      "canal": 10,
+      "degree": 25,
       "name_en": "Skinwalker Ranch",
       "role_en": "The Living Laboratory of the Phenomenon",
       "bio_en": "Overview: Skinwalker Ranch (also known as Sherman Ranch) is a 512-acre property in the Uinta Basin, Utah, famous for an extraordinary concentration of reported anomalous phenomena: UFO sightings, cattle mutilations, poltergeist activity, unusual animal behaviour and apparent interdimensional entities. It was purchased by Robert Bigelow in 1996 specifically to study these phenomena.\n\nScientific Investigation: The National Institute for Discovery Science (NIDS), Bigelow's private research organisation, stationed scientists at the ranch from 1996 to 2004. Their findings, later published in the book Hunt for the Skinwalker (2005) by Colm Kelleher and George Knapp, documented hundreds of anomalous events witnessed by trained observers — but the phenomena seemed to 'respond' to surveillance, becoming less active when heavily monitored.\n\nAAWSAP and the DIA: Under the AAWSAP contract (2008–2012), Skinwalker Ranch became the 'field laboratory' for government-funded UAP research. DIA personnel visited the ranch and multiple AAWSAP reports were based on observations there. Dr. James Lacatski, AAWSAP's director, has stated he personally witnessed an anomalous object at the ranch.\n\nRelevance: Skinwalker Ranch is significant because it presents the UAP phenomenon in a concentrated, seemingly permanent location — suggesting the phenomenon is not random but geographically anchored in ways that could allow controlled scientific study.",
@@ -8816,10 +9361,20 @@ window.RDC_DATA = {
       "media": "https://www.youtube.com/watch?v=8TYMQOUDQBo&t=91s",
       "mediaCredit": "Salvatore Pais: Las Patentes de la Marina y la Propulsión Imposible",
       "mediaCaption": "Contratistas de Defensa",
-      "blocs": [],
-      "videos": [],
-      "videoCount": 0,
-      "canal": 0,
+      "blocs": [
+        15
+      ],
+      "videos": [
+        {
+          "n": 436,
+          "t": "Dr. Salvatore Pais: Nikola Tesla, M.I.T., John Trump, Rep. Burlison Meeting & More",
+          "c": "Generation Zed",
+          "u": "https://www.youtube.com/watch?v=9c3Ia6-hQ8Y",
+          "d": "57:40"
+        }
+      ],
+      "videoCount": 1,
+      "canal": 15,
       "degree": 1,
       "name_en": "The Navy Patents",
       "role_en": "Future Propulsion in the Public Record",
@@ -9378,11 +9933,18 @@ window.RDC_DATA = {
           "c": "NewsNation",
           "u": "https://www.youtube.com/watch?v=F2NfXgv8x1E",
           "d": "41:43"
+        },
+        {
+          "n": 446,
+          "t": "3.5 hours of Jacques Vallee’s UFO Theories & Warnings About UFO “Disclosure” (The Government Lied)",
+          "c": "Jason Samosa",
+          "u": "https://www.youtube.com/watch?v=CLSFkCvBl-s",
+          "d": "213:09"
         }
       ],
-      "videoCount": 7,
+      "videoCount": 8,
       "canal": 2,
-      "degree": 6,
+      "degree": 7,
       "name_en": "TTSA and the Army Contract",
       "role_en": "To the Stars Academy",
       "bio_en": "Overview: To The Stars Academy of Arts & Science (TTSA) was founded in 2017 by musician Tom DeLonge, bringing together former senior intelligence and defense officials including Luis Elizondo, Christopher Mellon, Hal Puthoff and Jim Semivan. Its stated mission was to advance research on UAPs and related technologies through a combination of public engagement and private research.\n\nThe Navy Videos and Disclosure: TTSA was the vehicle through which the Tic Tac, Gimbal and GoFast videos were made public, coordinating their release with the December 2017 New York Times articles. This coordinated release — timed and structured to maximise impact — was subsequently described by participants as a deliberate 'disclosure operation'.\n\nArmy CRADA Contract: In 2019, TTSA announced a Cooperative Research and Development Agreement (CRADA) with the U.S. Army to research 'materials' provided by TTSA — a contract that suggested the company possessed actual physical materials of interest to the military, though details remain undisclosed.\n\nRelevance: TTSA's significance lies in its hybrid nature: a public company staffed by intelligence insiders, acting as a bridge between the classified world and the public sphere, and apparently possessing physical materials that warranted an official Army research contract.",
@@ -9700,6 +10262,7 @@ window.RDC_DATA = {
       "mediaCaption": "Northrop Grumman TRW UAP",
       "blocs": [
         1,
+        2,
         4,
         13
       ],
@@ -9745,11 +10308,25 @@ window.RDC_DATA = {
           "c": "Dr. Steven Greer",
           "u": "https://www.youtube.com/watch?v=ua0MMXJl3FM",
           "d": "72:05"
+        },
+        {
+          "n": 445,
+          "t": "Jay Stratton’s FIRST-EVER Interview - Before The World Knew His Name",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=9GblwqzGFAY",
+          "d": "56:00"
+        },
+        {
+          "n": 446,
+          "t": "3.5 hours of Jacques Vallee’s UFO Theories & Warnings About UFO “Disclosure” (The Government Lied)",
+          "c": "Jason Samosa",
+          "u": "https://www.youtube.com/watch?v=CLSFkCvBl-s",
+          "d": "213:09"
         }
       ],
-      "videoCount": 6,
+      "videoCount": 8,
       "canal": 4,
-      "degree": 12,
+      "degree": 15,
       "name_en": "Northrop Grumman",
       "role_en": "The Tejon Ranch Programs",
       "bio_en": "See the Northrop Grumman and Tejon Ranch node for full background. This node specifically represents the corporate entity Northrop Grumman and its role across multiple classified programs beyond the Tejon Ranch facility — including stealth technology, advanced sensors and the B-21 Raider bomber.\n\nUAP Relevance: Multiple whistleblowers, including David Grusch and Matthew Brown, have specifically named Northrop Grumman as one of the defence contractors allegedly holding recovered UAP materials and conducting reverse engineering programs. Brown specifically identified a former Northrop Grumman official (ex-deputy SAPCO of DARPA) as a key figure in coordinating responses against UAP whistleblowers.",
@@ -10242,11 +10819,29 @@ window.RDC_DATA = {
       "media": "https://www.youtube.com/watch?v=9p99lTsC7wQ",
       "mediaCredit": "UAP Gerb – SAIC & UFO Legacy Programs (AAWSAP/AATIP context)",
       "mediaCaption": "Programas Gubernamentales",
-      "blocs": [],
-      "videos": [],
-      "videoCount": 0,
-      "canal": 0,
-      "degree": 1,
+      "blocs": [
+        1,
+        7
+      ],
+      "videos": [
+        {
+          "n": 439,
+          "t": "Inside the BAASS Papers: What the New UAP Files Reveal",
+          "c": "Richard Dolan Intelligent Disclosure",
+          "u": "https://www.youtube.com/watch?v=LeS2PJ3hdlI",
+          "d": "58:34"
+        },
+        {
+          "n": 445,
+          "t": "Jay Stratton’s FIRST-EVER Interview - Before The World Knew His Name",
+          "c": "Jeremy Corbell",
+          "u": "https://www.youtube.com/watch?v=9GblwqzGFAY",
+          "d": "56:00"
+        }
+      ],
+      "videoCount": 2,
+      "canal": 1,
+      "degree": 2,
       "name_en": "AAWSAP",
       "role_en": "The Real Pentagon UAP Program",
       "bio_en": "Overview: AAWSAP (Advanced Aerospace Weapon System Applications Program) was the classified predecessor to the publicly named AATIP, awarded as a $22 million DIA contract to Robert Bigelow's BAASS in 2008 and running until 2012. Created and directed by Dr. James Lacatski of the DIA, it was the most comprehensive and expensive government UAP research programme ever acknowledged.\n\nScope: AAWSAP investigated not just UAP sightings but a broad range of anomalous phenomena, including cattle mutilations, poltergeist activity and the full gamut of experiences at Skinwalker Ranch. This breadth — far beyond standard aeronautical analysis — was a deliberate choice by Lacatski, who believed the phenomenon required a holistic scientific approach.\n\nThe 38 DIRDs: Under AAWSAP, 38 Defense Intelligence Reference Documents (DIRDs) were produced by leading physicists covering topics including warp drive, wormhole physics, traversable wormholes, dark energy and inertial mass reduction — effectively a classified physics crash course in UAP propulsion concepts.\n\nRelevance: AAWSAP is significant because it demonstrates the U.S. government's willingness to fund serious, expensive research into phenomena that officially did not exist — and to commission theoretical physics work that presupposes the reality of UAP propulsion.",
@@ -10528,9 +11123,9 @@ window.RDC_DATA = {
           "d": "112:15"
         }
       ],
-      "videoCount": 87,
+      "videoCount": 93,
       "canal": 6,
-      "degree": 30,
+      "degree": 34,
       "name_en": "American Alchemy (Jesse Michels)",
       "role_en": "Gonzo Journalism + UAP Investigation",
       "bio_en": "YouTube channel and production company run by filmmaker Jesse Michels (formerly of Yes Theory). American Alchemy produces long-form documentary interviews with key UAP figures — including David Grusch, Bob Lazar, Bob Salas, Ross Coulthart, Karl Nell, Diana Pasulka and dozens of others — combining personal access journalism with technical depth. Known for extracting candid on-camera admissions from sources who are otherwise guarded in conventional media settings. One of the primary channels in the RDC corpus.",
@@ -10727,9 +11322,9 @@ window.RDC_DATA = {
           "d": "93:37"
         }
       ],
-      "videoCount": 13,
+      "videoCount": 16,
       "canal": 1,
-      "degree": 9,
+      "degree": 13,
       "name_en": "Jeremy Corbell",
       "role_en": "Documentary Filmmaker and UAP Investigator",
       "bio_en": "Jeremy Corbell's individual YouTube channel, separate from Weaponized, covering his documentary work and standalone UAP investigations including films on Bob Lazar, the Varginha case, and multiple whistleblower interviews.",
@@ -10826,7 +11421,7 @@ window.RDC_DATA = {
           "d": "67:37"
         }
       ],
-      "videoCount": 23,
+      "videoCount": 26,
       "canal": 2,
       "degree": 4,
       "name_en": "Jason Samosa",
@@ -10925,9 +11520,9 @@ window.RDC_DATA = {
           "d": "163:17"
         }
       ],
-      "videoCount": 36,
+      "videoCount": 38,
       "canal": 3,
-      "degree": 10,
+      "degree": 12,
       "name_en": "Area52 / DEBRIEFED",
       "role_en": "Long-form Expert Interviews",
       "bio_en": "DEBRIEFED is a long-format interview series produced by the Area52 channel, featuring extended in-depth conversations with UAP researchers, whistleblowers and subject matter experts. Episodes regularly run 2–3 hours and cover technical topics in depth. Known for interviews with figures including Eric Davis, Hal Puthoff, David Icke, Angela Ford, Joe McMoneagle and others.",
@@ -11123,9 +11718,9 @@ window.RDC_DATA = {
           "d": "61:07"
         }
       ],
-      "videoCount": 44,
+      "videoCount": 46,
       "canal": 7,
-      "degree": 15,
+      "degree": 20,
       "name_en": "Richard Dolan Intelligent Disclosure",
       "role_en": "Historical and Analytical UAP Commentary",
       "bio_en": "Richard Dolan's YouTube channel, providing historical analysis, current event commentary, and interviews on the UAP/UFO phenomenon. Dolan brings a historian's perspective — situating events within the broader 75+ year institutional history of government UAP management. One of the oldest and most consistently produced UAP media platforms.",
@@ -11519,9 +12114,9 @@ window.RDC_DATA = {
           "d": "55:24"
         }
       ],
-      "videoCount": 30,
+      "videoCount": 33,
       "canal": 10,
-      "degree": 22,
+      "degree": 24,
       "name_en": "That UFO Podcast",
       "role_en": "Spanish-Language UAP Coverage",
       "bio_en": "Spanish-language UAP podcast and YouTube channel covering major developments in the field with a focus on accessibility for Spanish-speaking audiences. Features interviews with researchers including Garry Nolan, Jim Semivan, Joe McMoneagle, Diana Walsh Pasulka, Karl Nell, John Ramirez and others, providing Spanish-language access to primary source material.",
@@ -11801,12 +12396,101 @@ window.RDC_DATA = {
         "desc": "Third Eye Drops · Michael Phillip — conversaciones sobre conciencia, fenómeno y experiencia.",
         "desc_en": "Third Eye Drops · Michael Phillip — conversations on consciousness, the phenomenon, and experience."
       }
+    },
+    {
+      "id": "ch_generation_zed",
+      "name": "Generation Zed",
+      "role": "Canal / Fuente",
+      "type": "channel",
+      "group": "Canal",
+      "bio": "",
+      "year": null,
+      "media": null,
+      "mediaCredit": "",
+      "mediaCaption": "",
+      "blocs": [
+        15
+      ],
+      "videos": [
+        {
+          "n": 436,
+          "t": "Dr. Salvatore Pais: Nikola Tesla, M.I.T., John Trump, Rep. Burlison Meeting & More",
+          "c": "Generation Zed",
+          "u": "https://www.youtube.com/watch?v=9c3Ia6-hQ8Y",
+          "d": "57:40"
+        },
+        {
+          "n": 437,
+          "t": "Dr. Eric W. Davis | Understanding Z.P.E, Glenn Gaffney, Roswell, Los Alamos & State of Disclosure",
+          "c": "Generation Zed",
+          "u": "https://www.youtube.com/watch?v=pZFrv2lPlcg",
+          "d": "98:33"
+        },
+        {
+          "n": 438,
+          "t": "Dr. Eric W. Davis: UAPs, Wormholes, Negative Energy, Fusion, Matter-Antimatter & ZPE",
+          "c": "Generation Zed",
+          "u": "https://www.youtube.com/watch?v=UVl_pesZbp8",
+          "d": "103:44"
+        }
+      ],
+      "videoCount": 3,
+      "canal": 15,
+      "degree": 1,
+      "name_en": "Generation Zed",
+      "role_en": "Canal / Fuente",
+      "bio_en": "",
+      "group_en": "Canal"
+    },
+    {
+      "id": "ch_the_james_fox_files",
+      "name": "The James Fox Files",
+      "role": "Canal / Fuente",
+      "type": "channel",
+      "group": "Canal",
+      "bio": "",
+      "year": null,
+      "media": null,
+      "mediaCredit": "",
+      "mediaCaption": "",
+      "blocs": [
+        16
+      ],
+      "videos": [
+        {
+          "n": 441,
+          "t": "Former MOD UFO Investigator Nick Pope's Last Interview with James Fox",
+          "c": "The James Fox Files",
+          "u": "https://www.youtube.com/watch?v=t5ciYmUVaqU",
+          "d": "79:45"
+        },
+        {
+          "n": 442,
+          "t": "\"It Landed, It Wasn't a Crash\" Bentwaters Security Sergeant Jim Penniston",
+          "c": "The James Fox Files",
+          "u": "https://www.youtube.com/watch?v=IRP0j_eGH-c",
+          "d": "53:07"
+        }
+      ],
+      "videoCount": 2,
+      "canal": 16,
+      "degree": 0,
+      "name_en": "The James Fox Files",
+      "role_en": "Canal / Fuente",
+      "bio_en": "",
+      "group_en": "Canal"
     }
   ],
   "edges": [
     [
       "bob_lazar",
       "david_grusch",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "david_grusch",
+      "john_e_mack",
       "related",
       "2 co-apariciónes"
     ],
@@ -11820,7 +12504,7 @@ window.RDC_DATA = {
       "david_grusch",
       "david_grusch_event",
       "related",
-      "39 co-apariciónes"
+      "41 co-apariciónes"
     ],
     [
       "david_grusch",
@@ -11838,11 +12522,17 @@ window.RDC_DATA = {
       "bob_lazar",
       "bob_lazar_y_el_area_51",
       "related",
-      "15 co-apariciónes"
+      "16 co-apariciónes"
     ],
     [
       "bob_lazar",
       "david_grusch_event",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "david_grusch_event",
+      "john_e_mack",
       "related",
       "2 co-apariciónes"
     ],
@@ -11910,7 +12600,7 @@ window.RDC_DATA = {
       "george_knapp",
       "jeremy_corbell",
       "related",
-      "8 co-apariciónes"
+      "11 co-apariciónes"
     ],
     [
       "david_grusch_event",
@@ -12213,15 +12903,27 @@ window.RDC_DATA = {
       "2 co-apariciónes"
     ],
     [
-      "bigelow_aerospace_baass",
+      "jacques_vallee",
       "richard_dolan",
       "related",
       "2 co-apariciónes"
+    ],
+    [
+      "bigelow_aerospace_baass",
+      "richard_dolan",
+      "related",
+      "3 co-apariciónes"
     ],
     [
       "lockheed_martin_skunk_works",
       "uss_nimitz",
       "related",
+      "3 co-apariciónes"
+    ],
+    [
+      "bigelow_aerospace_baass",
+      "lockheed_martin_skunk_works",
+      "related",
       "2 co-apariciónes"
     ],
     [
@@ -12240,7 +12942,7 @@ window.RDC_DATA = {
       "proyecto_stargate_cia_dia",
       "russell_targ",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "david_grusch",
@@ -12261,6 +12963,12 @@ window.RDC_DATA = {
       "2 co-apariciónes"
     ],
     [
+      "richard_dolan",
+      "skinwalker_ranch",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
       "brandon_fugal",
       "skinwalker_ranch",
       "related",
@@ -12270,19 +12978,25 @@ window.RDC_DATA = {
       "bigelow_aerospace_baass",
       "skinwalker_ranch",
       "related",
-      "4 co-apariciónes"
+      "5 co-apariciónes"
     ],
     [
       "eric_w_davis",
       "hal_puthoff_y_el_programa_baass",
       "related",
-      "4 co-apariciónes"
+      "5 co-apariciónes"
+    ],
+    [
+      "hal_puthoff_y_el_programa_baass",
+      "richard_dolan",
+      "related",
+      "3 co-apariciónes"
     ],
     [
       "eric_w_davis",
       "richard_dolan",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "filer_s_files",
@@ -12354,7 +13068,7 @@ window.RDC_DATA = {
       "bob_lazar_y_el_area_51",
       "eric_w_davis",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "eric_w_davis",
@@ -12414,7 +13128,7 @@ window.RDC_DATA = {
       "northrop_grumman",
       "northrop_grumman_y_el_rancho_tejon",
       "related",
-      "6 co-apariciónes"
+      "8 co-apariciónes"
     ],
     [
       "edwards_afb",
@@ -12448,7 +13162,25 @@ window.RDC_DATA = {
     ],
     [
       "project_sign_grudge_y_blue_book",
+      "richard_dolan",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "project_sign_grudge_y_blue_book",
       "uaptf_y_aaro",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "bob_lazar",
+      "roswell_nuevo_mexico",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "bob_lazar_y_el_area_51",
+      "roswell_nuevo_mexico",
       "related",
       "2 co-apariciónes"
     ],
@@ -12532,6 +13264,12 @@ window.RDC_DATA = {
     ],
     [
       "eric_w_davis",
+      "project_sign_grudge_y_blue_book",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "eric_w_davis",
       "uaptf_y_aaro",
       "related",
       "2 co-apariciónes"
@@ -12570,7 +13308,7 @@ window.RDC_DATA = {
       "boeing_y_el_fantasma_de_la_propulsion_avanzada",
       "lockheed_martin_skunk_works",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "lockheed_martin_skunk_works",
@@ -12594,13 +13332,13 @@ window.RDC_DATA = {
       "lockheed_martin_skunk_works",
       "northrop_grumman_y_el_rancho_tejon",
       "related",
-      "2 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "lockheed_martin_skunk_works",
       "northrop_grumman",
       "related",
-      "2 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "boeing_y_el_fantasma_de_la_propulsion_avanzada",
@@ -12630,7 +13368,7 @@ window.RDC_DATA = {
       "coronel_philip_j_corso",
       "roswell_nuevo_mexico",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "karl_nell",
@@ -12649,6 +13387,30 @@ window.RDC_DATA = {
       "sol_foundation",
       "related",
       "7 co-apariciónes"
+    ],
+    [
+      "george_knapp",
+      "northrop_grumman_y_el_rancho_tejon",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "george_knapp",
+      "northrop_grumman",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jeremy_corbell",
+      "northrop_grumman_y_el_rancho_tejon",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jeremy_corbell",
+      "northrop_grumman",
+      "related",
+      "2 co-apariciónes"
     ],
     [
       "avi_loeb",
@@ -12666,7 +13428,7 @@ window.RDC_DATA = {
       "christopher_mellon",
       "luis_elizondo",
       "related",
-      "4 co-apariciónes"
+      "5 co-apariciónes"
     ],
     [
       "eric_w_davis",
@@ -12840,7 +13602,7 @@ window.RDC_DATA = {
       "eric_w_davis",
       "roswell_nuevo_mexico",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "eric_w_davis",
@@ -12870,7 +13632,7 @@ window.RDC_DATA = {
       "la_cia_y_el_fenomeno_ovni",
       "proyecto_stargate_cia_dia",
       "related",
-      "7 co-apariciónes"
+      "8 co-apariciónes"
     ],
     [
       "bob_salas",
@@ -12930,13 +13692,13 @@ window.RDC_DATA = {
       "james_lacatski",
       "jay_stratton",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "aatip",
       "jay_stratton",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "aatip",
@@ -12961,6 +13723,12 @@ window.RDC_DATA = {
       "ryan_graves",
       "related",
       "3 co-apariciónes"
+    ],
+    [
+      "luis_elizondo",
+      "uss_nimitz",
+      "related",
+      "2 co-apariciónes"
     ],
     [
       "aatip",
@@ -13014,13 +13782,13 @@ window.RDC_DATA = {
       "hal_puthoff_y_el_programa_baass",
       "proyecto_stargate_cia_dia",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "hal_puthoff_y_el_programa_baass",
       "la_cia_y_el_fenomeno_ovni",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "jacques_vallee",
@@ -13032,13 +13800,13 @@ window.RDC_DATA = {
       "jacques_vallee",
       "to_the_stars_academy_ttsa",
       "related",
-      "4 co-apariciónes"
+      "5 co-apariciónes"
     ],
     [
       "jacques_vallee",
       "ttsa_y_el_contrato_con_el_ejercito",
       "related",
-      "4 co-apariciónes"
+      "5 co-apariciónes"
     ],
     [
       "la_cia_y_el_fenomeno_ovni",
@@ -13056,7 +13824,7 @@ window.RDC_DATA = {
       "to_the_stars_academy_ttsa",
       "ttsa_y_el_contrato_con_el_ejercito",
       "related",
-      "7 co-apariciónes"
+      "8 co-apariciónes"
     ],
     [
       "jeremy_corbell",
@@ -13080,19 +13848,25 @@ window.RDC_DATA = {
       "george_knapp",
       "jay_stratton",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "jay_stratton",
       "jeremy_corbell",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "jeremy_corbell",
       "uaptf_y_aaro",
       "related",
       "5 co-apariciónes"
+    ],
+    [
+      "jay_stratton",
+      "uaptf_y_aaro",
+      "related",
+      "2 co-apariciónes"
     ],
     [
       "jeremy_corbell",
@@ -13122,7 +13896,7 @@ window.RDC_DATA = {
       "james_lacatski",
       "jeremy_corbell",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "aatip",
@@ -13158,17 +13932,23 @@ window.RDC_DATA = {
       "aatip",
       "skinwalker_ranch",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "skinwalker_ranch",
       "uaptf_y_aaro",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "jeremy_corbell",
       "uss_nimitz",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jeremy_corbell",
+      "lockheed_martin_skunk_works",
       "related",
       "2 co-apariciónes"
     ],
@@ -13185,6 +13965,18 @@ window.RDC_DATA = {
       "2 co-apariciónes"
     ],
     [
+      "james_lacatski",
+      "lockheed_martin_skunk_works",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "skinwalker_ranch",
+      "uss_nimitz",
+      "related",
+      "4 co-apariciónes"
+    ],
+    [
       "aatip",
       "lockheed_martin_skunk_works",
       "related",
@@ -13193,6 +13985,18 @@ window.RDC_DATA = {
     [
       "lockheed_martin_skunk_works",
       "skinwalker_ranch",
+      "related",
+      "3 co-apariciónes"
+    ],
+    [
+      "george_knapp",
+      "james_lacatski",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "bigelow_aerospace_baass",
+      "jeremy_corbell",
       "related",
       "2 co-apariciónes"
     ],
@@ -13209,10 +14013,22 @@ window.RDC_DATA = {
       "3 co-apariciónes"
     ],
     [
+      "jim_penniston",
+      "rendlesham_forest_uk",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jim_penniston",
+      "rendlesham_woodbridge",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
       "rendlesham_forest_uk",
       "rendlesham_woodbridge",
       "related",
-      "4 co-apariciónes"
+      "5 co-apariciónes"
     ],
     [
       "el_memorandum_twining",
@@ -13338,13 +14154,13 @@ window.RDC_DATA = {
       "aatip",
       "hal_puthoff_y_el_programa_baass",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "bigelow_aerospace_baass",
       "hal_puthoff_y_el_programa_baass",
       "related",
-      "4 co-apariciónes"
+      "5 co-apariciónes"
     ],
     [
       "hal_puthoff_y_el_programa_baass",
@@ -13356,7 +14172,7 @@ window.RDC_DATA = {
       "hal_puthoff_y_el_programa_baass",
       "skinwalker_ranch",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "bigelow_aerospace_baass",
@@ -13374,7 +14190,7 @@ window.RDC_DATA = {
       "bigelow_aerospace_baass",
       "james_lacatski",
       "related",
-      "3 co-apariciónes"
+      "4 co-apariciónes"
     ],
     [
       "james_lacatski",
@@ -13386,7 +14202,7 @@ window.RDC_DATA = {
       "aatip",
       "bigelow_aerospace_baass",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "aatip",
@@ -13431,6 +14247,18 @@ window.RDC_DATA = {
       "2 co-apariciónes"
     ],
     [
+      "project_sign_grudge_y_blue_book",
+      "rendlesham_forest_uk",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "project_sign_grudge_y_blue_book",
+      "rendlesham_woodbridge",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
       "david_grusch",
       "sol_foundation",
       "related",
@@ -13446,13 +14274,13 @@ window.RDC_DATA = {
       "hal_puthoff_y_el_programa_baass",
       "jacques_vallee",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "bigelow_aerospace_baass",
       "jacques_vallee",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "la_ndaa_y_la_obligacion_legislativa_de_investigar_",
@@ -13470,11 +14298,17 @@ window.RDC_DATA = {
       "jim_semivan",
       "to_the_stars_academy_ttsa",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "admiral_tim_gallaudet",
       "ryan_graves",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "hal_puthoff_y_el_programa_baass",
+      "project_sign_grudge_y_blue_book",
       "related",
       "2 co-apariciónes"
     ],
@@ -13572,7 +14406,7 @@ window.RDC_DATA = {
       "lockheed_martin_skunk_works",
       "uaptf_y_aaro",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "jake_barber",
@@ -13641,6 +14475,12 @@ window.RDC_DATA = {
       "3 co-apariciónes"
     ],
     [
+      "bob_lazar",
+      "eric_w_davis",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
       "jake_barber",
       "sol_foundation",
       "related",
@@ -13662,19 +14502,31 @@ window.RDC_DATA = {
       "jacques_vallee",
       "skinwalker_ranch",
       "related",
+      "3 co-apariciónes"
+    ],
+    [
+      "jacques_vallee",
+      "jim_semivan",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jim_semivan",
+      "ttsa_y_el_contrato_con_el_ejercito",
+      "related",
       "2 co-apariciónes"
     ],
     [
       "lockheed_martin_skunk_works",
       "to_the_stars_academy_ttsa",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "lockheed_martin_skunk_works",
       "ttsa_y_el_contrato_con_el_ejercito",
       "related",
-      "2 co-apariciónes"
+      "3 co-apariciónes"
     ],
     [
       "christopher_mellon",
@@ -13726,6 +14578,12 @@ window.RDC_DATA = {
     ],
     [
       "aatip",
+      "richard_dolan",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "aatip",
       "ross_coulthart",
       "related",
       "2 co-apariciónes"
@@ -13747,6 +14605,60 @@ window.RDC_DATA = {
       "matthew_brown",
       "related",
       "2 co-apariciónes"
+    ],
+    [
+      "david_grusch",
+      "mj_12_majestic_12",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "david_grusch_event",
+      "mj_12_majestic_12",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "haim_eshed",
+      "jonathan_caplan",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "bigelow_aerospace_baass",
+      "jay_stratton",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jay_stratton",
+      "skinwalker_ranch",
+      "related",
+      "4 co-apariciónes"
+    ],
+    [
+      "aawsap",
+      "jay_stratton",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "aawsap",
+      "bigelow_aerospace_baass",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jay_stratton",
+      "lockheed_martin_skunk_works",
+      "related",
+      "2 co-apariciónes"
+    ],
+    [
+      "jay_stratton",
+      "uss_nimitz",
+      "related",
+      "3 co-apariciónes"
     ],
     [
       "ch_jesse_michels",
@@ -13824,13 +14736,13 @@ window.RDC_DATA = {
       "ch_jesse_michels",
       "david_grusch",
       "mentioned_by",
-      "8 menciones"
+      "9 menciones"
     ],
     [
       "ch_jesse_michels",
       "david_grusch_event",
       "mentioned_by",
-      "8 menciones"
+      "9 menciones"
     ],
     [
       "ch_jesse_michels",
@@ -13878,7 +14790,13 @@ window.RDC_DATA = {
       "ch_jesse_michels",
       "anna_paulina_luna",
       "mentioned_by",
-      "2 menciones"
+      "3 menciones"
+    ],
+    [
+      "ch_jesse_michels",
+      "harald_malmgren",
+      "mentioned_by",
+      "3 menciones"
     ],
     [
       "ch_jesse_michels",
@@ -13889,6 +14807,12 @@ window.RDC_DATA = {
     [
       "ch_jesse_michels",
       "immaculate_constellation",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_jesse_michels",
+      "nick_cook",
       "mentioned_by",
       "2 menciones"
     ],
@@ -13918,6 +14842,12 @@ window.RDC_DATA = {
     ],
     [
       "ch_jesse_michels",
+      "mj_12_majestic_12",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_jesse_michels",
       "aldo_rebelo",
       "mentioned_by",
       "2 menciones"
@@ -13925,6 +14855,12 @@ window.RDC_DATA = {
     [
       "ch_jesse_michels",
       "varginha_brasil",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_jesse_michels",
+      "roswell_nuevo_mexico",
       "mentioned_by",
       "2 menciones"
     ],
@@ -14004,13 +14940,25 @@ window.RDC_DATA = {
       "ch_jeremy_corbell",
       "george_knapp",
       "mentioned_by",
-      "5 menciones"
+      "8 menciones"
     ],
     [
       "ch_jeremy_corbell",
       "jeremy_corbell",
       "mentioned_by",
-      "13 menciones"
+      "16 menciones"
+    ],
+    [
+      "ch_jeremy_corbell",
+      "northrop_grumman_y_el_rancho_tejon",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_jeremy_corbell",
+      "northrop_grumman",
+      "mentioned_by",
+      "2 menciones"
     ],
     [
       "ch_jeremy_corbell",
@@ -14022,7 +14970,7 @@ window.RDC_DATA = {
       "ch_jeremy_corbell",
       "jay_stratton",
       "mentioned_by",
-      "2 menciones"
+      "3 menciones"
     ],
     [
       "ch_jeremy_corbell",
@@ -14034,7 +14982,7 @@ window.RDC_DATA = {
       "ch_jeremy_corbell",
       "james_lacatski",
       "mentioned_by",
-      "3 menciones"
+      "4 menciones"
     ],
     [
       "ch_jeremy_corbell",
@@ -14055,10 +15003,22 @@ window.RDC_DATA = {
       "2 menciones"
     ],
     [
+      "ch_jeremy_corbell",
+      "lockheed_martin_skunk_works",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_jeremy_corbell",
+      "bigelow_aerospace_baass",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
       "ch_jason_samosa",
       "jacques_vallee",
       "mentioned_by",
-      "6 menciones"
+      "7 menciones"
     ],
     [
       "ch_jason_samosa",
@@ -14070,13 +15030,13 @@ window.RDC_DATA = {
       "ch_jason_samosa",
       "to_the_stars_academy_ttsa",
       "mentioned_by",
-      "3 menciones"
+      "4 menciones"
     ],
     [
       "ch_jason_samosa",
       "ttsa_y_el_contrato_con_el_ejercito",
       "mentioned_by",
-      "3 menciones"
+      "4 menciones"
     ],
     [
       "ch_area52",
@@ -14106,7 +15066,7 @@ window.RDC_DATA = {
       "ch_area52",
       "proyecto_stargate_cia_dia",
       "mentioned_by",
-      "5 menciones"
+      "6 menciones"
     ],
     [
       "ch_area52",
@@ -14137,6 +15097,18 @@ window.RDC_DATA = {
       "la_cia_y_el_fenomeno_ovni",
       "mentioned_by",
       "3 menciones"
+    ],
+    [
+      "ch_area52",
+      "anna_paulina_luna",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_area52",
+      "uss_nimitz",
+      "mentioned_by",
+      "2 menciones"
     ],
     [
       "ch_the_sol_foundation",
@@ -14298,7 +15270,7 @@ window.RDC_DATA = {
       "ch_richard_dolan_intelligent_disclosure",
       "richard_dolan",
       "mentioned_by",
-      "41 menciones"
+      "43 menciones"
     ],
     [
       "ch_richard_dolan_intelligent_disclosure",
@@ -14320,6 +15292,12 @@ window.RDC_DATA = {
     ],
     [
       "ch_richard_dolan_intelligent_disclosure",
+      "jacques_vallee",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_richard_dolan_intelligent_disclosure",
       "varginha_brasil",
       "mentioned_by",
       "2 menciones"
@@ -14328,7 +15306,7 @@ window.RDC_DATA = {
       "ch_richard_dolan_intelligent_disclosure",
       "bigelow_aerospace_baass",
       "mentioned_by",
-      "2 menciones"
+      "3 menciones"
     ],
     [
       "ch_richard_dolan_intelligent_disclosure",
@@ -14356,9 +15334,21 @@ window.RDC_DATA = {
     ],
     [
       "ch_richard_dolan_intelligent_disclosure",
-      "eric_w_davis",
+      "skinwalker_ranch",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_richard_dolan_intelligent_disclosure",
+      "hal_puthoff_y_el_programa_baass",
       "mentioned_by",
       "3 menciones"
+    ],
+    [
+      "ch_richard_dolan_intelligent_disclosure",
+      "eric_w_davis",
+      "mentioned_by",
+      "4 menciones"
     ],
     [
       "ch_richard_dolan_intelligent_disclosure",
@@ -14380,7 +15370,19 @@ window.RDC_DATA = {
     ],
     [
       "ch_richard_dolan_intelligent_disclosure",
+      "project_sign_grudge_y_blue_book",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_richard_dolan_intelligent_disclosure",
       "luis_elizondo",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_richard_dolan_intelligent_disclosure",
+      "aatip",
       "mentioned_by",
       "2 menciones"
     ],
@@ -14766,7 +15768,7 @@ window.RDC_DATA = {
       "ch_that_ufo_podcast",
       "luis_elizondo",
       "mentioned_by",
-      "4 menciones"
+      "5 menciones"
     ],
     [
       "ch_that_ufo_podcast",
@@ -14806,9 +15808,15 @@ window.RDC_DATA = {
     ],
     [
       "ch_that_ufo_podcast",
+      "proyecto_stargate_cia_dia",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_that_ufo_podcast",
       "la_cia_y_el_fenomeno_ovni",
       "mentioned_by",
-      "4 menciones"
+      "5 menciones"
     ],
     [
       "ch_that_ufo_podcast",
@@ -14880,7 +15888,7 @@ window.RDC_DATA = {
       "ch_that_ufo_podcast",
       "skinwalker_ranch",
       "mentioned_by",
-      "2 menciones"
+      "3 menciones"
     ],
     [
       "ch_that_ufo_podcast",
@@ -14891,6 +15899,12 @@ window.RDC_DATA = {
     [
       "ch_that_ufo_podcast",
       "ttsa_y_el_contrato_con_el_ejercito",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_that_ufo_podcast",
+      "christopher_mellon",
       "mentioned_by",
       "2 menciones"
     ],
@@ -14951,6 +15965,12 @@ window.RDC_DATA = {
     [
       "ch_dr_steven_greer",
       "edwards_afb",
+      "mentioned_by",
+      "2 menciones"
+    ],
+    [
+      "ch_generation_zed",
+      "eric_w_davis",
       "mentioned_by",
       "2 menciones"
     ],
@@ -15069,20 +16089,8 @@ window.RDC_DATA = {
       "Misma categoría"
     ],
     [
-      "john_e_mack",
-      "jacques_vallee",
-      "related",
-      "Misma categoría"
-    ],
-    [
       "kirsan_ilyumzhinov",
       "anna_paulina_luna",
-      "related",
-      "Misma categoría"
-    ],
-    [
-      "haim_eshed",
-      "jake_barber",
       "related",
       "Misma categoría"
     ],
@@ -15131,6 +16139,36 @@ window.RDC_DATA = {
     [
       "roy_teague",
       "david_grusch",
+      "related",
+      "Misma categoría"
+    ],
+    [
+      "paul_smith",
+      "david_grusch",
+      "related",
+      "Misma categoría"
+    ],
+    [
+      "jeffrey_kripal",
+      "jacques_vallee",
+      "related",
+      "Misma categoría"
+    ],
+    [
+      "yasuhiro_hamada",
+      "anna_paulina_luna",
+      "related",
+      "Misma categoría"
+    ],
+    [
+      "nick_cook",
+      "richard_dolan",
+      "related",
+      "Misma categoría"
+    ],
+    [
+      "dan_farah",
+      "richard_dolan",
       "related",
       "Misma categoría"
     ],
@@ -15693,12 +16731,6 @@ window.RDC_DATA = {
       "Misma categoría"
     ],
     [
-      "aawsap",
-      "uaptf_y_aaro",
-      "related",
-      "Misma categoría"
-    ],
-    [
       "los_peads_de_eisenhower",
       "la_ndaa_y_la_obligacion_legislativa_de_investigar_",
       "related",
@@ -15741,7 +16773,8 @@ window.RDC_DATA = {
         10,
         11,
         12,
-        14
+        14,
+        15
       ],
       "nodes": [
         "aatip",
@@ -15766,6 +16799,7 @@ window.RDC_DATA = {
       "desc": "En 2022 David Grusch presentó una denuncia formal ante el ICIG que la propia inspección calificó como \"urgente y creíble\". La audiencia pública del Congreso en 2023 lo convirtió en el primer insider con credenciales impecables que afirmaba bajo juramento la existencia de un programa de recuperación de craft no humano. Abrió la puerta a Coulthart, Barber, Burchett, Burlison y Luna, y desencadenó el ciclo completo de audiencias 2024-2025.",
       "blocs": [
         1,
+        2,
         3,
         4,
         5,
@@ -15775,7 +16809,8 @@ window.RDC_DATA = {
         9,
         10,
         11,
-        12
+        12,
+        15
       ],
       "nodes": [
         "david_grusch",
@@ -15807,7 +16842,8 @@ window.RDC_DATA = {
         7,
         9,
         10,
-        13
+        13,
+        15
       ],
       "nodes": [
         "roswell_nuevo_mexico",
@@ -15849,7 +16885,8 @@ window.RDC_DATA = {
         "joe_mcmoneagle",
         "russell_targ",
         "julia_mossbridge",
-        "jeffrey_mishlove"
+        "jeffrey_mishlove",
+        "paul_smith"
       ],
       "title_en": "Stargate / Remote Viewing / Psionics",
       "desc_en": "Stargate (CIA/DIA, 1972–1995) institutionalised remote viewing as an operational intelligence asset for over two decades. Hal Puthoff and Russell Targ led the scientific wing at SRI, Joe McMoneagle was the star viewer, Skip Atwater coordinated, and Sgt. Lyn Buchanan and John B. Alexander trained operators. This is not a peripheral program: it is documented proof that the national security apparatus invested sustained resources in psionics as real infrastructure."
@@ -15929,12 +16966,14 @@ window.RDC_DATA = {
         8,
         9,
         10,
-        12
+        12,
+        15
       ],
       "nodes": [
         "ch_ashton_forbes",
         "salvatore_pais",
-        "thomas_townsend_brown"
+        "thomas_townsend_brown",
+        "nick_cook"
       ],
       "title_en": "MH370 / ZPE / Warp",
       "desc_en": "Ashton Forbes's cluster connects the MH370 case with heterodox but documented theoretical physics: Salvatore Pais's USPTO patents (zero-point energy, high-frequency electromagnetic field propulsion), Casimir, Sakharov 1967, GEM theory and Thomas Townsend Brown's work on electrogravitics. This is the 'three-letter agency' (CIA, FBI, DOE) perspective the rest of the corpus doesn't cover — speculative material but with verifiable anchors in patents and papers."
@@ -15978,7 +17017,9 @@ window.RDC_DATA = {
         7,
         9,
         10,
-        13
+        13,
+        15,
+        16
       ],
       "nodes": [
         "caso_magenta_italia",
@@ -16007,7 +17048,8 @@ window.RDC_DATA = {
         9,
         10,
         11,
-        13
+        13,
+        16
       ],
       "nodes": [
         "uss_nimitz",
@@ -16020,7 +17062,8 @@ window.RDC_DATA = {
         "westall_australia",
         "david_fravor",
         "ryan_graves",
-        "roy_teague"
+        "roy_teague",
+        "jim_penniston"
       ],
       "title_en": "Confirmed Military Sightings",
       "desc_en": "Cases with radar, FLIR, ATC audio and sworn testimony: USS Nimitz 2004 (Fravor and the Tic Tac), Ryan Graves and the daily sightings from USS Roosevelt 2014–2015, Malmstrom 1967 (simultaneous shutdown of 10 ICBM missiles with Bob Salas), Rendlesham 1980 (Halt memo beside nuclear storage), Japan Air Lines 1628 over Alaska, Manises 1979 (Spain), Mantell 1948, Westall 1966 (Australia) and the Phoenix Lights 1997. This is the hard evidential ground of the modern file."
@@ -16039,7 +17082,8 @@ window.RDC_DATA = {
         9,
         10,
         12,
-        14
+        14,
+        16
       ],
       "nodes": [
         "leslie_kean",
