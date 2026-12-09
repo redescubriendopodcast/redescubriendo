@@ -23,8 +23,9 @@
     var res = await fetch("/api" + path, {
       method: opts.method || "GET",
       credentials: "same-origin",
-      headers: opts.body ? { "Content-Type": "application/json" } : undefined,
-      body: opts.body ? JSON.stringify(opts.body) : undefined
+      // opts.form (FormData) para subir archivos; opts.body para JSON
+      headers: opts.body && !opts.form ? { "Content-Type": "application/json" } : undefined,
+      body: opts.form || (opts.body ? JSON.stringify(opts.body) : undefined)
     });
     var data = null;
     try { data = await res.json(); } catch (e) {}
@@ -157,7 +158,13 @@
       window.RDCProgress.clearLocal();
       set({ status: "anon", user: null, lastSync: null });
     },
-    refresh: init
+    refresh: init,
+    // Tras confirmar la mayoría de edad (solo se pide para notas de voz)
+    confirmAdult: async function () {
+      var d = await api("/me/adult", { method: "POST", body: { adult: true } });
+      set({ user: d.user });
+      return d.user;
+    }
   };
 
   window.useAuth = function useAuth() {

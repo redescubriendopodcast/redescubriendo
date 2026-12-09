@@ -16,3 +16,13 @@ database_id = "ceb719d4-76c6-4e70-a2cc-e9befb454b28"
 MAIL_FROM = "Redescubriendo <hola@redescubriendo.com>"
 # ID público del cliente OAuth (Google Cloud → proyecto redescubriendo-517211)
 GOOGLE_CLIENT_ID = "872843422465-oigqtgnrgc37ncrejd7362boifs16g0b.apps.googleusercontent.com"
+
+# Notas de voz (audio) — bucket R2 en jurisdicción UE
+[[r2_buckets]]
+binding = "VOICE"
+bucket_name = "rdc-voz"
+jurisdiction = "eu"
+
+# Workers AI: transcripción (Whisper) y prefiltro de moderación (Llama)
+[ai]
+binding = "AI"

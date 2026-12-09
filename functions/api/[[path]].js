@@ -11,6 +11,9 @@
 //   TURNSTILE_SITE_KEY / TURNSTILE_SECRET  anti-bots (opcional pero recomendado)
 //   DEV_MODE           "1" solo en local: devuelve el enlace mágico en la respuesta
 //
+//   VOICE              R2 bucket con el audio de las notas de voz
+//   AI                 Workers AI (transcripción + prefiltro de moderación)
+//
 // Edad: cualquiera puede crear cuenta (progreso y sugerencias). La confirmación
 // de mayoría de edad se pide solo al enviar notas de voz (/api/me/adult).
 
@@ -65,7 +68,36 @@ const SCHEMA = [
      reviewed_at INTEGER
    )`,
   `CREATE INDEX IF NOT EXISTS idx_suggestions_status ON suggestions(status, created_at)`,
-  `CREATE INDEX IF NOT EXISTS idx_suggestions_user ON suggestions(user_id, created_at)`
+  `CREATE INDEX IF NOT EXISTS idx_suggestions_user ON suggestions(user_id, created_at)`,
+  `CREATE TABLE IF NOT EXISTS voice_notes (
+     id TEXT PRIMARY KEY,
+     user_id TEXT NOT NULL,
+     category TEXT NOT NULL,
+     alias TEXT,
+     place TEXT,
+     country TEXT,
+     lat REAL,
+     lon REAL,
+     duration_ms INTEGER NOT NULL,
+     mime TEXT NOT NULL,
+     size INTEGER NOT NULL,
+     r2_key TEXT NOT NULL,
+     is_public INTEGER NOT NULL DEFAULT 0,
+     intro_consent INTEGER NOT NULL DEFAULT 0,
+     status TEXT NOT NULL DEFAULT 'pending',
+     admin_note TEXT,
+     transcript TEXT,
+     lang TEXT,
+     ai_flag TEXT NOT NULL DEFAULT 'pending',
+     ai_reason TEXT,
+     ai_summary TEXT,
+     ai_on_topic INTEGER,
+     likes INTEGER NOT NULL DEFAULT 0,
+     created_at INTEGER NOT NULL,
+     reviewed_at INTEGER
+   )`,
+  `CREATE INDEX IF NOT EXISTS idx_voice_status ON voice_notes(status, created_at)`,
+  `CREATE INDEX IF NOT EXISTS idx_voice_user ON voice_notes(user_id, created_at)`
 ];
 let schemaReady = null;
 function ensureSchema(env) {
@@ -406,6 +438,226 @@ async function adminReview(request, env, id) {
   return json({ ok: true });
 }
 
+// ── Notas de voz ───────────────────────────────────────────────────────────
+// Audio en R2 (binding VOICE). Nada es público sin aprobación del admin.
+// La IA (binding AI) solo transcribe y marca posibles problemas: nunca aprueba.
+const VOICE_CATEGORIES = ["sighting", "experience", "question", "theory", "message", "other"];
+const VOICE_MAX_BYTES = 2 * 1024 * 1024;   // ~60 s de opus ocupa 200-500 KB
+const VOICE_MAX_MS = 62000;                // 60 s + margen del grabador
+const VOICE_PER_DAY = 5;
+// Tope de almacenamiento: por debajo de los 10 GB gratuitos de R2, para no pagar nunca.
+// Se puede ajustar con la variable VOICE_MAX_GB.
+const VOICE_DEFAULT_MAX_GB = 9;
+const voiceMaxBytes = (env) => (Number(env.VOICE_MAX_GB) > 0 ? Number(env.VOICE_MAX_GB) : VOICE_DEFAULT_MAX_GB) * 1024 ** 3;
+async function voiceUsage(env) {
+  const r = await env.DB.prepare(`SELECT COALESCE(SUM(size), 0) AS bytes, COUNT(*) AS n FROM voice_notes`).first();
+  return { bytes: r.bytes, notes: r.n, max_bytes: voiceMaxBytes(env) };
+}
+const VOICE_MIMES = ["audio/webm", "audio/ogg", "audio/mp4", "audio/mpeg", "audio/wav", "audio/x-wav", "audio/aac"];
+const VOICE_STATUSES = ["pending", "approved", "rejected"];
+
+function voiceRow(n, { admin = false } = {}) {
+  const out = {
+    id: n.id, category: n.category, alias: n.alias, place: n.place, country: n.country,
+    duration_ms: n.duration_ms, is_public: !!n.is_public, intro_consent: !!n.intro_consent,
+    status: n.status, created_at: n.created_at, reviewed_at: n.reviewed_at, admin_note: n.admin_note,
+    transcript: n.transcript, ai_flag: n.ai_flag, ai_summary: n.ai_summary
+  };
+  if (admin) Object.assign(out, {
+    ai_reason: n.ai_reason, ai_on_topic: n.ai_on_topic == null ? null : !!n.ai_on_topic,
+    lang: n.lang, user_email: n.user_email, user_name: n.user_name, size: n.size
+  });
+  return out;
+}
+
+function bytesToB64(bytes) {
+  let s = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+
+const MOD_SCHEMA = {
+  type: "object",
+  properties: {
+    offensive: { type: "boolean" },
+    personal_data: { type: "boolean" },
+    on_topic: { type: "boolean" },
+    reason: { type: "string" },
+    summary: { type: "string" }
+  },
+  required: ["offensive", "personal_data", "on_topic", "reason", "summary"]
+};
+const MOD_PROMPT = `Eres el prefiltro de moderación de "Redescubriendo", un podcast en castellano sobre el fenómeno OVNI/UAP/NHI. Los oyentes envían notas de voz (avistamientos, experiencias, preguntas, teorías, mensajes al canal). Recibirás la transcripción automática de una nota (puede tener errores).
+Devuelve JSON:
+- offensive: true si contiene insultos, odio, acoso, amenazas, contenido sexual, violencia explícita, spam/publicidad o ataques a personas. Hablar de temas extraños o polémicos NO es ofensivo.
+- personal_data: true si menciona datos personales de terceros o propios que no deberían publicarse (teléfonos, direcciones, emails, nombres completos de particulares).
+- on_topic: true si tiene relación con el podcast o su temática (OVNIs, fenómenos inexplicables, ciencia, historia oculta, el propio canal...).
+- reason: en castellano, máximo 140 caracteres, qué has detectado (o "Sin problemas").
+- summary: en castellano, una frase de máximo 160 caracteres resumiendo la nota.`;
+
+async function moderateVoice(env, id) {
+  if (!env.AI || !env.VOICE) return;
+  const note = await env.DB.prepare(`SELECT id, r2_key FROM voice_notes WHERE id = ?`).bind(id).first();
+  if (!note) return;
+  try {
+    const obj = await env.VOICE.get(note.r2_key);
+    if (!obj) throw new Error("audio_missing");
+    const bytes = new Uint8Array(await obj.arrayBuffer());
+    const stt = await env.AI.run("@cf/openai/whisper-large-v3-turbo", {
+      audio: bytesToB64(bytes), task: "transcribe", vad_filter: true,
+      initial_prompt: "Nota de voz para el podcast Redescubriendo sobre OVNIs y fenómenos UAP."
+    });
+    const transcript = String((stt && stt.text) || "").trim().slice(0, 4000);
+    const lang = stt && stt.transcription_info && stt.transcription_info.language || null;
+    let flag = "ok", reason = null, summary = null, onTopic = null;
+    if (!transcript) {
+      flag = "flagged"; reason = "No se ha detectado voz en la grabación";
+    } else {
+      const r = await env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", {
+        messages: [{ role: "system", content: MOD_PROMPT }, { role: "user", content: transcript }],
+        response_format: { type: "json_schema", json_schema: MOD_SCHEMA },
+        max_tokens: 400
+      });
+      let m = r && r.response;
+      if (typeof m === "string") { try { m = JSON.parse(m); } catch (e) { m = null; } }
+      if (!m || typeof m !== "object") throw new Error("moderation_unparsed");
+      onTopic = m.on_topic === false ? 0 : 1;
+      if (m.offensive || m.personal_data || m.on_topic === false) flag = "flagged";
+      reason = clip(m.reason, 200);
+      summary = clip(m.summary, 240);
+    }
+    await env.DB.prepare(
+      `UPDATE voice_notes SET transcript = ?, lang = ?, ai_flag = ?, ai_reason = ?, ai_summary = ?, ai_on_topic = ? WHERE id = ?`
+    ).bind(transcript || null, lang, flag, reason, summary, onTopic, id).run();
+  } catch (e) {
+    console.error("voice moderation", id, e && e.message);
+    await env.DB.prepare(`UPDATE voice_notes SET ai_flag = 'error', ai_reason = ? WHERE id = ?`)
+      .bind(clip("Fallo del prefiltro: " + (e && e.message || e), 200), id).run();
+  }
+}
+
+async function voiceCreate(context, user) {
+  const { request, env } = context;
+  if (!env.VOICE) return err(503, "voice_not_configured");
+  if (!user.adult_confirmed_at) return err(403, "adult_required");
+  let form;
+  try { form = await request.formData(); } catch (e) { return err(400, "bad_request"); }
+  const file = form.get("audio");
+  if (!file || typeof file === "string") return err(400, "audio_required");
+  const mime = String(file.type || "").split(";")[0].trim().toLowerCase();
+  if (!VOICE_MIMES.includes(mime)) return err(400, "invalid_audio");
+  if (file.size < 2000) return err(400, "audio_too_short");
+  if (file.size > VOICE_MAX_BYTES) return err(400, "audio_too_large");
+  const duration = Math.round(Number(form.get("duration_ms")) || 0);
+  if (duration < 1000 || duration > VOICE_MAX_MS) return err(400, "invalid_duration");
+  const category = VOICE_CATEGORIES.includes(form.get("category")) ? form.get("category") : null;
+  if (!category) return err(400, "invalid_category");
+  const isPublic = form.get("is_public") === "1" ? 1 : 0;
+  const intro = form.get("intro_consent") === "1" ? 1 : 0;
+  const showPlace = form.get("show_place") === "1";
+  const alias = clip(form.get("alias"), 40);
+
+  const t = now();
+  const day = await env.DB.prepare(`SELECT COUNT(*) AS n FROM voice_notes WHERE user_id = ? AND created_at > ?`)
+    .bind(user.id, t - 86400e3).first();
+  if (day && day.n >= VOICE_PER_DAY) return err(429, "too_many_requests");
+  const usage = await voiceUsage(env);
+  if (usage.bytes + file.size > usage.max_bytes) return err(507, "voice_storage_full");
+
+  // Ubicación aproximada (ciudad) que da Cloudflare; coordenadas redondeadas a ~10 km.
+  const cf = request.cf || {};
+  const country = clip(cf.country, 2);
+  let place = null, lat = null, lon = null;
+  if (showPlace) {
+    place = clip(form.get("place"), 60) || clip(cf.city, 60);
+    const la = parseFloat(cf.latitude), lo = parseFloat(cf.longitude);
+    if (Number.isFinite(la) && Number.isFinite(lo)) { lat = Math.round(la * 10) / 10; lon = Math.round(lo * 10) / 10; }
+  }
+
+  const id = crypto.randomUUID();
+  const key = `notes/${id}`;
+  await env.VOICE.put(key, file.stream(), {
+    httpMetadata: { contentType: mime },
+    customMetadata: { user: user.id }
+  });
+  await env.DB.prepare(
+    `INSERT INTO voice_notes (id, user_id, category, alias, place, country, lat, lon, duration_ms, mime, size, r2_key,
+       is_public, intro_consent, status, ai_flag, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending', 'pending', ?)`
+  ).bind(id, user.id, category, alias, place, country, lat, lon, duration, mime, file.size, key, isPublic, intro, t).run();
+
+  // La transcripción y el prefiltro corren después de responder
+  if (context.waitUntil) context.waitUntil(moderateVoice(env, id)); else await moderateVoice(env, id);
+  const row = await env.DB.prepare(`SELECT * FROM voice_notes WHERE id = ?`).bind(id).first();
+  return json({ note: voiceRow(row) }, 201);
+}
+
+async function voiceMine(env, user) {
+  const { results } = await env.DB.prepare(
+    `SELECT * FROM voice_notes WHERE user_id = ? ORDER BY created_at DESC LIMIT 50`
+  ).bind(user.id).all();
+  return json({ notes: results.map((n) => voiceRow(n)) });
+}
+
+async function voiceDelete(env, user, id) {
+  const n = await env.DB.prepare(`SELECT id, user_id, r2_key FROM voice_notes WHERE id = ?`).bind(id).first();
+  if (!n || (n.user_id !== user.id && !isAdmin(env, user.email))) return err(404, "not_found");
+  if (env.VOICE) await env.VOICE.delete(n.r2_key);
+  await env.DB.prepare(`DELETE FROM voice_notes WHERE id = ?`).bind(id).run();
+  return json({ ok: true });
+}
+
+// Audio: el autor y el admin siempre; el resto solo si está aprobada y es pública.
+async function voiceAudio(request, env, user, id) {
+  if (!env.VOICE) return err(503, "voice_not_configured");
+  const n = await env.DB.prepare(`SELECT id, user_id, r2_key, mime, status, is_public FROM voice_notes WHERE id = ?`).bind(id).first();
+  if (!n) return err(404, "not_found");
+  const own = user && (n.user_id === user.id || isAdmin(env, user.email));
+  if (!own && !(user && n.status === "approved" && n.is_public)) return err(404, "not_found");
+  const obj = await env.VOICE.get(n.r2_key);
+  if (!obj) return err(404, "not_found");
+  return new Response(obj.body, {
+    headers: { "Content-Type": n.mime, "Cache-Control": "private, max-age=3600", "Content-Length": String(obj.size) }
+  });
+}
+
+async function adminVoice(request, env) {
+  const status = new URL(request.url).searchParams.get("status") || "pending";
+  if (!VOICE_STATUSES.includes(status)) return err(400, "invalid_status");
+  // Primero las marcadas por la IA, para revisarlas con más atención
+  const { results } = await env.DB.prepare(
+    `SELECT v.*, u.email AS user_email, u.name AS user_name
+     FROM voice_notes v JOIN users u ON u.id = v.user_id
+     WHERE v.status = ?
+     ORDER BY CASE v.ai_flag WHEN 'flagged' THEN 0 WHEN 'error' THEN 1 WHEN 'pending' THEN 2 ELSE 3 END, v.created_at DESC
+     LIMIT 200`
+  ).bind(status).all();
+  const counts = await env.DB.prepare(`SELECT status, COUNT(*) AS n FROM voice_notes GROUP BY status`).all();
+  return json({
+    notes: results.map((n) => voiceRow(n, { admin: true })),
+    counts: Object.fromEntries(counts.results.map((r) => [r.status, r.n])),
+    usage: await voiceUsage(env)
+  });
+}
+
+async function adminVoiceReview(request, env, id) {
+  const body = await readJson(request);
+  if (!body || !VOICE_STATUSES.includes(body.status)) return err(400, "invalid_status");
+  const r = await env.DB.prepare(`UPDATE voice_notes SET status = ?, admin_note = ?, reviewed_at = ? WHERE id = ?`)
+    .bind(body.status, clip(body.note, 500), now(), id).run();
+  if (!r.meta || r.meta.changes !== 1) return err(404, "not_found");
+  return json({ ok: true });
+}
+
+async function adminVoiceRetry(context, id) {
+  const { env } = context;
+  await env.DB.prepare(`UPDATE voice_notes SET ai_flag = 'pending', ai_reason = NULL WHERE id = ?`).bind(id).run();
+  await moderateVoice(env, id);
+  const n = await env.DB.prepare(`SELECT v.*, u.email AS user_email, u.name AS user_name FROM voice_notes v JOIN users u ON u.id = v.user_id WHERE v.id = ?`).bind(id).first();
+  if (!n) return err(404, "not_found");
+  return json({ note: voiceRow(n, { admin: true }) });
+}
+
 // ── Router ─────────────────────────────────────────────────────────────────
 export async function onRequest(context) {
   const { request, env } = context;
@@ -424,7 +676,8 @@ export async function onRequest(context) {
         googleClientId: env.GOOGLE_CLIENT_ID || null,
         turnstileSiteKey: env.TURNSTILE_SITE_KEY || null,
         emailEnabled: !!(env.RESEND_API_KEY && env.MAIL_FROM) || env.DEV_MODE === "1",
-        devMode: env.DEV_MODE === "1"
+        devMode: env.DEV_MODE === "1",
+        voiceEnabled: !!env.VOICE
       });
     }
     if (path === "/api/auth/email" && method === "POST") return authEmail(request, env);
@@ -449,11 +702,21 @@ export async function onRequest(context) {
     if (path === "/api/suggestions" && method === "GET") return suggestionMine(env, user);
     if (path === "/api/suggestions" && method === "POST") return suggestionCreate(request, env, user);
 
+    if (path === "/api/voice" && method === "GET") return voiceMine(env, user);
+    if (path === "/api/voice" && method === "POST") return voiceCreate(context, user);
+    const vm = path.match(/^\/api\/voice\/([0-9a-f-]{36})(\/audio)?$/);
+    if (vm && vm[2] && method === "GET") return voiceAudio(request, env, user, vm[1]);
+    if (vm && !vm[2] && method === "DELETE") return voiceDelete(env, user, vm[1]);
+
     if (path.startsWith("/api/admin/")) {
       if (!isAdmin(env, user.email)) return err(403, "forbidden");
       if (path === "/api/admin/suggestions" && method === "GET") return adminSuggestions(request, env);
       const m = path.match(/^\/api\/admin\/suggestions\/(\d+)$/);
       if (m && method === "POST") return adminReview(request, env, Number(m[1]));
+      if (path === "/api/admin/voice" && method === "GET") return adminVoice(request, env);
+      const av = path.match(/^\/api\/admin\/voice\/([0-9a-f-]{36})(\/retry)?$/);
+      if (av && !av[2] && method === "POST") return adminVoiceReview(request, env, av[1]);
+      if (av && av[2] && method === "POST") return adminVoiceRetry(context, av[1]);
     }
     return err(404, "not_found");
   } catch (e) {

@@ -221,14 +221,16 @@ function MyView({ data, onOpenNode, onOpenThread, onOpenTimelines, prefillNodeId
           onOpenNode={onOpenNode}
           sectionRef={suggRef} />
 
+        <VoiceSection />
+
         <AdminSuggestions data={data} onOpenNode={onOpenNode} />
+        <AdminVoice />
 
         {/* ── Próximamente ─────────────────────────────────── */}
         <section className="my-section">
           <div className="about-eyebrow">{t("my.soon.eyebrow")}</div>
           <div className="my-soon-grid">
             {[
-              { k: "voice", i: "●" },
               { k: "map", i: "⌖" }
             ].map(({ k, i }) =>
               <article key={k} className="my-soon">
