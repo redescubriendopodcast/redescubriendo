@@ -15,3 +15,7 @@ data.js.backup*
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Cloudflare local (secretos y base de datos de desarrollo)
+.dev.vars
+.wrangler/

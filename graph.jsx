@@ -533,6 +533,17 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
           ctx.fill();
         }
 
+        // === "REDESCUBIERTO" RING — nodes the user has already seen ===
+        if (!isFocus && !dimmed && window.RDCProgress && window.RDCProgress.isSeen(n.id)) {
+          ctx.strokeStyle = "rgba(191,245,255,0.55)";
+          ctx.lineWidth = 0.9;
+          ctx.setLineDash([2, 2.5]);
+          ctx.beginPath();
+          ctx.arc(n.px, n.py, r + 3.2, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        }
+
         // === FOCUS RING (outside the orb) ===
         if (isFocus) {
           ctx.strokeStyle = "rgba(255,255,255,0.95)";

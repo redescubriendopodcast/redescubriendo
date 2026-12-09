@@ -1,0 +1,18 @@
+# Configuración de Cloudflare Pages para redescubriendo.com
+# Al existir este archivo, los bindings y variables se gestionan desde aquí (no desde el panel).
+# Los SECRETOS (RESEND_API_KEY, ADMIN_EMAILS, TURNSTILE_SECRET) se guardan en el panel de
+# Cloudflare: Workers & Pages → redescubriendo → Settings → Variables and Secrets.
+name = "redescubriendo"
+pages_build_output_dir = "."
+compatibility_date = "2026-05-26"
+
+# Base de datos de cuentas, progreso y sugerencias (jurisdicción UE)
+[[d1_databases]]
+binding = "DB"
+database_name = "rdc"
+database_id = "ceb719d4-76c6-4e70-a2cc-e9befb454b28"
+
+[vars]
+MAIL_FROM = "Redescubriendo <hola@redescubriendo.com>"
+# ID público del cliente OAuth (Google Cloud → proyecto redescubriendo-517211)
+GOOGLE_CLIENT_ID = "872843422465-oigqtgnrgc37ncrejd7362boifs16g0b.apps.googleusercontent.com"

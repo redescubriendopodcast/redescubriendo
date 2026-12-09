@@ -1,10 +1,12 @@
 // DetailPanel + Sidebar + ThreadList components
 
-function DetailPanel({ node, data, onSelect, onClose, lang }) {
+function DetailPanel({ node, data, onSelect, onClose, onSuggest, lang }) {
   const { t } = window.useT();
+  const progress = window.useProgress();
   const [imgError, setImgError] = React.useState(false);
   React.useEffect(() => { setImgError(false); }, [node && node.id]);
   if (!node) return null;
+  const seen = progress.isSeen(node.id);
 
   // Read localised fields when available
   const L = lang === "en";
@@ -84,6 +86,13 @@ function DetailPanel({ node, data, onSelect, onClose, lang }) {
               <span className="dot" style={{background: color}}></span>
               {typeLabel}
             </span>
+            <button
+              className={"seen-toggle" + (seen ? " on" : "")}
+              onClick={() => progress.toggleNode(node.id)}
+              title={seen ? t("my.panel.unmark") : t("my.panel.mark")}>
+              <span className="seen-i">{seen ? "✓" : "○"}</span>
+              <span className="seen-label">{seen ? "RDC" : t("my.panel.mark")}</span>
+            </button>
           </div>
           <h2 className="panel-name">{displayName}</h2>
           {displayRole && displayRole !== displayName && <div className="panel-role">{displayRole}</div>}
@@ -180,6 +189,19 @@ function DetailPanel({ node, data, onSelect, onClose, lang }) {
             </ul>
           </section>
         )}
+
+        {onSuggest &&
+          <section>
+            <button className="suggest-link" onClick={() => onSuggest(node.id)}>
+              <span className="suggest-i">＋</span>
+              <span className="cl-body">
+                <span className="cl-cta">{t("sugg.panel.cta")}</span>
+                <span className="cl-desc">{t("sugg.panel.desc")}</span>
+              </span>
+              <span className="ml-arrow">→</span>
+            </button>
+          </section>
+        }
 
         <section>
           <h3 className="section-h">{t("panel.connections")} · {connections.length}</h3>

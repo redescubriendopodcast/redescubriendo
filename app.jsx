@@ -84,7 +84,18 @@ const TIMELINE_LABELS = {
 function App({ tweaks }) {
   const data = window.RDC_DATA;
   const { t, lang } = window.useT();
-  const [tab, setTab] = useState("timelines");
+  // ?tab=my&login=ok|expired|invalid llega desde el enlace mágico del email
+  const initialParams = useMemo(() => new URLSearchParams(window.location.search), []);
+  const [tab, setTab] = useState(initialParams.get("tab") === "my" ? "my" : "timelines");
+  const [loginNotice, setLoginNotice] = useState(initialParams.get("login"));
+  const [suggestNodeId, setSuggestNodeId] = useState(null);
+  useEffect(() => {
+    if (!initialParams.has("tab") && !initialParams.has("login")) return;
+    const url = new URL(window.location.href);
+    url.searchParams.delete("tab");
+    url.searchParams.delete("login");
+    history.replaceState(null, "", url.toString());
+  }, []);
   const [selectedId, setSelectedId] = useState(null);
   const [query, setQuery] = useState("");
   const [threadId, setThreadId] = useState(null);
@@ -117,6 +128,15 @@ function App({ tweaks }) {
 
   const selectedNode = selectedId ? data.nodes.find((n) => n.id === selectedId) : null;
 
+  // Mark a node as "redescubierto" once its panel has stayed open a few seconds
+  useEffect(() => {
+    if (!selectedId) return;
+    const timer = setTimeout(() => window.RDCProgress.markNode(selectedId), 5000);
+    return () => clearTimeout(timer);
+  }, [selectedId]);
+
+  const openNodeInGraph = (id) => {setThreadId(null);handleSelect(id);setTab("graph");};
+
   const handleSelect = (id) => {
     setSelectedId(id);
     if (id) setFocusId(id + ":" + Date.now()); // trigger focus effect via dep change
@@ -147,9 +167,13 @@ function App({ tweaks }) {
           <button className={`tab ${tab === "about" ? "on" : ""}`} onClick={() => setTab("about")}>
             <span className="tab-i">?</span> {t("tabs.about")}
           </button>
+          <button className={`tab ${tab === "my" ? "on" : ""}`} onClick={() => setTab("my")}>
+            <span className="tab-i">✦</span> {t("tabs.my")}
+          </button>
         </nav>
         <div className="topbar-meta">
           <span className="counter">{effectiveData.nodes.length} {t("counter.nodes")} · {effectiveData.edges.length} {t("counter.connections")}</span>
+          <AuthButton onOpenMy={() => setTab("my")} />
           <button
             className="lang-toggle"
             onClick={() => window.changeLang(lang === "es" ? "en" : "es")}
@@ -206,6 +230,7 @@ function App({ tweaks }) {
           data={data}
           onSelect={handleSelect}
           onClose={() => setSelectedId(null)}
+          onSuggest={(id) => {setSuggestNodeId(id);setTab("my");}}
           lang={lang} />
 
         }
@@ -219,6 +244,20 @@ function App({ tweaks }) {
       {tab === "timelines" &&
       <TimelinesView lang={lang} />
       }
+
+      {tab === "my" &&
+      <MyView
+        data={data}
+        onOpenNode={openNodeInGraph}
+        onOpenThread={(id) => {setThreadId(id);setSelectedId(null);setTab("graph");}}
+        onOpenTimelines={() => setTab("timelines")}
+        prefillNodeId={suggestNodeId}
+        onClearPrefill={() => setSuggestNodeId(null)}
+        loginNotice={loginNotice}
+        onDismissNotice={() => setLoginNotice(null)} />
+      }
+
+      <LoginModal />
 
       {tab === "about" &&
       <AboutView data={data} onOpenGraph={(id) => {setThreadId(id);setSelectedId(null);setTab("graph");}} />
@@ -355,6 +394,7 @@ function Starfield({ enabled }) {
 
 function ThreadsView({ data, onOpenGraph, onOpenNode }) {
   const { t } = window.useT();
+  const progress = window.useProgress();
   return (
     <div className="threads-view">
       <div className="threads-head">
@@ -372,6 +412,8 @@ function ThreadsView({ data, onOpenGraph, onOpenNode }) {
           const { lang } = window.useT();
           const thTitle = (lang === "en" && th.title_en) || th.title;
           const thDesc  = (lang === "en" && th.desc_en)  || th.desc;
+          const thTotal = th.nodes.filter((nid) => data.nodes.some((x) => x.id === nid)).length;
+          const thSeen = th.nodes.filter((nid) => progress.isSeen(nid)).length;
           return (
           <article key={th.id} className="thread-card">
             <div className="th-card-num">{String(idx + 1).padStart(2, "0")}</div>
@@ -385,13 +427,17 @@ function ThreadsView({ data, onOpenGraph, onOpenNode }) {
               </div>
             </header>
             <p>{thDesc}</p>
+            <div className="th-progress" title={`${thSeen}/${thTotal}`}>
+              <div className="th-progress-bar"><i style={{ width: `${thTotal ? (thSeen / thTotal) * 100 : 0}%` }}></i></div>
+              <span>{thSeen}/{thTotal} {t("my.rediscovered")}</span>
+            </div>
             <div className="th-nodes">
               {th.nodes.map((nid) => {
                 const n = data.nodes.find((x) => x.id === nid);
                 if (!n) return null;
                 const displayName = (lang === "en" && n.name_en) || n.name;
                 return (
-                  <button key={nid} className="th-node" onClick={() => onOpenNode(nid)}>
+                  <button key={nid} className={"th-node" + (progress.isSeen(nid) ? " seen" : "")} onClick={() => onOpenNode(nid)}>
                     <span className="dot" style={{ background: TYPE_COLORS[n.type] }}></span>
                     {displayName}
                   </button>
@@ -437,6 +483,11 @@ function TimelinesView({ lang }) {
       window.removeEventListener("resize", onResize);
     };
   }, []);
+
+  useEffect(() => {
+    const timer = setTimeout(() => window.RDCProgress.markTimeline(idx), 5000);
+    return () => clearTimeout(timer);
+  }, [idx]);
 
   const currentSrc = tlSet[idx].src.replace(/height=\d+/, `height=${iframeHeight}`);
 
