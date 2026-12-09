@@ -142,6 +142,20 @@ function App({ tweaks }) {
     if (id) setFocusId(id + ":" + Date.now()); // trigger focus effect via dep change
   };
 
+  // Menú desplegable de pestañas (móvil)
+  const TAB_LIST = [["timelines", "⟶"], ["graph", "◉"], ["threads", "≋"], ["about", "?"], ["my", "✦"]];
+  const [tabMenu, setTabMenu] = useState(false);
+  const tabMenuRef = useRef(null);
+  useEffect(() => {
+    if (!tabMenu) return;
+    const close = (e) => { if (e.type === "keydown" ? e.key === "Escape" : !tabMenuRef.current?.contains(e.target)) setTabMenu(false); };
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("keydown", close);
+    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", close); };
+  }, [tabMenu]);
+  useEffect(() => { setTabMenu(false); }, [tab]);
+  const curTab = TAB_LIST.find(([k]) => k === tab) || TAB_LIST[0];
+
   return (
     <div className="app">
       <Starfield enabled={tweaks.starfield} />
@@ -171,6 +185,20 @@ function App({ tweaks }) {
             <span className="tab-i">✦</span> {t("tabs.my")}
           </button>
         </nav>
+        <div className={"tab-menu" + (tabMenu ? " open" : "")} ref={tabMenuRef}>
+          <button className="tab-menu-btn" aria-haspopup="menu" aria-expanded={tabMenu} onClick={() => setTabMenu((o) => !o)}>
+            <span className="tab-i">{curTab[1]}</span>
+            <span className="tab-menu-label">{t("tabs." + curTab[0])}</span>
+            <span className="tab-menu-caret" aria-hidden="true">▾</span>
+          </button>
+          {tabMenu &&
+            <div className="tab-menu-list" role="menu">
+              {TAB_LIST.map(([k, ic]) =>
+                <button key={k} role="menuitem" className={"tab-menu-item" + (k === tab ? " on" : "")} onClick={() => { setTab(k); setTabMenu(false); }}>
+                  <span className="tab-i">{ic}</span> {t("tabs." + k)}
+                </button>)}
+            </div>}
+        </div>
         <div className="topbar-meta">
           <span className="counter">{effectiveData.nodes.length} {t("counter.nodes")} · {effectiveData.edges.length} {t("counter.connections")}</span>
           <AuthButton onOpenMy={() => setTab("my")} />
