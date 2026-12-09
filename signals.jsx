@@ -1,7 +1,7 @@
 // REDESCUBRIENDO — Fase 4: feed de transmisiones (con likes) y mapa de señales.
 // El feed solo se ve con sesión iniciada; el mapa es abierto (puntos agregados y aproximados).
 
-const FEED_CATS = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "other"];
+const FEED_CATS = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "download", "other"];
 const fmtDur = (ms) => { const s = Math.round(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
 function flagOf(cc) {
   if (!cc || cc.length !== 2 || cc === "XX" || cc === "T1") return "";

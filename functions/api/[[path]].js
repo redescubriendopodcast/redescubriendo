@@ -448,7 +448,7 @@ async function adminReview(request, env, id) {
 // ── Notas de voz ───────────────────────────────────────────────────────────
 // Audio en R2 (binding VOICE). Nada es público sin aprobación del admin.
 // La IA (binding AI) solo transcribe y marca posibles problemas: nunca aprueba.
-const VOICE_CATEGORIES = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "other"];
+const VOICE_CATEGORIES = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "download", "other"];
 const VOICE_MAX_BYTES = 2 * 1024 * 1024;   // ~60 s de opus ocupa 200-500 KB
 const VOICE_MAX_MS = 62000;                // 60 s + margen del grabador
 const VOICE_PER_DAY = 5;
@@ -498,7 +498,7 @@ const MOD_PROMPT = `Eres el prefiltro de moderación de "Redescubriendo", un pod
 Devuelve JSON:
 - offensive: true si contiene insultos, odio, acoso, amenazas, contenido sexual, violencia explícita, spam/publicidad o ataques a personas. Hablar de temas extraños o polémicos NO es ofensivo.
 - personal_data: true si menciona datos personales de terceros o propios que no deberían publicarse (teléfonos, direcciones, emails, nombres completos de particulares).
-- on_topic: true si tiene relación con el podcast o su temática (OVNIs, abducciones, fenómenos paranormales e inexplicables, consciencia, visualización remota, IA, programas secretos o legacy programs, desclasificación de documentos, ciencia, historia oculta, el propio canal...).
+- on_topic: true si tiene relación con el podcast o su temática (OVNIs, abducciones, fenómenos paranormales e inexplicables, consciencia, visualización remota, descargas (información recibida o canalizada), IA, programas secretos o legacy programs, desclasificación de documentos, ciencia, historia oculta, el propio canal...).
 - reason: en castellano, máximo 140 caracteres, qué has detectado (o "Sin problemas").
 - summary: en castellano, una frase de máximo 160 caracteres resumiendo la nota.`;
 

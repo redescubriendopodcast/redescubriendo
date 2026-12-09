@@ -3,7 +3,7 @@
 // lista de notas propias y panel de moderación para administración.
 
 const VOICE_MAX_SEC = 60;
-const VOICE_CATS = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "other"];
+const VOICE_CATS = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "download", "other"];
 
 function pickMime() {
   if (!window.MediaRecorder) return null;
