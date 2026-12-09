@@ -3,7 +3,7 @@
 // lista de notas propias y panel de moderación para administración.
 
 const VOICE_MAX_SEC = 60;
-const VOICE_CATS = ["sighting", "experience", "question", "theory", "message", "other"];
+const VOICE_CATS = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "other"];
 
 function pickMime() {
   if (!window.MediaRecorder) return null;
@@ -379,6 +379,7 @@ function AdminVoice() {
               <span className={n.is_public ? "on" : ""}>{n.is_public ? t("voice.tag.public") : t("voice.tag.private")}</span>
               <span className={n.intro_consent ? "on" : ""}>{n.intro_consent ? t("voice.tag.intro") : t("voice.tag.noIntro")}</span>
               {(n.place || n.country) && <span>⌖ {[n.place, n.country].filter(Boolean).join(", ")}</span>}
+              {n.status === "approved" && n.is_public && <span className={n.likes ? "on" : ""}>♥ {n.likes || 0}</span>}
             </div>
             <audio controls preload="none" src={`/api/voice/${n.id}/audio`}></audio>
             {n.ai_reason && n.ai_flag !== "ok" && <p className="voice-ai-reason">⚠ {n.ai_reason}</p>}

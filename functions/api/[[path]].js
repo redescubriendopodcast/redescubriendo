@@ -97,7 +97,14 @@ const SCHEMA = [
      reviewed_at INTEGER
    )`,
   `CREATE INDEX IF NOT EXISTS idx_voice_status ON voice_notes(status, created_at)`,
-  `CREATE INDEX IF NOT EXISTS idx_voice_user ON voice_notes(user_id, created_at)`
+  `CREATE INDEX IF NOT EXISTS idx_voice_user ON voice_notes(user_id, created_at)`,
+  `CREATE TABLE IF NOT EXISTS voice_likes (
+     user_id TEXT NOT NULL,
+     note_id TEXT NOT NULL,
+     created_at INTEGER NOT NULL,
+     PRIMARY KEY (user_id, note_id)
+   )`,
+  `CREATE INDEX IF NOT EXISTS idx_voice_likes_note ON voice_likes(note_id)`
 ];
 let schemaReady = null;
 function ensureSchema(env) {
@@ -441,7 +448,7 @@ async function adminReview(request, env, id) {
 // ── Notas de voz ───────────────────────────────────────────────────────────
 // Audio en R2 (binding VOICE). Nada es público sin aprobación del admin.
 // La IA (binding AI) solo transcribe y marca posibles problemas: nunca aprueba.
-const VOICE_CATEGORIES = ["sighting", "experience", "question", "theory", "message", "other"];
+const VOICE_CATEGORIES = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "other"];
 const VOICE_MAX_BYTES = 2 * 1024 * 1024;   // ~60 s de opus ocupa 200-500 KB
 const VOICE_MAX_MS = 62000;                // 60 s + margen del grabador
 const VOICE_PER_DAY = 5;
@@ -461,7 +468,7 @@ function voiceRow(n, { admin = false } = {}) {
     id: n.id, category: n.category, alias: n.alias, place: n.place, country: n.country,
     duration_ms: n.duration_ms, is_public: !!n.is_public, intro_consent: !!n.intro_consent,
     status: n.status, created_at: n.created_at, reviewed_at: n.reviewed_at, admin_note: n.admin_note,
-    transcript: n.transcript, ai_flag: n.ai_flag, ai_summary: n.ai_summary
+    transcript: n.transcript, ai_flag: n.ai_flag, ai_summary: n.ai_summary, likes: n.likes || 0
   };
   if (admin) Object.assign(out, {
     ai_reason: n.ai_reason, ai_on_topic: n.ai_on_topic == null ? null : !!n.ai_on_topic,
@@ -491,7 +498,7 @@ const MOD_PROMPT = `Eres el prefiltro de moderación de "Redescubriendo", un pod
 Devuelve JSON:
 - offensive: true si contiene insultos, odio, acoso, amenazas, contenido sexual, violencia explícita, spam/publicidad o ataques a personas. Hablar de temas extraños o polémicos NO es ofensivo.
 - personal_data: true si menciona datos personales de terceros o propios que no deberían publicarse (teléfonos, direcciones, emails, nombres completos de particulares).
-- on_topic: true si tiene relación con el podcast o su temática (OVNIs, fenómenos inexplicables, ciencia, historia oculta, el propio canal...).
+- on_topic: true si tiene relación con el podcast o su temática (OVNIs, abducciones, fenómenos paranormales e inexplicables, consciencia, visualización remota, IA, programas secretos o legacy programs, desclasificación de documentos, ciencia, historia oculta, el propio canal...).
 - reason: en castellano, máximo 140 caracteres, qué has detectado (o "Sin problemas").
 - summary: en castellano, una frase de máximo 160 caracteres resumiendo la nota.`;
 
@@ -603,7 +610,10 @@ async function voiceDelete(env, user, id) {
   const n = await env.DB.prepare(`SELECT id, user_id, r2_key FROM voice_notes WHERE id = ?`).bind(id).first();
   if (!n || (n.user_id !== user.id && !isAdmin(env, user.email))) return err(404, "not_found");
   if (env.VOICE) await env.VOICE.delete(n.r2_key);
-  await env.DB.prepare(`DELETE FROM voice_notes WHERE id = ?`).bind(id).run();
+  await env.DB.batch([
+    env.DB.prepare(`DELETE FROM voice_notes WHERE id = ?`).bind(id),
+    env.DB.prepare(`DELETE FROM voice_likes WHERE note_id = ?`).bind(id)
+  ]);
   return json({ ok: true });
 }
 
@@ -658,6 +668,72 @@ async function adminVoiceRetry(context, id) {
   return json({ note: voiceRow(n, { admin: true }) });
 }
 
+// ── Feed público, likes y mapa de señales (fase 4) ─────────────────────────
+// Feed: solo usuarios con sesión; solo notas aprobadas y públicas.
+// Mapa: abierto a todos; solo notas aprobadas cuyo autor eligió aparecer en él,
+// con coordenadas ya redondeadas (~10 km) y agrupadas.
+async function voiceFeed(request, env, user) {
+  const url = new URL(request.url);
+  const sort = url.searchParams.get("sort") === "new" ? "new" : "top";
+  const cat = VOICE_CATEGORIES.includes(url.searchParams.get("cat")) ? url.searchParams.get("cat") : null;
+  const offset = Math.max(0, Math.min(5000, parseInt(url.searchParams.get("offset"), 10) || 0));
+  const limit = 20;
+  const order = sort === "new" ? "v.reviewed_at DESC" : "v.likes DESC, v.reviewed_at DESC";
+  const { results } = await env.DB.prepare(
+    `SELECT v.id, v.category, v.alias, v.place, v.country, v.duration_ms, v.likes, v.intro_consent,
+            v.created_at, v.reviewed_at, (v.user_id = ?1) AS mine,
+            EXISTS (SELECT 1 FROM voice_likes l WHERE l.note_id = v.id AND l.user_id = ?1) AS liked
+     FROM voice_notes v
+     WHERE v.status = 'approved' AND v.is_public = 1 ${cat ? "AND v.category = ?2" : ""}
+     ORDER BY ${order} LIMIT ${limit + 1} OFFSET ${offset}`
+  ).bind(...(cat ? [user.id, cat] : [user.id])).all();
+  const notes = results.slice(0, limit).map((n) => ({
+    id: n.id, category: n.category, alias: n.alias, place: n.place, country: n.country,
+    duration_ms: n.duration_ms, likes: n.likes, created_at: n.reviewed_at || n.created_at,
+    mine: !!n.mine, liked: !!n.liked
+  }));
+  return json({ notes, next: results.length > limit ? offset + limit : null });
+}
+
+async function voiceLike(request, env, user, id) {
+  const body = await readJson(request);
+  const like = !body || body.like !== false;
+  const n = await env.DB.prepare(`SELECT id, user_id FROM voice_notes WHERE id = ? AND status = 'approved' AND is_public = 1`)
+    .bind(id).first();
+  if (!n) return err(404, "not_found");
+  if (n.user_id === user.id) return err(400, "own_note");
+  if (like) {
+    const r = await env.DB.prepare(`INSERT OR IGNORE INTO voice_likes (user_id, note_id, created_at) VALUES (?, ?, ?)`)
+      .bind(user.id, id, now()).run();
+    if (r.meta && r.meta.changes === 1) await env.DB.prepare(`UPDATE voice_notes SET likes = likes + 1 WHERE id = ?`).bind(id).run();
+  } else {
+    const r = await env.DB.prepare(`DELETE FROM voice_likes WHERE user_id = ? AND note_id = ?`).bind(user.id, id).run();
+    if (r.meta && r.meta.changes === 1) await env.DB.prepare(`UPDATE voice_notes SET likes = MAX(0, likes - 1) WHERE id = ?`).bind(id).run();
+  }
+  const row = await env.DB.prepare(`SELECT likes FROM voice_notes WHERE id = ?`).bind(id).first();
+  return json({ liked: like, likes: row ? row.likes : 0 });
+}
+
+async function voiceMap(request, env) {
+  const range = new URL(request.url).searchParams.get("range") === "30d" ? "30d" : "all";
+  const since = range === "30d" ? now() - 30 * 86400e3 : 0;
+  const pts = await env.DB.prepare(
+    `SELECT lat, lon, MIN(place) AS place, MIN(country) AS country, COUNT(*) AS n, MAX(created_at) AS last
+     FROM voice_notes
+     WHERE status = 'approved' AND lat IS NOT NULL AND lon IS NOT NULL AND created_at >= ?
+     GROUP BY lat, lon ORDER BY n DESC LIMIT 2000`
+  ).bind(since).all();
+  const tot = await env.DB.prepare(
+    `SELECT COUNT(*) AS notes, COUNT(DISTINCT country) AS countries FROM voice_notes
+     WHERE status = 'approved' AND created_at >= ?`
+  ).bind(since).first();
+  return json({
+    range,
+    points: pts.results.map((p) => ({ lat: p.lat, lon: p.lon, place: p.place, country: p.country, n: p.n, last: p.last })),
+    total: tot.notes, countries: tot.countries
+  }, 200, { "Cache-Control": "public, max-age=120" });
+}
+
 // ── Router ─────────────────────────────────────────────────────────────────
 export async function onRequest(context) {
   const { request, env } = context;
@@ -684,6 +760,7 @@ export async function onRequest(context) {
     if (path === "/api/auth/verify" && method === "GET") return authVerify(request, env);
     if (path === "/api/auth/google" && method === "POST") return authGoogle(request, env);
     if (path === "/api/auth/logout" && method === "POST") return authLogout(request, env);
+    if (path === "/api/voice/map" && method === "GET") return voiceMap(request, env);
 
     const user = await getUser(request, env);
     if (path === "/api/me" && method === "GET") return json({ user: user ? publicUser(env, user) : null });
@@ -704,6 +781,9 @@ export async function onRequest(context) {
 
     if (path === "/api/voice" && method === "GET") return voiceMine(env, user);
     if (path === "/api/voice" && method === "POST") return voiceCreate(context, user);
+    if (path === "/api/voice/feed" && method === "GET") return voiceFeed(request, env, user);
+    const lk = path.match(/^\/api\/voice\/([0-9a-f-]{36})\/like$/);
+    if (lk && method === "POST") return voiceLike(request, env, user, lk[1]);
     const vm = path.match(/^\/api\/voice\/([0-9a-f-]{36})(\/audio)?$/);
     if (vm && vm[2] && method === "GET") return voiceAudio(request, env, user, vm[1]);
     if (vm && !vm[2] && method === "DELETE") return voiceDelete(env, user, vm[1]);

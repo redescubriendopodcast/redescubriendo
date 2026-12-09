@@ -222,26 +222,12 @@ function MyView({ data, onOpenNode, onOpenThread, onOpenTimelines, prefillNodeId
           sectionRef={suggRef} />
 
         <VoiceSection />
+        <VoiceFeed />
 
         <AdminSuggestions data={data} onOpenNode={onOpenNode} />
         <AdminVoice />
 
-        {/* ── Próximamente ─────────────────────────────────── */}
-        <section className="my-section">
-          <div className="about-eyebrow">{t("my.soon.eyebrow")}</div>
-          <div className="my-soon-grid">
-            {[
-              { k: "map", i: "⌖" }
-            ].map(({ k, i }) =>
-              <article key={k} className="my-soon">
-                <div className="my-soon-i">{i}</div>
-                <h3>{t(`my.soon.${k}.title`)}</h3>
-                <p>{t(`my.soon.${k}.body`)}</p>
-                <span className="my-soon-tag">{t("my.soon.tag")}</span>
-              </article>
-            )}
-          </div>
-        </section>
+        <SignalMap />
 
         <footer className="my-foot">
           <span>{auth.status === "user" ? t("my.account.note") : t("my.local.note")}</span>
