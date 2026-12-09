@@ -549,10 +549,10 @@ function AboutView({ data, onOpenGraph }) {
               <p>{t("about.yt.body")}</p>
             </div>
             <div className="yt-cta-actions">
-              <a className="yt-btn yt-btn-primary" href="https://www.youtube.com/@ReDescubriendo" target="_blank" rel="noopener">
+              <a className="yt-btn yt-btn-primary" href="https://www.youtube.com/channel/UCNkCFR468r6V8luCbzE2lFg" target="_blank" rel="noopener">
                 <span className="yt-ico">▶</span> {t("about.yt.watch")}
               </a>
-              <a className="yt-btn yt-btn-ghost" href="https://www.youtube.com/@ReDescubriendo?sub_confirmation=1" target="_blank" rel="noopener">
+              <a className="yt-btn yt-btn-ghost" href="https://www.youtube.com/channel/UCNkCFR468r6V8luCbzE2lFg?sub_confirmation=1" target="_blank" rel="noopener">
                 {t("about.yt.subscribe")}
               </a>
             </div>
