@@ -203,6 +203,15 @@ function DetailPanel({ node, data, onSelect, onClose, onSuggest, lang }) {
           </section>
         }
 
+        {node.type === "phenomenon" ? (
+          /* El fenómeno no tiene una lista de enlaces: todo orbita a su alrededor */
+          <section>
+            <h3 className="section-h">{t("panel.connections")} · {data.nodes.length - 1}</h3>
+            <p className="empty">{L
+              ? "Connected to everything: every person, agency, event, program and channel in the galaxy orbits around it."
+              : "Conectado a todo: cada persona, agencia, evento, programa y canal de la galaxia orbita a su alrededor."}</p>
+          </section>
+        ) :
         <section>
           <h3 className="section-h">{t("panel.connections")} · {connections.length}</h3>
           {connections.length === 0 && <p className="empty">{t("panel.noConnections")}</p>}
@@ -225,6 +234,7 @@ function DetailPanel({ node, data, onSelect, onClose, onSuggest, lang }) {
             </div>
           ))}
         </section>
+        }
       </div>
     </div>
   );

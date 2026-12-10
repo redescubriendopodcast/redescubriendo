@@ -1,5 +1,5 @@
 // REDESCUBRIENDO — Dataset
-// Nodes: 251 — Edges: 716 — Threads: 12
+// Nodes: 251 — Edges: 715 — Threads: 12
 // Generado automáticamente por scripts/build-data.js. NO EDITAR A MANO.
 // Para regenerar: npm run build
 
@@ -6442,7 +6442,7 @@ window.RDC_DATA = {
     },
     {
       "id": "david_grusch_event",
-      "name": "David Grusch",
+      "name": "Denuncia de David Grusch",
       "role": "La Denuncia que Cambió las Reglas del Juego",
       "type": "event",
       "group": "Audiencias y Divulgación",
@@ -6538,7 +6538,7 @@ window.RDC_DATA = {
       "videoCount": 41,
       "canal": 6,
       "degree": 59,
-      "name_en": "David Grusch",
+      "name_en": "David Grusch's Whistleblower Complaint",
       "role_en": "The Whistleblower Who Changed Everything",
       "bio_en": "See the David Grusch person node for full biography. This node represents the event of Grusch's 2023 public testimony and its aftermath.",
       "group_en": "Hearings & Disclosure"
@@ -10237,7 +10237,7 @@ window.RDC_DATA = {
     },
     {
       "id": "lockheed_martin_skunk_works_org",
-      "name": "Lockheed Martin / Skunk Works",
+      "name": "Documental de UAP Gerb sobre Lockheed",
       "role": "El Documental de UAP Gerb",
       "type": "agency",
       "group": "Contratistas de Defensa",
@@ -10251,7 +10251,7 @@ window.RDC_DATA = {
       "videoCount": 0,
       "canal": 0,
       "degree": 1,
-      "name_en": "Lockheed Martin Skunk Works (Org)",
+      "name_en": "UAP Gerb's Lockheed Documentary",
       "role_en": "Advanced Development Programs",
       "bio_en": "See the Lockheed Martin / Skunk Works node for full background. This organisational node represents the Advanced Development Programs (ADP) entity specifically — the operational division within Lockheed Martin responsible for the most classified and advanced aircraft programs.\n\nRelevance: The Skunk Works organisation is the institutional template for how classified reverse engineering programs could operate within a large publicly-traded company: a fully compartmentalised division with its own security protocols, funding streams and personnel, invisible to the rest of the company and opaque to Congressional oversight through its special access program structure.",
       "group_en": "Defence Contractors"
@@ -11542,7 +11542,7 @@ window.RDC_DATA = {
     },
     {
       "id": "ch_the_sol_foundation",
-      "name": "The Sol Foundation",
+      "name": "The Sol Foundation (canal)",
       "role": "Canal / Fuente",
       "type": "channel",
       "group": "Canal",
@@ -11629,7 +11629,7 @@ window.RDC_DATA = {
       "videoCount": 33,
       "canal": 5,
       "degree": 26,
-      "name_en": "The Sol Foundation",
+      "name_en": "The Sol Foundation (channel)",
       "role_en": "Academic UAP Research",
       "bio_en": "The Sol Foundation's YouTube channel, hosting recordings of its symposia, Sol Forums and public lectures. Features presentations by scientists, policy experts and former intelligence officials including Garry Nolan, Karl Nell, Hal Puthoff, Jacques Vallée, Diana Pasulka, Beatriz Villarroel and others. Represents the academic peer-reviewed end of the UAP research spectrum.",
       "group_en": "Channels",
@@ -12504,7 +12504,7 @@ window.RDC_DATA = {
       "videos": [],
       "videoCount": 0,
       "canal": 17,
-      "degree": 3,
+      "degree": 2,
       "name_en": "Psicoactivo Podcast",
       "role_en": "Canal / Fuente",
       "bio_en": "",
@@ -16048,12 +16048,6 @@ window.RDC_DATA = {
       "americans_for_safe_aerospace_asa",
       "related",
       "Americans for Safe Aerospace"
-    ],
-    [
-      "ch_psicoactivo",
-      "the_phenomenon",
-      "related",
-      "Cobertura diaria del fenómeno"
     ],
     [
       "ch_psicoactivo",

@@ -92,10 +92,10 @@ const CHANNELS = [
 
 // Aristas curadas a mano: conectan nodos que el algoritmo no enlazaría solo
 // (p. ej. canales independientes sin vídeos del corpus). [a, b, tipo, etiqueta].
+// El fenómeno no lleva aristas: está conectado a todo y la galaxia lo muestra así.
 const MANUAL_EDGES = [
   ['ch_safe_aerospace', 'ryan_graves',                     'related', 'Presentado por Ryan Graves'],
   ['ch_safe_aerospace', 'americans_for_safe_aerospace_asa','related', 'Americans for Safe Aerospace'],
-  ['ch_psicoactivo',    'the_phenomenon',                  'related', 'Cobertura diaria del fenómeno'],
   ['ch_psicoactivo',    'ch_newsnation',                   'related', 'Canal de noticias del fenómeno'],
   ['ch_psicoactivo',    'ch_that_ufo_podcast',             'related', 'Canal de divulgación del fenómeno']
 ];

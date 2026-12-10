@@ -1,4 +1,12 @@
 // REDESCUBRIENDO — 3D galaxy network graph in canvas (pure JS, no library)
+// Galaxia v3 (2026-12)
+//   · Todos los nodos son orbes de energía 3D (el color indica el tipo), iluminados desde el núcleo.
+//   · Tamaño = peso en el corpus, con una escala contenida (los pequeños siguen leyéndose como nodos).
+//   · Colocación: radio = importancia (lo más conectado, cerca del fenómeno);
+//     ángulo = sus conexiones (los nodos relacionados quedan cerca), con forma de espiral.
+//   · Nombres solo al pasar el cursor o al seleccionar (el nodo y sus relaciones).
+//   · El fenómeno está conectado a todo: al seleccionarlo, toda la galaxia responde.
+// Interfaz pública idéntica a la versión anterior (props, window.__rdcGraph…).
 
 const TYPE_COLORS = {
   person:    "#7ee0ff",
@@ -20,19 +28,40 @@ const TYPE_LABEL_ES = {
   phenomenon:"Fenómeno"
 };
 
+const LEGEND_TXT = {
+  es: {
+    title: "Cómo leer la galaxia",
+    types: { channel: "Canales", person: "Personas", event: "Eventos", agency: "Agencias", program: "Programas" },
+    size: "Tamaño = peso en el corpus (conexiones + vídeos)",
+    line: "Grosor del enlace = veces que aparecen juntos",
+    seen: "Ya redescubierto por ti",
+    foot: "Lo más conectado orbita cerca del fenómeno; los nodos relacionados se agrupan. Pasa el cursor o pulsa un nodo para ver su nombre y sus relaciones."
+  },
+  en: {
+    title: "How to read the galaxy",
+    types: { channel: "Channels", person: "People", event: "Events", agency: "Agencies", program: "Programs" },
+    size: "Size = weight in the corpus (connections + videos)",
+    line: "Line width = how often they appear together",
+    seen: "Already rediscovered by you",
+    foot: "The most connected bodies orbit close to the phenomenon; related nodes cluster together. Hover or click a node to see its name and connections."
+  }
+};
+
 function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, chatMode }) {
   const canvasRef = React.useRef(null);
   const containerRef = React.useRef(null);
+  const i18n = window.useT ? window.useT() : { t: (k) => k, lang: "es" };
   const stateRef = React.useRef({
     nodes: [],
     edges: [],
+    dust: [],
     rotX: 0.68,
     rotY: 0,
     zoom: 1.0,
     pan: { x: 0, y: 0 },
     galaxyRot: 0,
-    convergence: 0,        // 0 = normal galaxy, 1 = fully converged (chat orb mode)
-    pulse: 0,              // for the thinking pulse
+    convergence: 0,
+    pulse: 0,
     drag: null,
     pending: null,
     rotate: null,
@@ -44,8 +73,10 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     size: { w: 800, h: 600 },
     alpha: 1
   });
-  // Sync chatMode into state ref so the render loop reads the latest
   stateRef.current.chatMode = chatMode || "closed";
+  stateRef.current.lang = i18n.lang;
+  stateRef.current.t = i18n.t;
+  stateRef.current.glow = (tweaks && tweaks.glow) || 1;
 
   // ============== BUILD NODES + HOME POSITIONS (3D) ==============
   React.useEffect(() => {
@@ -58,126 +89,64 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     const activeBlocs = new Set(Object.keys(filters.blocs).filter(k => filters.blocs[k]).map(Number));
 
     const visibleNodes = data.nodes.filter(n => {
+      if (n.type === "phenomenon") return true;      // the core is always there
       if (!activeTypes.has(n.type)) return false;
       if (activeBlocs.size && n.blocs && n.blocs.length) {
         if (!n.blocs.some(b => activeBlocs.has(b))) return false;
       }
       return true;
     });
+    const phen = visibleNodes.find(n => n.type === "phenomenon");
     const idSet = new Set(visibleNodes.map(n => n.id));
-    const visibleEdges = data.edges.filter(e => idSet.has(e[0]) && idSet.has(e[1]));
+    // The phenomenon is linked to everything implicitly: its explicit data
+    // edges are not drawn (otherwise it looks tied to a single channel).
+    const visibleEdges = data.edges.filter(e =>
+      idSet.has(e[0]) && idSet.has(e[1]) && (!phen || (e[0] !== phen.id && e[1] !== phen.id)));
 
-    // === 3D GALAXY HOME POSITIONS ===
-    // Grand-design TWO-arm logarithmic spiral with a dense central bulge.
-    // Disk lies in the XZ plane; Y is thickness (thin → flat disc). Density is
-    // highest at the centre (bulge) and falls off outward; the two arms trace
-    // the rotation and define the rim.
-    const minDim = Math.min(st.size.w, st.size.h);
-    const maxR = minDim * 0.46;
-    const donutInner = minDim * 0.045; // black-hole hole at the very centre
-    const NUM_ARMS = 2;
-    const ARM_WIND = 3.1;              // radians an arm sweeps from centre→rim
-    const ARM_HALF = 1.15;             // angular half-spread: arm visible but soft (not a thin chain)
-    const BULGE_FRAC = 0.24;           // f below this = amorphous central bulge
-    const thickness = minDim * 0.02;
-    st.donutR = minDim * 0.07;         // launch torus radius (used by the intro)
-
-    let maxDeg = 1;
-    for (const n of visibleNodes) maxDeg = Math.max(maxDeg, n.degree || 0);
-
-    // Centre-weighted radius fraction: most nodes sit near the core, fewer at
-    // the rim (pow > 1 concentrates toward 0). High-degree nodes nudged inward.
-    const radiusFrac = (n, i) => {
-      const dn = (n.degree || 0) / maxDeg;
-      const rphase = (i * 0.7548776662) % 1;            // even spread 0..1
-      let u = 0.82 * rphase + 0.18 * (1 - dn);
-      u = Math.max(0, Math.min(1, u));
-      return Math.pow(u, 1.9);                           // dense centre, light rim
-    };
-
-    const computeHome = (n, i) => {
-      const c = n.canal || 0;
-      const phase = (i * 0.6180339) % 1;                          // angular jitter
-      const armSel = (((i * 0.3819660) % 1) < 0.5) ? 0 : 1;       // ~50/50 → 2 arms
-      const yJitter = (Math.sin(i * 12.9898) * 43758.5453 % 1) - 0.5;
-      const frac = n.type === "channel"
-        ? 0.42 + 0.46 * ((c * 0.3819660) % 1)   // channels spread across mid-outer disc
-        : radiusFrac(n, i);
-      // Radial jitter so nodes don't sit on exact spiral lines (breaks the
-      // "necklace" look and fills the disc).
-      const rHash = Math.sin(i * 91.7) * 23456.789;
-      const rJit = rHash - Math.floor(rHash);            // 0..1
-      const homeR = (donutInner + (maxR - donutInner) * frac) * (1 + 0.13 * (rJit - 0.5) * 2);
-      let homeA;
-      if (frac < BULGE_FRAC) {
-        // Amorphous, dense central bulge.
-        homeA = phase * Math.PI * 2;
-      } else {
-        const baseA = armSel * Math.PI;                  // two arms, 180° apart
-        const wind = ARM_WIND * frac;                    // logarithmic winding
-        // Wide, soft scatter: density peaks on the arm spine and fades out, so
-        // the arm is only *suggested* and the surrounding disc fills in — not a
-        // hard chain of beads.
-        const s = phase - 0.5;
-        const soft = Math.sign(s) * Math.pow(Math.abs(s) * 2, 1.8);
-        homeA = baseA + wind + soft * ARM_HALF;
-      }
-      // Bulge a touch puffier; disc thin and flat.
-      const yScale = frac < BULGE_FRAC ? 0.9 : 0.28;
-      return {
-        hx: Math.cos(homeA) * homeR,
-        hy: yJitter * thickness * yScale,
-        hz: Math.sin(homeA) * homeR,
-        frac
-      };
-    };
+    const layout = computeGalaxyLayout(visibleNodes, visibleEdges, data, st.size);
+    st.donutR = layout.donutR;
+    st.maxR = layout.maxR;
+    st.innerR = layout.innerR;
 
     const NV = visibleNodes.length;
-    st.nodes = visibleNodes.map((n, i) => {
-      const home = computeHome(n, i);
-      // Precompute a unit Fibonacci-sphere direction ONCE (for the chat orb), so
-      // the render loop never recomputes trig per node per frame.
+    const orbOrder = visibleNodes.map((n, i) => [layout.byId[n.id].seed, i]).sort((a, b) => a[0] - b[0]);
+    const orbIdx = {}; orbOrder.forEach(([, i], k) => { orbIdx[i] = k; });
+    st.nodes = visibleNodes.map((n, j) => {
+      const L = layout.byId[n.id];
+      const i = orbIdx[j];
       const phi = Math.acos(1 - 2 * (i + 0.5) / NV);
       const theta = Math.PI * (1 + Math.sqrt(5)) * (i + 0.5);
-      const ux = Math.sin(phi) * Math.cos(theta);
-      const uy = Math.cos(phi);
-      const uz = Math.sin(phi) * Math.sin(theta);
-      // The phenomenon stays anchored at the galactic center
+      const base = {
+        ...n,
+        ux: Math.sin(phi) * Math.cos(theta),
+        uy: Math.cos(phi),
+        uz: Math.sin(phi) * Math.sin(theta),
+        imp: L.imp, rad: L.rad, seed: L.seed,
+        x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0,
+        deg: 0, wdeg: 0, px: 0, py: 0, scale: 1, depth: 0
+      };
       if (n.type === "phenomenon") {
-        return {
-          ...n,
-          hx: 0, hy: 0, hz: 0, homeR: 0, homeA: 0, ux: 0, uy: 0, uz: 0,
-          x: 0, y: 0, z: 0,
-          vx: 0, vy: 0, vz: 0,
-          deg: 0, px: 0, py: 0, scale: 1, depth: 0
-        };
+        return { ...base, hx: 0, hy: 0, hz: 0, homeR: 0, homeA: 0, homeFrac: 0, ux: 0, uy: 0, uz: 0 };
       }
       return {
-        ...n,
-        hx: home.hx, hy: home.hy, hz: home.hz,
-        homeR: Math.hypot(home.hx, home.hz),
-        homeA: Math.atan2(home.hz, home.hx),
-        homeFrac: home.frac,
-        ux, uy, uz,
-        // Start collapsed at the galactic centre; the launch flings them out.
-        x: 0, y: 0, z: 0,
-        vx: 0, vy: 0, vz: 0,
-        deg: 0,
-        px: 0, py: 0, scale: 1, depth: 0
+        ...base,
+        hx: L.hx, hy: L.hy, hz: L.hz,
+        homeR: Math.hypot(L.hx, L.hz),
+        homeA: Math.atan2(L.hz, L.hx),
+        homeFrac: L.frac
       };
     });
     const nodeById = {};
     st.nodes.forEach(n => { nodeById[n.id] = n; });
     st.edges = visibleEdges.map(e => {
       const s = nodeById[e[0]]; const t = nodeById[e[1]];
-      s.deg++; t.deg++;
-      return { source: s, target: t, kind: e[2], note: e[3] || "" };
+      const w = edgeWeight(e);
+      s.deg++; t.deg++; s.wdeg += w; t.wdeg += w;
+      return { source: s, target: t, kind: e[2], note: e[3] || "", w };
     });
-
-    // Trigger the elegant spiral intro. Start timestamp is captured on the
-    // first render frame so it is driven by wall-clock time (identical pacing
-    // on desktop, tablet and phone — no physics, no vibration).
-    st.intro = { start: null, dur: 1500, dir: 1 };
+    st.maxW = st.edges.reduce((m, e) => Math.max(m, e.w), 1);
+    st.dust = buildDust(st.nodes, layout);
+    st.intro = { start: null, dur: 1600, dir: 1 };
   }, [data, filters]);
 
   // ============== CANVAS SIZING ==============
@@ -205,26 +174,25 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     return () => ro.disconnect();
   }, []);
 
-  // ============== FOCUS ON NODE (zoom + center) ==============
+  // ============== FOCUS ON NODE (smooth glide to centre) ==============
   React.useEffect(() => {
     if (!focusId) return;
     const st = stateRef.current;
     const id = focusId.split(":")[0];
     const node = st.nodes.find(n => n.id === id);
     if (!node) return;
-    // Re-center pan so node sits in the middle of the VISIBLE area.
-    // The detail panel (380px) covers the right side, so shift target left by ~190px.
-    const PANEL_W = 380;
+    const PANEL_W = st.size.w > 760 ? 380 : 0;
     const targetX = (st.size.w - PANEL_W) / 2;
     const proj = projectPoint(node.x, node.y, node.z, st);
-    st.pan.x -= (proj.px - targetX);
-    st.pan.y -= (proj.py - st.size.h / 2);
-    st.alpha = Math.max(st.alpha, 0.3);
+    st.panAnim = {
+      from: { x: st.pan.x, y: st.pan.y },
+      to: { x: st.pan.x - (proj.px - targetX), y: st.pan.y - (proj.py - st.size.h / 2) },
+      start: null, dur: 650
+    };
+    if (node.type === "phenomenon") st.phenWave = performance.now();
   }, [focusId]);
 
-  // ============== RE-FORM THE GALAXY ON DESELECT ==============
-  // When the user closes a panel / deselects, replay the spiral so the galaxy
-  // gracefully re-forms (same elegant revolution as the intro).
+  // ============== RE-CENTRE ON DESELECT ==============
   const prevSelRef = React.useRef(selectedId);
   React.useEffect(() => {
     const prev = prevSelRef.current;
@@ -233,60 +201,58 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
       const st = stateRef.current;
       const chatActive = st.chatMode && st.chatMode !== "closed";
       if (!chatActive) {
-        st.pan = { x: 0, y: 0 };               // recenter the galaxy
-        st.intro = { start: null, dur: 1200, dir: 1 };
+        st.panAnim = { from: { x: st.pan.x, y: st.pan.y }, to: { x: 0, y: 0 }, start: null, dur: 900 };
       }
     }
   }, [selectedId]);
 
-  // ============== RENDER + SIMULATION LOOP ==============
+  // ============== RENDER LOOP ==============
   React.useEffect(() => {
     const cv = canvasRef.current;
     const ctx = cv.getContext("2d");
     const st = stateRef.current;
-    st.alpha = 1;
 
     const step = (t) => {
-      const dt = t - (st.lastTime || t);
+      const dt = Math.min(64, t - (st.lastTime || t));
       st.lastTime = t;
       const W = st.size.w, H = st.size.h;
+      const minDim = Math.min(W, H);
+      const glow = st.glow;
 
-      // Auto-rotation when idle (galaxy spins around its center; camera stays still)
       const isInteracting = st.drag || st.rotate || st.panDrag || st.pending;
       const idleMs = t - (st.lastInteraction || 0);
       const chatActive = st.chatMode && st.chatMode !== "closed";
       const shouldAutoRotate = !selectedId && !isInteracting && idleMs > 1500 && !chatActive;
-      if (shouldAutoRotate) {
-        st.galaxyRot += 0.000045 * dt;
-      } else if (chatActive) {
-        st.galaxyRot += 0.00008 * dt;   // gentle spin of the orb (free via projection)
+      if (shouldAutoRotate) st.galaxyRot += 0.000045 * dt;
+      else if (chatActive) st.galaxyRot += 0.00008 * dt;
+
+      if (st.panAnim) {
+        if (st.panAnim.start == null) st.panAnim.start = t;
+        const p = Math.min(1, (t - st.panAnim.start) / st.panAnim.dur);
+        const e = easeInOutCubic(p);
+        st.pan.x = st.panAnim.from.x + (st.panAnim.to.x - st.panAnim.from.x) * e;
+        st.pan.y = st.panAnim.from.y + (st.panAnim.to.y - st.panAnim.from.y) * e;
+        if (p >= 1) st.panAnim = null;
       }
 
-      // Convergence ramp: 0 = normal galaxy, 1 = converged into the chat orb.
-      // Time-based (exponential toward target) so it feels identical and fluid
-      // on desktop, tablet and phone — independent of frame rate.
       const targetConv = chatActive ? 1 : 0;
       st.convergence += (targetConv - st.convergence) * (1 - Math.exp(-dt / 140));
       if (st.convergence < 0.0005) st.convergence = 0;
       st.pulse += (st.chatMode === "thinking" ? 0.003 : 0.0008) * dt;
 
       // === LAYOUT: deterministic spiral intro + gentle home settle ===
-      // No force simulation → no vibration. Positions are driven by wall-clock
-      // time so the motion is identical on every device.
+      let introP = 1;
       if (st.intro) {
         if (st.intro.start == null) st.intro.start = t;
         const P = Math.min(1, (t - st.intro.start) / st.intro.dur);
-        const SPREAD = 0.18;                 // mild stagger (gentle, not explosive)
-        const SWEEP = Math.PI * 0.6;         // soft partial turn (~108°), few turns
-        const donutR = st.donutR || (Math.min(st.size.w, st.size.h) * 0.07);
+        introP = P;
+        const SPREAD = 0.22;
+        const SWEEP = Math.PI * 0.6;
+        const donutR = st.donutR || minDim * 0.07;
         let allDone = true;
-        for (let i = 0; i < st.nodes.length; i++) {
-          const n = st.nodes[i];
+        for (const n of st.nodes) {
           if (n.type === "phenomenon") { n.x = n.y = n.z = 0; continue; }
           if (n === st.drag) continue;
-          // Nodes are released from a small TORUS around the black hole (not the
-          // singular point) and drift out to their orbit with a soft rotation in
-          // the SAME sense as the final spin. Radius decelerates (ease-out).
           const delay = SPREAD * n.homeFrac;
           const p = Math.max(0, Math.min(1, (P - delay) / (1 - delay)));
           if (p < 1) allDone = false;
@@ -304,11 +270,8 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
           st.intro = null;
         }
       } else {
-        // Gentle critically-damped pull to home (no overshoot, no jitter).
-        // Handles drag spring-back; otherwise nodes simply rest at home.
         const k = 1 - Math.exp(-dt * 0.012);
-        for (let i = 0; i < st.nodes.length; i++) {
-          const n = st.nodes[i];
+        for (const n of st.nodes) {
           if (n.type === "phenomenon" || n === st.drag) continue;
           n.x += (n.hx - n.x) * k;
           n.y += (n.hy - n.y) * k;
@@ -316,24 +279,14 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
         }
       }
 
-      // Project all nodes, blending the galaxy position with the chat orb (a
-      // thin shell around the central black hole). The orb direction per node is
-      // precomputed (unit Fibonacci sphere); here it's just a cheap lerp.
+      // === PROJECTION (galaxy ↔ chat orb blend) ===
       const conv = st.convergence;
-      const N = st.nodes.length;
-      const minDim = Math.min(st.size.w, st.size.h);
-      // Global breathing pulse when thinking (one sin for the whole orb, not per node).
       const pulse = st.chatMode === "thinking" ? (1 + 0.05 * Math.sin(st.pulse)) : 1;
       const orbR = minDim * 0.2 * pulse;
-
-      for (let i = 0; i < N; i++) {
-        const n = st.nodes[i];
+      for (const n of st.nodes) {
         let ex, ey, ez;
         if (n.type === "phenomenon" || conv < 0.001) {
-          // Phenomenon stays at the centre; everything else is the plain galaxy.
-          ex = n.x * (1 - conv);
-          ey = n.y * (1 - conv);
-          ez = n.z * (1 - conv);
+          ex = n.x * (1 - conv); ey = n.y * (1 - conv); ez = n.z * (1 - conv);
         } else {
           ex = n.x * (1 - conv) + n.ux * orbR * conv;
           ey = n.y * (1 - conv) + n.uy * orbR * conv;
@@ -345,33 +298,32 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
 
       // === RENDER ===
       ctx.clearRect(0, 0, W, H);
+      const phenomenonNode = st.nodes.find(n => n.type === "phenomenon");
+      const core = phenomenonNode || projectPoint(0, 0, 0, st);
 
-      // Galaxy backdrop in 3D — render rings projected
-      drawGalaxyBackdrop(ctx, st);
+      drawGalaxyBody(ctx, st, introP);
 
-      // Determine highlight set
+      // Highlight set
       const selectedNode = selectedId ? st.nodes.find(n => n.id === selectedId) : null;
       const focus = selectedNode || st.hover;
+      const focusIsCore = !!focus && focus.type === "phenomenon";
       const connected = new Set();
       if (focus) {
         connected.add(focus.id);
-        for (const e of st.edges) {
-          if (e.source === focus) connected.add(e.target.id);
-          if (e.target === focus) connected.add(e.source.id);
+        if (focusIsCore) {
+          for (const n of st.nodes) connected.add(n.id);      // everything orbits it
+        } else {
+          for (const e of st.edges) {
+            if (e.source === focus) connected.add(e.target.id);
+            if (e.target === focus) connected.add(e.source.id);
+          }
         }
       }
-      const dim = !!focus;
+      const dim = !!focus && !focusIsCore;
 
-      // === AMBIENT CONSTELLATIONS ===
-      // The full web of 561 links is just a tangle, so by default it stays
-      // hidden. Instead we softly cycle a random node's "constellation": its
-      // links (and the nodes they touch) glow in and out, so the galaxy feels
-      // alive and hints at connectivity without permanent clutter. Hover/select
-      // still lights a node up fully.
-      // Timing: 5 s of plain orbiting first, then a constellation glows for 6 s
-      // and a new one appears every 12 s (with a calm gap in between).
+      // === AMBIENT CONSTELLATIONS (same timing as before) ===
       const AMB_DELAY = 5000, AMB_GLOW = 6000, AMB_INTERVAL = 12000;
-      if (st.intro) st.ambClock0 = null;   // restart the calm period after a (re)form
+      if (st.intro) st.ambClock0 = null;
       let ambNode = null, ambAlpha = 0, ambSet = null;
       const canAmbient = !focus && st.convergence < 0.05 && !isInteracting && !st.intro;
       if (canAmbient) {
@@ -385,7 +337,7 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
             const pool = st.nodes.filter(n => n.type !== "phenomenon" && (n.deg || 0) >= 6);
             const arr = pool.length ? pool : st.nodes.filter(n => n.type !== "phenomenon");
             const pick = arr[Math.floor(Math.random() * arr.length)];
-            const neigh = new Set([pick.id]);
+            const neigh = new Set(pick ? [pick.id] : []);
             for (const e of st.edges) {
               if (e.source === pick) neigh.add(e.target.id);
               if (e.target === pick) neigh.add(e.source.id);
@@ -393,299 +345,154 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
             st.constellation = { node: pick, cycle, neigh };
           }
           if (inCycle < AMB_GLOW) {
-            ambAlpha = Math.sin((inCycle / AMB_GLOW) * Math.PI);   // 0 → 1 → 0 over 6 s
+            ambAlpha = Math.sin((inCycle / AMB_GLOW) * Math.PI);
             ambNode = st.constellation.node;
             ambSet = st.constellation.neigh;
           }
         }
       }
 
-      // === EDGES ===
-      const sortedEdges = st.edges.slice().sort((a, b) =>
-        (b.source.depth + b.target.depth) - (a.source.depth + a.target.depth)
-      );
-      const edgeFade = 1 - st.convergence;   // fade out as the chat orb forms
-      const drawEdge = (e) => {
-        ctx.beginPath();
-        ctx.moveTo(e.source.px, e.source.py);
-        ctx.lineTo(e.target.px, e.target.py);
-        ctx.stroke();
-      };
-      if (edgeFade > 0.02 && focus) {
-        // Only the focused node's links, bright.
-        ctx.strokeStyle = "#bff5ff";
-        ctx.lineWidth = 1.4;
-        ctx.shadowColor = "#7ee0ff"; ctx.shadowBlur = 10;
-        for (const e of sortedEdges) {
-          if (e.source !== focus && e.target !== focus) continue;
-          const depthAvg = (e.source.depth + e.target.depth) / 2;
-          const depthAlpha = Math.max(0.3, Math.min(1, 1 - depthAvg / 1000));
-          ctx.globalAlpha = 0.95 * depthAlpha * edgeFade;
-          drawEdge(e);
-        }
-        ctx.shadowBlur = 0;
-      } else if (edgeFade > 0.02 && ambNode && ambAlpha > 0.01) {
-        // Only the ambient constellation's links — soft glow so it reads, but
-        // gentler than the focus state.
-        ctx.strokeStyle = "#bff0ff";
-        ctx.lineWidth = 1.3;
-        ctx.shadowColor = "#7ee0ff"; ctx.shadowBlur = 6;
-        for (const e of sortedEdges) {
-          if (e.source !== ambNode && e.target !== ambNode) continue;
-          const depthAvg = (e.source.depth + e.target.depth) / 2;
-          const depthAlpha = Math.max(0.3, Math.min(1, 1 - depthAvg / 1000));
-          ctx.globalAlpha = 0.8 * ambAlpha * depthAlpha;
-          drawEdge(e);
-        }
-        ctx.shadowBlur = 0;
+      const edgeFade = (1 - st.convergence) * introP;
+
+      // === THE PHENOMENON SELECTED: gravity waves + inflow from every node ===
+      if (focusIsCore && edgeFade > 0.02) {
+        drawCoreBond(ctx, st, core, t, edgeFade);
       }
-      ctx.shadowBlur = 0;
-      ctx.globalAlpha = 1;
 
-      // === NODES (z-sorted: far → near) ===
-      // Separate the phenomenon (rendered as a special black-hole below/above based on depth)
-      const phenomenonNode = st.nodes.find(n => n.type === "phenomenon");
-      const orbitableNodes = st.nodes.filter(n => n.type !== "phenomenon");
-      const sortedNodes = orbitableNodes.slice().sort((a, b) => b.depth - a.depth);
-
-      // === FAINT ATTRACTION LINES toward the phenomenon (only for the focused
-      // node's constellation — no permanent radial clutter in the default view) ===
-      if (phenomenonNode && focus && st.convergence < 0.5) {
-        ctx.globalAlpha = 0.10 * (1 - st.convergence * 2);
-        ctx.strokeStyle = "#7ee0ff";
-        ctx.lineWidth = 0.3;
-        for (const n of orbitableNodes) {
-          if (!connected.has(n.id) && n !== focus) continue;
-          ctx.beginPath();
-          ctx.moveTo(n.px, n.py);
-          ctx.lineTo(phenomenonNode.px, phenomenonNode.py);
+      // === FOCUS / AMBIENT LINKS: gravity-bent arcs, width = strength ===
+      const linkHub = focusIsCore ? null : (focus || (ambAlpha > 0.01 ? ambNode : null));
+      const linkAlpha = focus ? 1 : ambAlpha * 0.85;
+      if (edgeFade > 0.02 && linkHub) {
+        // Every body is tied to the phenomenon: a faint thread to the core
+        if (focus && phenomenonNode) {
+          ctx.globalAlpha = 0.28 * edgeFade;
+          ctx.strokeStyle = "#bff5ff";
+          ctx.lineWidth = 0.8;
+          ctx.setLineDash([2, 5]);
+          ctx.lineDashOffset = -t * 0.02;
+          ctx.beginPath(); ctx.moveTo(linkHub.px, linkHub.py); ctx.lineTo(core.px, core.py); ctx.stroke();
+          ctx.setLineDash([]);
+        }
+        ctx.lineCap = "round";
+        let k = 0;
+        for (const e of st.edges) {
+          if (e.source !== linkHub && e.target !== linkHub) continue;
+          const other = e.source === linkHub ? e.target : e.source;
+          const depthAlpha = Math.max(0.35, Math.min(1, 1 - ((linkHub.depth + other.depth) / 2) / 1000));
+          const cHub = TYPE_COLORS[linkHub.type] || "#ffffff";
+          const cOth = TYPE_COLORS[other.type] || "#ffffff";
+          const g = ctx.createLinearGradient(linkHub.px, linkHub.py, other.px, other.py);
+          g.addColorStop(0, hexA(lighten(cHub, 0.45), 0.95));
+          g.addColorStop(1, hexA(lighten(cOth, 0.3), 0.75));
+          ctx.strokeStyle = g;
+          const strength = Math.log2(1 + e.w) / Math.log2(1 + st.maxW);
+          ctx.lineWidth = 0.7 + strength * 2.4;
+          ctx.globalAlpha = linkAlpha * depthAlpha * edgeFade * (0.45 + 0.55 * strength);
+          drawCurve(ctx, linkHub, other, core, 0.16);
           ctx.stroke();
+          if (focus) {
+            const u = ((t / 2400) + (k * 0.137)) % 1;
+            const q = curvePoint(linkHub, other, core, 0.16, u);
+            ctx.globalAlpha = Math.sin(u * Math.PI) * 0.9 * edgeFade;
+            ctx.fillStyle = "#ffffff";
+            ctx.beginPath();
+            ctx.arc(q.x, q.y, 1.1 + strength * 1.1, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          k++;
         }
         ctx.globalAlpha = 1;
       }
 
-      // === BLACK HOLE (the phenomenon at the galactic center) — draw FIRST so it sits behind orbs ===
-      if (phenomenonNode && phenomenonNode.depth > 0) {
-        drawBlackHole(ctx, phenomenonNode, focus === phenomenonNode, t);
-      }
+      // === BLACK HOLE (back half) ===
+      if (phenomenonNode) drawBlackHole(ctx, phenomenonNode, focusIsCore, t, st, "back");
+
+      // === ORBS (far → near) ===
+      const orbitable = st.nodes.filter(n => n.type !== "phenomenon");
+      const sortedNodes = orbitable.slice().sort((a, b) => b.depth - a.depth);
+      const zoomBoost = Math.pow(st.zoom, 0.4);   // orbs grow a little slower than the map
 
       for (const n of sortedNodes) {
         const isFocus = focus === n;
         const isHover = st.hover === n && st.hover !== selectedNode;
         const isConn = connected.has(n.id);
-        const ambHit = ambSet && ambSet.has(n.id);   // in the active ambient constellation
-        // Size: selected biggest, hovered intermediate, connections smaller, others normal
-        const sizeMul = (isFocus ? 1.25 : (isHover ? 1.1 : (isConn ? 0.85 : 1)))
-                        * (1 + (ambHit ? 0.16 * ambAlpha : 0));
-        const r = Math.max(2.2, nodeRadius(n) * n.scale * sizeMul);
-        let color = TYPE_COLORS[n.type] || "#fff";
-        // During chat thinking: shift all colors toward cyan with a soft pulse
-        if (st.convergence > 0.05) {
-          const pulseAmt = st.chatMode === "thinking"
-            ? 0.5 + 0.35 * Math.sin(st.pulse)
-            : 0.4;
-          color = blendColors(color, "#bff5ff", st.convergence * pulseAmt);
-        }
+        const ambHit = ambSet && ambSet.has(n.id);
         const dimmed = dim && !isConn && !isHover;
-        const depthAlpha = Math.max(0.4, Math.min(1, 1 - n.depth / 1200));
-        ctx.globalAlpha = (dimmed ? 0.18 : 1) * depthAlpha;
+        const depthAlpha = Math.max(0.4, Math.min(1, 1 - n.depth / 1100));
+        const appear = Math.min(1, introP * 1.4);
+        let color = TYPE_COLORS[n.type] || "#ffffff";
+        if (st.convergence > 0.05) {
+          const pulseAmt = st.chatMode === "thinking" ? 0.5 + 0.35 * Math.sin(st.pulse) : 0.4;
+          color = blendColors(color, "#bff5ff", quant(st.convergence * pulseAmt, 12));
+        }
+        const sizeMul = (isFocus ? 1.3 : isHover ? 1.15 : 1) * (1 + (ambHit ? 0.15 * ambAlpha : 0));
+        const r = Math.max(2, n.rad * n.scale / st.zoom * zoomBoost * sizeMul);
 
-        // === OUTER GLOW (atmospheric halo) ===
-        if (!dimmed) {
-          const glowR = r * (isFocus ? 5.5 : (isConn ? 2.2 : (ambHit ? 3.6 : 2.8)));
-          const glowAlpha = (isFocus ? 0.7 : (isConn ? 0.22 : 0.32)) + (ambHit ? 0.42 * ambAlpha : 0);
-          const glowGrad = ctx.createRadialGradient(n.px, n.py, r * 0.6, n.px, n.py, glowR);
-          glowGrad.addColorStop(0, hexA(color, glowAlpha));
-          glowGrad.addColorStop(0.5, hexA(color, glowAlpha * 0.35));
-          glowGrad.addColorStop(1, hexA(color, 0));
-          ctx.fillStyle = glowGrad;
+        if (dimmed) {
+          ctx.globalAlpha = 0.2 * depthAlpha * appear;
+          ctx.fillStyle = color;
           ctx.beginPath();
-          ctx.arc(n.px, n.py, glowR, 0, Math.PI * 2);
+          ctx.arc(n.px, n.py, Math.max(1.4, r * 0.7), 0, Math.PI * 2);
           ctx.fill();
+          continue;
         }
 
-        // === ORB BODY (3D radial gradient) ===
-        const hx = n.px - r * 0.35;
-        const hy = n.py - r * 0.35;
-        const bodyGrad = ctx.createRadialGradient(hx, hy, 0, n.px, n.py, r * 1.05);
-        bodyGrad.addColorStop(0,   "rgba(255,255,255,0.95)");
-        bodyGrad.addColorStop(0.18, hexA(lighten(color, 0.5), 0.95));
-        bodyGrad.addColorStop(0.5,  hexA(color, 0.9));
-        bodyGrad.addColorStop(0.85, hexA(darken(color, 0.4), 0.95));
-        bodyGrad.addColorStop(1,   hexA(darken(color, 0.65), 1));
-        ctx.fillStyle = bodyGrad;
-        ctx.beginPath();
-        ctx.arc(n.px, n.py, r, 0, Math.PI * 2);
-        ctx.fill();
+        let lx = core.px - n.px, ly = core.py - n.py;
+        const ll = Math.hypot(lx, ly) || 1; lx /= ll; ly /= ll;
+        const twinkle = 0.9 + 0.1 * Math.sin(t * 0.0014 + n.seed * 40);
+        const haloBoost = (isFocus ? 1.8 : isHover ? 1.4 : 1) + (ambHit ? 0.8 * ambAlpha : 0);
 
-        // === RIM OUTLINE ===
-        ctx.strokeStyle = isFocus ? "rgba(255,255,255,0.98)" : hexA(lighten(color, 0.5), 0.65);
-        ctx.lineWidth = isFocus ? 2 : Math.max(0.5, r * 0.08);
-        ctx.beginPath();
-        ctx.arc(n.px, n.py, r, 0, Math.PI * 2);
-        ctx.stroke();
+        drawBody(ctx, n.type, n.px, n.py, r, color, {
+          alpha: depthAlpha * appear, glow: glow * haloBoost, twinkle, lx, ly, t, seed: n.seed
+        });
 
-        // === SPECULAR HIGHLIGHT ===
-        if (r > 3) {
-          ctx.fillStyle = "rgba(255,255,255,0.9)";
+        if (!isFocus && window.RDCProgress && window.RDCProgress.isSeen(n.id)) {
+          ctx.globalAlpha = 0.55 * depthAlpha * appear;
+          ctx.strokeStyle = "rgba(191,245,255,0.8)";
+          ctx.lineWidth = 0.8;
+          ctx.setLineDash([1.5, 2.5]);
           ctx.beginPath();
-          ctx.arc(hx, hy, Math.max(0.6, r * 0.18), 0, Math.PI * 2);
-          ctx.fill();
-        }
-
-        // === "REDESCUBIERTO" RING — nodes the user has already seen ===
-        if (!isFocus && !dimmed && window.RDCProgress && window.RDCProgress.isSeen(n.id)) {
-          ctx.strokeStyle = "rgba(191,245,255,0.55)";
-          ctx.lineWidth = 0.9;
-          ctx.setLineDash([2, 2.5]);
-          ctx.beginPath();
-          ctx.arc(n.px, n.py, r + 3.2, 0, Math.PI * 2);
+          ctx.arc(n.px, n.py, r + 3, 0, Math.PI * 2);
           ctx.stroke();
           ctx.setLineDash([]);
         }
 
-        // === FOCUS RING (outside the orb) ===
-        if (isFocus) {
-          ctx.strokeStyle = "rgba(255,255,255,0.95)";
-          ctx.lineWidth = 1.6;
-          ctx.beginPath();
-          ctx.arc(n.px, n.py, r + 7, 0, Math.PI * 2);
-          ctx.stroke();
-          // Secondary softer ring for extra emphasis
-          ctx.strokeStyle = hexA(color, 0.5);
-          ctx.lineWidth = 1;
-          ctx.beginPath();
-          ctx.arc(n.px, n.py, r + 11, 0, Math.PI * 2);
-          ctx.stroke();
-        }
-      }
-      ctx.globalAlpha = 1;
-
-      // === BLACK HOLE in foreground if it's closer than camera-facing orbs ===
-      if (phenomenonNode && phenomenonNode.depth <= 0) {
-        drawBlackHole(ctx, phenomenonNode, focus === phenomenonNode, t);
+        if (isFocus) drawReticle(ctx, n.px, n.py, r + 7, color, t);
+        ctx.globalAlpha = 1;
       }
 
-      // === LABELS (only for focus + connected, anti-collision) ===
-      if (focus) {
-        // Collect nodes to label: focus + connected, ordered by importance (focus first, then by degree)
-        const labelCandidates = sortedNodes
-          .filter(n => connected.has(n.id))
-          .sort((a, b) => {
-            if (a === focus) return -1;
-            if (b === focus) return 1;
-            return (b.deg || 0) - (a.deg || 0);
-          })
-          .slice(0, 16);
+      // === BLACK HOLE (front half of the disc) ===
+      if (phenomenonNode) drawBlackHole(ctx, phenomenonNode, focusIsCore, t, st, "front");
 
-        // Compute label positions and resolve collisions
-        const labels = [];
-        for (const n of labelCandidates) {
-          const r = nodeRadius(n) * n.scale;
-          const labelText = window.nodeDisplayName ? window.nodeDisplayName(n) : n.name;
-          const isFocus = focus === n;
-          const size = isFocus ? 14 : 12;
-          ctx.font = `${isFocus ? 600 : 500} ${size}px ui-sans-serif, system-ui, sans-serif`;
-          const w = ctx.measureText(labelText).width;
-          const h = size + 6;
-          // Initial position: below the node
-          let lx = n.px;
-          let ly = n.py + r + 8;
-          // Find a non-colliding position by scanning candidate offsets (below, above, right, left)
-          const offsets = [
-            { dx: 0, dy: r + 8, anchor: "center", vy: "top" },
-            { dx: 0, dy: -(r + 8 + h), anchor: "center", vy: "top" },
-            { dx: r + 8, dy: -h/2, anchor: "left", vy: "top" },
-            { dx: -(r + 8), dy: -h/2, anchor: "right", vy: "top" }
-          ];
-          let placed = null;
-          for (const off of offsets) {
-            const cx = n.px + off.dx;
-            const cy = n.py + off.dy;
-            const box = labelBox(cx, cy, w, h, off.anchor);
-            if (!labels.some(L => rectOverlap(L.box, box))) {
-              placed = { x: cx, y: cy, w, h, box, anchor: off.anchor, text: labelText, isFocus, color: TYPE_COLORS[n.type], scale: n.scale, node: n };
-              break;
-            }
-          }
-          if (!placed) {
-            // Last resort: shift down progressively until no collision
-            let cy = n.py + r + 8;
-            for (let tries = 0; tries < 12; tries++) {
-              const box = labelBox(n.px, cy, w, h, "center");
-              if (!labels.some(L => rectOverlap(L.box, box))) {
-                placed = { x: n.px, y: cy, w, h, box, anchor: "center", text: labelText, isFocus, color: TYPE_COLORS[n.type], scale: n.scale, node: n };
-                break;
-              }
-              cy += h + 2;
-            }
-          }
-          if (placed) labels.push(placed);
-        }
-
-        // Draw labels (and store hit boxes for click/hover)
-        st.labelHits = [];
-        for (const L of labels) {
-          const isHoverLbl = st.hover === L.node && st.hover !== selectedNode;
-          const fsize = L.isFocus ? 14 : (isHoverLbl ? 12.5 : 11);
-          const fweight = L.isFocus ? 600 : (isHoverLbl ? 600 : 500);
-          ctx.font = `${fweight} ${fsize}px ui-sans-serif, system-ui, sans-serif`;
-          const padX = L.isFocus ? 7 : (isHoverLbl ? 6 : 5);
-          const padY = L.isFocus ? 4 : (isHoverLbl ? 3.5 : 2.5);
-          const boxX = L.box.x, boxY = L.box.y;
-          // background pill
-          ctx.fillStyle = L.isFocus ? "rgba(8,16,28,0.96)" : (isHoverLbl ? "rgba(8,16,28,0.92)" : "rgba(8,16,28,0.78)");
-          roundRect(ctx, boxX - padX, boxY - padY, L.w + padX * 2, L.h + padY * 2, L.isFocus ? 4 : 3);
-          ctx.fill();
-          // border
-          ctx.strokeStyle = L.isFocus
-            ? hexA(L.color, 0.9)
-            : (isHoverLbl ? hexA(L.color, 0.65) : "rgba(126,224,255,0.14)");
-          ctx.lineWidth = L.isFocus ? 1 : (isHoverLbl ? 0.9 : 0.5);
-          roundRect(ctx, boxX - padX, boxY - padY, L.w + padX * 2, L.h + padY * 2, L.isFocus ? 4 : 3);
-          ctx.stroke();
-          // text
-          ctx.fillStyle = L.isFocus ? "#ffffff" : (isHoverLbl ? "rgba(255,255,255,0.95)" : "rgba(226,242,255,0.72)");
-          ctx.textAlign = L.anchor;
-          ctx.textBaseline = "top";
-          ctx.fillText(L.text, L.x, L.y);
-          // Record hit box (for label clicks)
-          st.labelHits.push({
-            x: boxX - padX, y: boxY - padY,
-            w: L.w + padX * 2, h: L.h + padY * 2,
-            node: L.node
-          });
-        }
-      } else {
-        st.labelHits = [];
+      // === LABELS — only on hover / selection ===
+      st.labelHits = [];
+      if (focus && st.convergence < 0.3 && !st.intro) {
+        drawFocusLabels(ctx, st, focus, connected, sortedNodes, selectedNode, phenomenonNode);
       }
 
-      ctx.restore && ctx.restore();
       st.raf = requestAnimationFrame(step);
     };
     st.raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(st.raf);
   }, [data, filters, selectedId, tweaks]);
 
-  // ============== MOUSE/TOUCH HANDLERS ==============
+  // ============== MOUSE HANDLERS ==============
   React.useEffect(() => {
     const cv = canvasRef.current;
     const st = stateRef.current;
 
     const pickNode = (mx, my) => {
-      // First check label hits (labels take priority over orbs behind them)
       const hits = st.labelHits || [];
       for (const L of hits) {
-        if (mx >= L.x && mx <= L.x + L.w && my >= L.y && my <= L.y + L.h) {
-          return L.node;
-        }
+        if (mx >= L.x && mx <= L.x + L.w && my >= L.y && my <= L.y + L.h) return L.node;
       }
       let best = null, bestD = Infinity;
       for (const n of st.nodes) {
-        const r = nodeRadius(n) * n.scale + 6;
+        const vis = n.type === "phenomenon" ? CORE_R * 1.3 * n.scale : n.rad * n.scale / st.zoom * Math.pow(st.zoom, 0.4);
+        const r = Math.max(8, vis + 4);
         const dx = n.px - mx, dy = n.py - my;
-        const d = dx*dx + dy*dy;
-        if (d < r*r && d < bestD) { best = n; bestD = d; }
+        const d = dx * dx + dy * dy;
+        if (d < r * r && d < bestD) { best = n; bestD = d; }
       }
       return best;
     };
@@ -694,32 +501,24 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
       const rect = cv.getBoundingClientRect();
       const mx = e.clientX - rect.left;
       const my = e.clientY - rect.top;
-      // Any movement marks interaction
       if (st.pending || st.drag || st.rotate || st.panDrag) st.lastInteraction = performance.now();
-      // Promote pending to drag on movement
       if (st.pending) {
         const d = Math.hypot(mx - st.pending.mx, my - st.pending.my);
         if (d >= 6) {
-          st.drag = st.pending.node;
+          st.drag = st.pending.node.type === "phenomenon" ? null : st.pending.node;
+          if (!st.drag) st.rotate = { mx: st.pending.mx, my: st.pending.my, startRotX: st.rotX, startRotY: st.rotY };
           st.pending = null;
           cv.style.cursor = "grabbing";
         }
       }
       if (st.drag) {
-        // Drag node: convert screen delta to world; simplest approach: keep node at cursor in projected XY
-        // We adjust node's world position so its projection lands at (mx, my).
-        // Approximate by setting screen-aligned drag in inverse rotation space.
-        // For simplicity, only modify node's (x, z) along screen axes ignoring perspective scale.
         const target = unprojectScreen(mx - st.pan.x, my - st.pan.y, st.drag.depth, st);
         st.drag.x = target.x; st.drag.y = target.y; st.drag.z = target.z;
-        st.drag.vx = st.drag.vy = st.drag.vz = 0;
-        st.alpha = Math.max(st.alpha, 0.2);
       } else if (st.rotate) {
         const dx = mx - st.rotate.mx;
         const dy = my - st.rotate.my;
-        // Yaw with horizontal drag, pitch with vertical
         st.rotY = st.rotate.startRotY + dx * 0.008;
-        st.rotX = clamp(st.rotate.startRotX + dy * 0.008, -Math.PI/2 + 0.05, Math.PI/2 - 0.05);
+        st.rotX = clamp(st.rotate.startRotX + dy * 0.008, -Math.PI / 2 + 0.05, Math.PI / 2 - 0.05);
       } else if (st.panDrag) {
         st.pan.x = st.panDrag.startPanX + (mx - st.panDrag.mx);
         st.pan.y = st.panDrag.startPanY + (my - st.panDrag.my);
@@ -730,6 +529,7 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     };
     const onDown = (e) => {
       st.lastInteraction = performance.now();
+      st.panAnim = null;
       const rect = cv.getBoundingClientRect();
       const mx = e.clientX - rect.left;
       const my = e.clientY - rect.top;
@@ -738,25 +538,18 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
         st.pending = { node: h, mx, my };
         cv.style.cursor = "grabbing";
       } else {
-        // Background drag: shift+drag → pan, plain drag → rotate
-        if (e.shiftKey) {
-          st.panDrag = { mx, my, startPanX: st.pan.x, startPanY: st.pan.y };
-        } else {
-          st.rotate = { mx, my, startRotX: st.rotX, startRotY: st.rotY, active: false, lastMx: mx, lastMy: my };
-        }
+        if (e.shiftKey) st.panDrag = { mx, my, startPanX: st.pan.x, startPanY: st.pan.y };
+        else st.rotate = { mx, my, startRotX: st.rotX, startRotY: st.rotY };
         cv.style.cursor = "grabbing";
       }
     };
     const onUp = () => {
-      // Pending without movement → click select
       if (st.pending) {
         onSelect(st.pending.node.id);
         st.pending = null;
       } else if (st.drag) {
-        st.drag.vx = st.drag.vy = st.drag.vz = 0;
         st.drag = null;
       } else if (st.rotate) {
-        // If rotation was tiny, treat as click on background → deselect
         const movedRotX = Math.abs(st.rotX - st.rotate.startRotX);
         const movedRotY = Math.abs(st.rotY - st.rotate.startRotY);
         if (movedRotX < 0.005 && movedRotY < 0.005) onSelect(null);
@@ -767,19 +560,14 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
       cv.style.cursor = st.hover ? "pointer" : "grab";
     };
     const onLeave = () => {
-      st.pending = null;
-      st.drag = null;
-      st.rotate = null;
-      st.panDrag = null;
-      st.hover = null;
+      st.pending = null; st.drag = null; st.rotate = null; st.panDrag = null; st.hover = null;
       cv.style.cursor = "grab";
     };
     const onWheel = (e) => {
       e.preventDefault();
       st.lastInteraction = performance.now();
       const factor = e.deltaY > 0 ? 0.88 : 1.14;
-      const newZ = clamp(st.zoom * factor, 0.5, 6);
-      st.zoom = newZ;
+      st.zoom = clamp(st.zoom * factor, 0.5, 6);
     };
 
     cv.addEventListener("mousemove", onMove);
@@ -800,16 +588,11 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
   React.useEffect(() => {
     const st = stateRef.current;
     window.__rdcGraph = {
-      // 1.0 internal = 100% UI baseline (galaxy fits the viewport at load)
       zoomBy: (f) => { st.zoom = clamp(st.zoom * f, 0.4, 6); },
       reset: () => {
-        st.zoom = 1.0;
-        st.rotX = 0.68;
-        st.rotY = 0;
-        st.pan = { x: 0, y: 0 };
-        st.alpha = Math.max(st.alpha, 0.4);
+        st.zoom = 1.0; st.rotX = 0.68; st.rotY = 0;
+        st.panAnim = { from: { x: st.pan.x, y: st.pan.y }, to: { x: 0, y: 0 }, start: null, dur: 600 };
       },
-      // Display: 1.0 internal => 100% display
       getZoom: () => st.zoom / 1.0
     };
   }, []);
@@ -817,24 +600,742 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
   return (
     <div ref={containerRef} style={{position:"absolute", inset:0, overflow:"hidden", background:"radial-gradient(ellipse at center, #0a1830 0%, #04080f 80%)"}}>
       <canvas ref={canvasRef} style={{display:"block"}} />
+      <GalaxyLegend lang={i18n.lang} />
       <div className="graph-hint">
-        Arrastra · Rotar &nbsp;·&nbsp; Shift+Arrastra · Mover &nbsp;·&nbsp; Scroll · Zoom &nbsp;·&nbsp; Click · Ficha
+        {i18n.lang === "en"
+          ? <>Drag · Rotate &nbsp;·&nbsp; Shift+Drag · Move &nbsp;·&nbsp; Scroll · Zoom &nbsp;·&nbsp; Click · Card</>
+          : <>Arrastra · Rotar &nbsp;·&nbsp; Shift+Arrastra · Mover &nbsp;·&nbsp; Scroll · Zoom &nbsp;·&nbsp; Click · Ficha</>}
       </div>
     </div>
   );
 }
 
 // ===================================================================
-// HELPERS
+// LEGEND — drawn with the same code as the canvas, so it always matches
+// ===================================================================
+function GalaxyLegend({ lang }) {
+  const [open, setOpen] = React.useState(() => {
+    const small = window.innerWidth < 760;
+    try { const v = localStorage.getItem("rdc.legend"); return v == null ? !small : v === "1"; } catch (e) { return !small; }
+  });
+  const toggle = () => {
+    setOpen(o => { try { localStorage.setItem("rdc.legend", o ? "0" : "1"); } catch (e) {} return !o; });
+  };
+  const L = LEGEND_TXT[lang] || LEGEND_TXT.es;
+  const order = ["person", "event", "agency", "program", "channel"];
+  return (
+    <div className={"galaxy-legend" + (open ? " open" : "")}>
+      <button className="gl-head" onClick={toggle} aria-expanded={open}>
+        <span>{L.title}</span>
+        <span className="gl-caret">{open ? "–" : "+"}</span>
+      </button>
+      {open && (
+        <div className="gl-body">
+          <div className="gl-types">
+            {order.map(type => (
+              <div className="gl-type" key={type}>
+                <OrbIcon color={TYPE_COLORS[type]} />
+                <span>{L.types[type]}</span>
+              </div>
+            ))}
+          </div>
+          <div className="gl-sep" />
+          <div className="gl-row">
+            <OrbScale />
+            <span className="gl-note">{L.size}</span>
+          </div>
+          <div className="gl-row">
+            <svg width="34" height="16" viewBox="0 0 34 16"><path d="M2 13 Q17 1 32 13" stroke="#9fdcff" strokeOpacity="0.85" strokeWidth="2.4" fill="none" strokeLinecap="round"/></svg>
+            <span className="gl-note">{L.line}</span>
+          </div>
+          <div className="gl-row">
+            <svg width="34" height="16" viewBox="0 0 34 16"><circle cx="17" cy="8" r="3" fill="#7ee0ff"/><circle cx="17" cy="8" r="6.5" stroke="#bff5ff" strokeOpacity="0.8" strokeDasharray="1.5 2.5" fill="none"/></svg>
+            <span className="gl-note">{L.seen}</span>
+          </div>
+          <p className="gl-foot">{L.foot}</p>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function OrbIcon({ color }) {
+  const ref = React.useRef(null);
+  React.useEffect(() => {
+    const cv = ref.current; if (!cv) return;
+    const dpr = window.devicePixelRatio || 1;
+    const S = 18;
+    cv.width = S * dpr; cv.height = S * dpr;
+    const ctx = cv.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    drawBody(ctx, "", S / 2, S / 2, 5, color, { alpha: 1, glow: 0.9, twinkle: 1, lx: -0.6, ly: -0.6, t: 0, seed: 0.3 });
+  }, [color]);
+  return <canvas ref={ref} style={{ width: 18, height: 18, flex: "0 0 18px" }} />;
+}
+
+function OrbScale() {
+  const ref = React.useRef(null);
+  React.useEffect(() => {
+    const cv = ref.current; if (!cv) return;
+    const dpr = window.devicePixelRatio || 1;
+    cv.width = 34 * dpr; cv.height = 16 * dpr;
+    const ctx = cv.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    [[4, 2.2], [13, 3.6], [26, 5.8]].forEach(([x, r]) =>
+      drawBody(ctx, "", x, 8, r, TYPE_COLORS.person, { alpha: 1, glow: 0.6, twinkle: 1, lx: -0.6, ly: -0.6 }));
+  }, []);
+  return <canvas ref={ref} style={{ width: 34, height: 16, flex: "0 0 34px" }} />;
+}
+
+// ===================================================================
+// LAYOUT — deterministic, driven by importance and connections
+// ===================================================================
+
+function edgeWeight(e) {
+  const m = /^(\d+)/.exec(e[3] || "");
+  return m ? Math.max(1, +m[1]) : 1;
+}
+
+function hash01(str, salt) {
+  let h = 2166136261 ^ (salt || 0);
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  h ^= h >>> 13; h = Math.imul(h, 0x5bd1e995); h ^= h >>> 15;
+  return ((h >>> 0) % 100000) / 100000;
+}
+
+function computeGalaxyLayout(nodes, edges, data, size) {
+  const minDim = Math.min(size.w, size.h);
+  const maxR = minDim * 0.47;
+  const innerR = minDim * 0.075;          // clear space around the black hole
+  const thickness = minDim * 0.018;
+  const WIND = 2.6;                       // spiral twist from core to rim (rad)
+  const ARM_WARP = 0.5;                   // how strongly density gathers on two arms
+
+  const items = nodes.filter(n => n.type !== "phenomenon");
+  const N = items.length;
+  const idx = {};
+  items.forEach((n, i) => { idx[n.id] = i; });
+
+  // --- Importance ("mass"): connections + videos + strength of ties ---
+  const deg = new Array(N).fill(0), wdeg = new Array(N).fill(0);
+  const links = [];
+  edges.forEach(e => {
+    const a = idx[e[0]], b = idx[e[1]];
+    if (a == null || b == null) return;
+    const w = edgeWeight(e);
+    deg[a]++; deg[b]++; wdeg[a] += w; wdeg[b] += w;
+    links.push([a, b, Math.log2(1 + w)]);
+  });
+  const mass = items.map((n, i) => deg[i] + 0.5 * (n.videoCount || 0) + 0.15 * Math.sqrt(wdeg[i]));
+  const maxMass = Math.max(1, ...mass);
+  const imp = mass.map(m => Math.log(1 + m) / Math.log(1 + maxMass));
+
+  // --- Target radius: rank by importance (heaviest near the core) ---
+  const order = items.map((n, i) => i).sort((a, b) => imp[b] - imp[a]);
+  const target = new Array(N);
+  order.forEach((i, k) => {
+    const q = (k + 0.5) / N;
+    target[i] = clamp(0.06 + 0.9 * Math.pow(q, 0.85) + 0.07 * (hash01(items[i].id, 2) - 0.5), 0.04, 1);
+  });
+
+  // --- Initial angle: the node's sources (blocs), else a hash ---
+  const blocAngle = b => ((b - 1) / 18) * Math.PI * 2;
+  const X = new Float64Array(N), Y = new Float64Array(N);
+  items.forEach((n, i) => {
+    let x = 0, y = 0;
+    (n.blocs || []).forEach(b => { const w = b === n.canal ? 2 : 1; x += Math.cos(blocAngle(b)) * w; y += Math.sin(blocAngle(b)) * w; });
+    let a = (x || y) ? Math.atan2(y, x) : hash01(n.id, 1) * Math.PI * 2;
+    a += (hash01(n.id, 3) - 0.5) * 1.2;
+    X[i] = Math.cos(a) * target[i];
+    Y[i] = Math.sin(a) * target[i];
+  });
+
+  // --- Force relaxation in the unit disc: links pull related nodes
+  //     together, every pair repels, and each node is held on its ring. ---
+  const DX = new Float64Array(N), DY = new Float64Array(N);
+  const ITER = 260;
+  for (let it = 0; it < ITER; it++) {
+    const temp = 0.05 * (1 - it / ITER) + 0.003;
+    DX.fill(0); DY.fill(0);
+    for (let i = 0; i < N; i++) {
+      for (let j = i + 1; j < N; j++) {
+        const dx = X[i] - X[j], dy = Y[i] - Y[j];
+        const d2 = dx * dx + dy * dy;
+        if (d2 > 0.16) continue;
+        const f = 0.00035 / (d2 + 0.0006);
+        DX[i] += dx * f; DY[i] += dy * f;
+        DX[j] -= dx * f; DY[j] -= dy * f;
+      }
+    }
+    for (const [a, b, w] of links) {
+      const dx = X[b] - X[a], dy = Y[b] - Y[a];
+      const k = 0.05 * w;
+      DX[a] += dx * k / Math.sqrt(deg[a] + 1); DY[a] += dy * k / Math.sqrt(deg[a] + 1);
+      DX[b] -= dx * k / Math.sqrt(deg[b] + 1); DY[b] -= dy * k / Math.sqrt(deg[b] + 1);
+    }
+    for (let i = 0; i < N; i++) {
+      let dx = DX[i], dy = DY[i];
+      const l = Math.hypot(dx, dy);
+      if (l > temp) { dx *= temp / l; dy *= temp / l; }
+      X[i] += dx; Y[i] += dy;
+      const r = Math.hypot(X[i], Y[i]) || 1e-6;
+      const nr = r + (target[i] - r) * 0.3;
+      X[i] *= nr / r; Y[i] *= nr / r;
+    }
+  }
+
+  // --- Spiral: warp toward two arms, then twist with radius ---
+  const byId = {};
+  const placed = [];
+  items.forEach((n, i) => {
+    const frac = clamp(Math.hypot(X[i], Y[i]), 0, 1);
+    let a = Math.atan2(Y[i], X[i]);
+    a = a - ARM_WARP * Math.sin(2 * a) / 2;
+    a += WIND * frac;
+    const R = innerR + (maxR - innerR) * frac;
+    const rec = {
+      hx: Math.cos(a) * R,
+      hz: Math.sin(a) * R,
+      hy: (hash01(n.id, 4) - 0.5) * thickness * (frac < 0.25 ? 2.2 : 0.8),
+      frac,
+      imp: imp[i],
+      rad: (2.5 + 7.5 * Math.pow(imp[i], 1.15)) * clamp(minDim / 760, 0.55, 1),   // 2.5..10 px; smaller on phones
+      seed: hash01(n.id, 1)
+    };
+    byId[n.id] = rec;
+    placed.push(rec);
+  });
+  nodes.filter(n => n.type === "phenomenon").forEach(n => {
+    byId[n.id] = { hx: 0, hy: 0, hz: 0, frac: 0, imp: 1, rad: CORE_R, seed: hash01(n.id, 1) };
+  });
+
+  // --- Gentle overlap relaxation in the disc plane ---
+  for (let it = 0; it < 30; it++) {
+    for (let i = 0; i < placed.length; i++) {
+      const a = placed[i];
+      for (let j = i + 1; j < placed.length; j++) {
+        const b = placed[j];
+        const dx = b.hx - a.hx, dz = b.hz - a.hz;
+        const minD = (a.rad + b.rad) * 1.3 + 3;
+        const d2 = dx * dx + dz * dz;
+        if (d2 >= minD * minD) continue;
+        const d = Math.sqrt(d2) || 0.01;
+        const push = (minD - d) * 0.5;
+        const ux = dx / d, uz = dz / d;
+        a.hx -= ux * push; a.hz -= uz * push;
+        b.hx += ux * push; b.hz += uz * push;
+      }
+    }
+    for (const p of placed) {
+      const R = Math.hypot(p.hx, p.hz);
+      if (R < innerR) { p.hx *= innerR / R; p.hz *= innerR / R; }
+      if (R > maxR * 1.04) { p.hx *= maxR * 1.04 / R; p.hz *= maxR * 1.04 / R; }
+    }
+  }
+  placed.forEach(p => { p.frac = clamp((Math.hypot(p.hx, p.hz) - innerR) / (maxR - innerR), 0, 1); });
+
+  return { byId, maxR, innerR, donutR: innerR * 0.9, WIND, ARM_WARP, minDim };
+}
+
+// Background dust + nebulae: purely decorative. They trace two spiral arms so
+// the galaxy shape reads clearly, but every grain is much smaller than the
+// smallest node and has no halo, so it never looks like data.
+function buildDust(nodes, layout) {
+  const dust = [], neb = [];
+  let seed = 12345;
+  const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  const gauss = () => { let u = 0, v = 0; while (!u) u = rnd(); while (!v) v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+  const { maxR, innerR, WIND, minDim } = layout;
+  const ARM = (f) => WIND * f;                       // same twist as the nodes
+  // Arm dust: concentrated along two spiral arms
+  for (let i = 0; i < 2200; i++) {
+    const f = Math.pow(rnd(), 0.7);
+    const R = innerR * 0.8 + (maxR * 1.1 - innerR * 0.8) * f;
+    const arm = rnd() < 0.5 ? 0 : Math.PI;
+    const a = arm + ARM(f) + gauss() * (0.16 + 0.12 * f);
+    const bright = rnd();
+    dust.push({ x: Math.cos(a) * R, y: gauss() * minDim * 0.006 * (1 - f * 0.5), z: Math.sin(a) * R,
+      s: 0.8 + bright * 0.9, a: 0.16 + bright * 0.34 * (1 - f * 0.35),
+      c: bright > 0.93 ? "#ffffff" : (rnd() < 0.18 ? "#f3e6d2" : "#bfdaf5") });
+  }
+  // Diffuse disc between the arms
+  for (let i = 0; i < 650; i++) {
+    const f = Math.pow(rnd(), 0.8);
+    const R = innerR * 0.6 + (maxR * 1.05 - innerR * 0.6) * f;
+    const a = rnd() * Math.PI * 2;
+    dust.push({ x: Math.cos(a) * R, y: gauss() * minDim * 0.008, z: Math.sin(a) * R,
+      s: 0.6 + rnd() * 0.6, a: 0.07 + rnd() * 0.1, c: "#bcd8f2" });
+  }
+  // Warm bulge
+  for (let i = 0; i < 260; i++) {
+    const R = Math.abs(gauss()) * innerR * 1.5 + innerR * 0.6;
+    const a = rnd() * Math.PI * 2;
+    dust.push({ x: Math.cos(a) * R, y: gauss() * minDim * 0.012, z: Math.sin(a) * R,
+      s: 0.7 + rnd() * 0.7, a: 0.14 + rnd() * 0.26, c: "#f4e9d6" });
+  }
+  // Nebulae: large, very faint glows strung along the arms
+  const NEB_COL = ["#7ee0ff", "#9fb8ff", "#b48cff", "#7ee0ff", "#ff9ec4"];
+  for (let i = 0; i < 70; i++) {
+    const f = 0.15 + 0.85 * rnd();
+    const R = innerR + (maxR - innerR) * f;
+    const arm = i % 2 ? 0 : Math.PI;
+    const a = arm + ARM(f) + gauss() * 0.12;
+    neb.push({ x: Math.cos(a) * R, z: Math.sin(a) * R, r: minDim * (0.045 + 0.06 * rnd()),
+      a: 0.14 + 0.12 * rnd(), c: NEB_COL[i % NEB_COL.length] });
+  }
+  dust.neb = neb;
+  return dust;
+}
+
+// ===================================================================
+// DRAWING
+// ===================================================================
+
+const CORE_R = 6.5;   // event horizon radius (px at zoom 1)
+
+function drawGalaxyBody(ctx, st, introP) {
+  const minDim = Math.min(st.size.w, st.size.h);
+  const fade = (1 - st.convergence) * Math.min(1, introP * 1.2);
+  const center = projectPoint(0, 0, 0, st);
+  const tilt = Math.max(0.12, Math.abs(Math.cos(st.rotX)));
+
+  ctx.save();
+  ctx.translate(center.px, center.py);
+  ctx.scale(1, tilt);
+  const R = (st.maxR || minDim * 0.46) * center.scale * 1.05;
+  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, R);
+  g.addColorStop(0, `rgba(210,236,255,${0.11 * fade})`);
+  g.addColorStop(0.25, `rgba(126,200,255,${0.055 * fade})`);
+  g.addColorStop(0.7, `rgba(90,140,220,${0.022 * fade})`);
+  g.addColorStop(1, "rgba(60,100,180,0)");
+  ctx.fillStyle = g;
+  ctx.beginPath(); ctx.arc(0, 0, R, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+
+  const bR = minDim * 0.13 * center.scale;
+  const b = ctx.createRadialGradient(center.px, center.py, 0, center.px, center.py, bR);
+  b.addColorStop(0, `rgba(255,244,224,${0.12 * fade})`);
+  b.addColorStop(0.4, `rgba(190,225,255,${0.045 * fade})`);
+  b.addColorStop(1, "rgba(126,224,255,0)");
+  ctx.fillStyle = b;
+  ctx.beginPath(); ctx.arc(center.px, center.py, bR, 0, Math.PI * 2); ctx.fill();
+
+  if (fade > 0.01 && st.dust && st.dust.neb) {
+    for (const nb of st.dust.neb) {
+      const p = projectPoint(nb.x, 0, nb.z, st);
+      const R = nb.r * p.scale;
+      const prev = ctx.globalAlpha;
+      ctx.globalAlpha = nb.a * fade;
+      ctx.drawImage(haloSprite(nb.c), p.px - R, p.py - R * tilt, R * 2, R * 2 * tilt);
+      ctx.globalAlpha = prev;
+    }
+  }
+  if (fade > 0.01 && st.dust) {
+    let lastC = null;
+    for (const d of st.dust) {
+      const p = projectPoint(d.x, d.y, d.z, st);
+      const da = Math.max(0.3, Math.min(1, 1 - p.depth / 1100));
+      ctx.globalAlpha = d.a * da * fade;
+      if (d.c !== lastC) { ctx.fillStyle = d.c; lastC = d.c; }
+      const s = d.s * Math.min(1.6, p.scale);          // dust stays tiny at any zoom
+      ctx.fillRect(p.px - s / 2, p.py - s / 2, s, s);
+    }
+    ctx.globalAlpha = 1;
+  }
+}
+
+// Halo sprite cache (radial gradient per colour)
+const HALO_CACHE = {};
+function haloSprite(color) {
+  if (HALO_CACHE[color]) return HALO_CACHE[color];
+  const S = 128;
+  const c = document.createElement("canvas");
+  c.width = c.height = S;
+  const g = c.getContext("2d");
+  const gr = g.createRadialGradient(S / 2, S / 2, 0, S / 2, S / 2, S / 2);
+  gr.addColorStop(0, hexA(color, 0.5));
+  gr.addColorStop(0.25, hexA(color, 0.2));
+  gr.addColorStop(0.6, hexA(color, 0.05));
+  gr.addColorStop(1, hexA(color, 0));
+  g.fillStyle = gr;
+  g.fillRect(0, 0, S, S);
+  HALO_CACHE[color] = c;
+  return c;
+}
+function drawHalo(ctx, x, y, R, color, a) {
+  if (R < 1 || a <= 0.005) return;
+  const prev = ctx.globalAlpha;
+  ctx.globalAlpha = prev * Math.min(1, a);
+  ctx.drawImage(haloSprite(color), x - R, y - R, R * 2, R * 2);
+  ctx.globalAlpha = prev;
+}
+
+// ENERGY ORB — a pre-rendered 3D sphere (shading, fresnel rim, specular)
+// turned so its lit side faces the galactic core, plus two plasma glows
+// circling inside it. All sprites are cached per colour: cheap to draw.
+const ORB_CACHE = {}, PLASMA_CACHE = {};
+const ORB_LIGHT = Math.atan2(-0.42, -0.36);     // light direction baked into the sprite
+function orbSprite(color) {
+  if (ORB_CACHE[color]) return ORB_CACHE[color];
+  const S = 96, c = S / 2, R = S / 2 - 1;
+  const cv = document.createElement("canvas");
+  cv.width = cv.height = S;
+  const g = cv.getContext("2d");
+  const lx = c - 0.36 * R, ly = c - 0.42 * R;
+  g.beginPath(); g.arc(c, c, R, 0, Math.PI * 2); g.clip();
+  // Body shading
+  const body = g.createRadialGradient(lx, ly, R * 0.04, c, c, R);
+  body.addColorStop(0, lighten(color, 0.8));
+  body.addColorStop(0.28, lighten(color, 0.35));
+  body.addColorStop(0.62, color);
+  body.addColorStop(0.9, darken(color, 0.5));
+  body.addColorStop(1, darken(color, 0.72));
+  g.fillStyle = body; g.fillRect(0, 0, S, S);
+  g.globalCompositeOperation = "lighter";
+  // Inner energy core (the orb glows from within)
+  const core = g.createRadialGradient(c, c, 0, c, c, R * 0.62);
+  core.addColorStop(0, hexA(lighten(color, 0.7), 0.32));
+  core.addColorStop(1, hexA(color, 0));
+  g.fillStyle = core; g.fillRect(0, 0, S, S);
+  // Fresnel rim, stronger on the shadow side (back-lit energy shell)
+  const rim = g.createRadialGradient(c + 0.12 * R, c + 0.14 * R, R * 0.62, c, c, R);
+  rim.addColorStop(0, hexA(color, 0));
+  rim.addColorStop(0.75, hexA(lighten(color, 0.45), 0.22));
+  rim.addColorStop(1, hexA(lighten(color, 0.7), 0.7));
+  g.fillStyle = rim; g.fillRect(0, 0, S, S);
+  g.globalCompositeOperation = "source-over";
+  // Soft specular highlight
+  const sp = g.createRadialGradient(lx, ly, 0, lx, ly, R * 0.32);
+  sp.addColorStop(0, "rgba(255,255,255,0.8)");
+  sp.addColorStop(0.45, "rgba(255,255,255,0.22)");
+  sp.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = sp; g.fillRect(0, 0, S, S);
+  ORB_CACHE[color] = cv;
+  return cv;
+}
+function plasmaSprite(color) {
+  if (PLASMA_CACHE[color]) return PLASMA_CACHE[color];
+  const S = 32;
+  const cv = document.createElement("canvas");
+  cv.width = cv.height = S;
+  const g = cv.getContext("2d");
+  const gr = g.createRadialGradient(S / 2, S / 2, 0, S / 2, S / 2, S / 2);
+  gr.addColorStop(0, hexA(lighten(color, 0.9), 0.9));
+  gr.addColorStop(0.4, hexA(lighten(color, 0.55), 0.35));
+  gr.addColorStop(1, hexA(color, 0));
+  g.fillStyle = gr; g.fillRect(0, 0, S, S);
+  PLASMA_CACHE[color] = cv;
+  return cv;
+}
+
+// `o`: { alpha, glow, twinkle, lx, ly, t, seed }
+function drawBody(ctx, type, x, y, r, color, o) {
+  const A = o.alpha;
+  ctx.globalAlpha = A;
+  drawHalo(ctx, x, y, r * 3.0, color, 0.55 * o.glow * o.twinkle);
+  const rot = Math.atan2(o.ly, o.lx) - ORB_LIGHT;
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(rot);
+  ctx.globalAlpha = A;
+  ctx.drawImage(orbSprite(color), -r, -r, r * 2, r * 2);
+  // Plasma currents circling inside the orb (only where they can be seen)
+  if (r >= 3.2 && o.t != null) {
+    const pl = plasmaSprite(color);
+    ctx.globalCompositeOperation = "lighter";
+    for (let k = 0; k < 2; k++) {
+      const ph = o.t * 0.0008 * (k ? -0.75 : 1) + (o.seed || 0) * 6.283 + k * 2.4;
+      const front = 0.5 + 0.5 * Math.sin(ph);              // nearer side of its orbit = brighter
+      const px = Math.cos(ph) * r * 0.3;
+      const py = Math.sin(ph) * r * 0.3 * 0.42 + (k ? 0.12 : -0.12) * r;
+      const ps = r * (0.32 + 0.14 * front);
+      ctx.globalAlpha = A * (0.25 + 0.45 * front);
+      ctx.drawImage(pl, px - ps, py - ps, ps * 2, ps * 2);
+    }
+    ctx.globalCompositeOperation = "source-over";
+  }
+  ctx.restore();
+  ctx.globalAlpha = 1;
+}
+
+function drawReticle(ctx, x, y, R, color, t) {
+  const rot = t * 0.0004;
+  ctx.globalAlpha = 0.95;
+  ctx.strokeStyle = "rgba(255,255,255,0.9)";
+  ctx.lineWidth = 1.2;
+  for (let i = 0; i < 4; i++) {
+    const a = rot + i * Math.PI / 2;
+    ctx.beginPath(); ctx.arc(x, y, R, a - 0.42, a + 0.42); ctx.stroke();
+  }
+  ctx.strokeStyle = hexA(color, 0.7);
+  ctx.lineWidth = 1;
+  for (let i = 0; i < 4; i++) {
+    const a = -rot * 0.6 + i * Math.PI / 2 + Math.PI / 4;
+    ctx.beginPath();
+    ctx.moveTo(x + Math.cos(a) * (R + 3), y + Math.sin(a) * (R + 3));
+    ctx.lineTo(x + Math.cos(a) * (R + 8), y + Math.sin(a) * (R + 8));
+    ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+}
+
+// The phenomenon is tied to everything: when it is selected, gravity waves
+// ripple out through the disc and light flows in from every body.
+function drawCoreBond(ctx, st, core, t, fade) {
+  const tilt = Math.max(0.12, Math.abs(Math.cos(st.rotX)));
+  const maxR = (st.maxR || 300) * core.scale * 1.05;
+  const inner = (st.innerR || 40) * core.scale;
+  // Gravity waves (rings in the galaxy plane)
+  ctx.save();
+  ctx.translate(core.px, core.py);
+  ctx.scale(1, tilt);
+  for (let k = 0; k < 3; k++) {
+    const ph = ((t / 4200) + k / 3) % 1;
+    const R = inner + (maxR - inner) * ph;
+    ctx.globalAlpha = 0.32 * (1 - ph) * fade;
+    ctx.strokeStyle = "#bff5ff";
+    ctx.lineWidth = 1.4 / tilt * (1 - ph * 0.5);
+    ctx.beginPath(); ctx.arc(0, 0, R, 0, Math.PI * 2); ctx.stroke();
+  }
+  ctx.restore();
+  // Inflow: a faint thread and a travelling spark from every node to the core
+  for (const n of st.nodes) {
+    if (n.type === "phenomenon") continue;
+    const g = ctx.createLinearGradient(n.px, n.py, core.px, core.py);
+    const c = TYPE_COLORS[n.type] || "#ffffff";
+    g.addColorStop(0, hexA(lighten(c, 0.3), 0.5));
+    g.addColorStop(1, "rgba(191,245,255,0)");
+    ctx.globalAlpha = (0.12 + 0.25 * n.imp) * fade;
+    ctx.strokeStyle = g;
+    ctx.lineWidth = 0.6 + n.imp * 0.8;
+    ctx.beginPath(); ctx.moveTo(n.px, n.py); ctx.lineTo(core.px, core.py); ctx.stroke();
+    const u = ((t / 3200) + n.seed) % 1;
+    const sx = n.px + (core.px - n.px) * u, sy = n.py + (core.py - n.py) * u;
+    ctx.globalAlpha = Math.sin(u * Math.PI) * (0.35 + 0.5 * n.imp) * fade;
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.arc(sx, sy, 0.8 + n.imp * 0.8, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+
+// Quadratic arc bent slightly toward the galactic core (gravity)
+function curveCtrl(a, b, core, bend) {
+  const mx = (a.px + b.px) / 2, my = (a.py + b.py) / 2;
+  return { x: mx + (core.px - mx) * bend, y: my + (core.py - my) * bend };
+}
+function drawCurve(ctx, a, b, core, bend) {
+  const c = curveCtrl(a, b, core, bend);
+  ctx.beginPath();
+  ctx.moveTo(a.px, a.py);
+  ctx.quadraticCurveTo(c.x, c.y, b.px, b.py);
+}
+function curvePoint(a, b, core, bend, u) {
+  const c = curveCtrl(a, b, core, bend);
+  const v = 1 - u;
+  return { x: v * v * a.px + 2 * v * u * c.x + u * u * b.px, y: v * v * a.py + 2 * v * u * c.y + u * u * b.py };
+}
+
+// ===================================================================
+// LABELS (hover / selection only)
+// ===================================================================
+
+function shortName(s, max) {
+  return s.length > max ? s.slice(0, max - 1).trimEnd() + "…" : s;
+}
+
+function typeSingular(st, type) {
+  const t = st.t;
+  const k = "panel.type." + type;
+  const v = t ? t(k) : k;
+  return v === k ? (TYPE_LABEL_ES[type] || type) : v;
+}
+
+// The focused body gets a small card; its connections get name pills.
+function drawFocusLabels(ctx, st, focus, connected, sortedNodes, selectedNode, phen) {
+  const labels = [];
+  const zb = Math.pow(st.zoom, 0.4);
+  const rOf = n => n.type === "phenomenon" ? CORE_R * 2.4 * n.scale : Math.max(2.2, n.rad * n.scale / st.zoom * zb);
+  const isCore = focus.type === "phenomenon";
+  const all = sortedNodes.concat(isCore ? [focus] : []);
+  const cands = all.filter(n => connected.has(n.id)).sort((a, b) => {
+    if (a === focus) return -1;
+    if (b === focus) return 1;
+    return (b.imp || 0) - (a.imp || 0);
+  }).slice(0, isCore ? 14 : 18);
+
+  ctx.textBaseline = "top";
+  const fR = rOf(focus) + 12;
+  const reserved = [{ box: { x: focus.px - fR, y: focus.py - fR, w: fR * 2, h: fR * 2 } }];
+  if (phen && !isCore) {
+    const pr = CORE_R * 2.2 * phen.scale;
+    reserved.push({ box: { x: phen.px - pr, y: phen.py - pr * 0.7, w: pr * 2, h: pr * 1.4 } });
+  }
+  for (const n of cands) {
+    const isF = n === focus;
+    const r = rOf(n);
+    const name = shortName(window.nodeDisplayName ? window.nodeDisplayName(n) : n.name, isF ? 48 : 30);
+    let sub = "";
+    if (isF) {
+      const parts = [typeSingular(st, n.type)];
+      if (isCore) {
+        parts.push((st.nodes.length - 1) + (st.lang === "en" ? " bodies in orbit" : " nodos en órbita"));
+      } else {
+        if (n.deg) parts.push(n.deg + (st.lang === "en" ? " connections" : " conexiones"));
+        if (n.videoCount) parts.push(n.videoCount + (st.lang === "en" ? " videos" : " vídeos"));
+      }
+      sub = parts.join(" · ");
+    }
+    ctx.font = `${isF ? 600 : 500} ${isF ? 14 : 11}px ui-sans-serif, system-ui, sans-serif`;
+    let w = ctx.measureText(name).width;
+    if (sub) { ctx.font = "500 10px ui-monospace, 'JetBrains Mono', monospace"; w = Math.max(w, ctx.measureText(sub).width); }
+    const h = isF ? 34 : 15;
+    const offs = isF ? [
+      { dx: r + 16, dy: -h / 2, al: "left" },
+      { dx: -(r + 16), dy: -h / 2, al: "right" },
+      { dx: 0, dy: r + 16, al: "center" },
+      { dx: 0, dy: -(r + 16 + h), al: "center" }
+    ] : [
+      { dx: r + 7, dy: -h / 2, al: "left" },
+      { dx: -(r + 7), dy: -h / 2, al: "right" },
+      { dx: 0, dy: r + 6, al: "center" },
+      { dx: 0, dy: -(r + 6 + h), al: "center" }
+    ];
+    const blocked = box => labels.some(L => rectOverlap(L.box, box)) || (!isF && reserved.some(L => rectOverlap(L.box, box)));
+    let placed = null;
+    for (const o of offs) {
+      const box = labelBox(n.px + o.dx, n.py + o.dy, w, h, o.al);
+      if (!blocked(box)) { placed = { box, o }; break; }
+    }
+    if (!placed) {
+      let dy = r + 10;
+      for (let i = 0; i < 10 && !placed; i++) {
+        const box = labelBox(n.px, n.py + dy, w, h, "center");
+        if (!blocked(box)) placed = { box, o: { al: "center" } };
+        dy += h + 3;
+      }
+    }
+    if (!placed) continue;
+    labels.push({ ...placed, n, name, sub, isF, w, h });
+  }
+
+  for (const L of labels) {
+    const { box, n, isF } = L;
+    const isHov = st.hover === n && st.hover !== selectedNode;
+    const color = n.type === "phenomenon" ? "#bff5ff" : (TYPE_COLORS[n.type] || "#ffffff");
+    const padX = isF ? 9 : 6, padY = isF ? 6 : 3;
+    const bx = box.x - padX, by = box.y - padY, bw = L.w + padX * 2, bh = L.h + padY * 2;
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = isF ? "rgba(6,13,24,0.94)" : isHov ? "rgba(6,13,24,0.92)" : "rgba(6,13,24,0.74)";
+    roundRect(ctx, bx, by, bw, bh, isF ? 6 : bh / 2);
+    ctx.fill();
+    ctx.strokeStyle = isF ? hexA(color, 0.85) : isHov ? hexA(color, 0.7) : "rgba(126,224,255,0.16)";
+    ctx.lineWidth = isF ? 1 : 0.7;
+    roundRect(ctx, bx, by, bw, bh, isF ? 6 : bh / 2);
+    ctx.stroke();
+    if (!isF) {
+      ctx.fillStyle = color;
+      ctx.beginPath(); ctx.arc(bx + 1, by + bh / 2, 1.6, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.textAlign = "left";
+    ctx.fillStyle = isF || isHov ? "#ffffff" : "rgba(226,242,255,0.82)";
+    ctx.font = `${isF ? 600 : 500} ${isF ? 14 : 11}px ui-sans-serif, system-ui, sans-serif`;
+    ctx.fillText(L.name, box.x, box.y + (isF ? 0 : 1));
+    if (L.sub) {
+      ctx.font = "500 10px ui-monospace, 'JetBrains Mono', monospace";
+      ctx.fillStyle = hexA(lighten(color, 0.3), 0.9);
+      ctx.fillText(L.sub, box.x, box.y + 19);
+    }
+    st.labelHits.push({ x: bx, y: by, w: bw, h: bh, node: n });
+  }
+  ctx.globalAlpha = 1;
+}
+
+// ===================================================================
+// BLACK HOLE — event horizon, tilted accretion disc in the galaxy plane,
+// lensed glow and photon ring. Two passes so the disc wraps the horizon.
+// ===================================================================
+function drawBlackHole(ctx, n, isFocus, t, st, pass) {
+  const s = n.scale;
+  const r = CORE_R * s * (isFocus ? 1.12 : 1);
+  const px = n.px, py = n.py;
+  const pz = projectPoint(0, 0, 40, st), mz = projectPoint(0, 0, -40, st);
+  const far = pz.depth > mz.depth ? pz : mz;
+  const tilt = clamp(Math.abs(Math.cos(st.rotX)), 0.06, 1);
+  const farUp = far.py < py;
+  const R0 = r * 1.45, R1 = r * 3.2;
+  const fade = 1 - st.convergence * 0.6;
+  const spin = t * 0.00035;
+
+  const disc = (front) => {
+    ctx.save();
+    ctx.beginPath();
+    const big = R1 * 3;
+    const up = front ? !farUp : farUp;
+    ctx.rect(px - big, up ? py - big : py, big * 2, big);
+    ctx.clip();
+    ctx.translate(px, py);
+    ctx.scale(1, tilt);
+    const g = ctx.createRadialGradient(0, 0, R0 * 0.95, 0, 0, R1);
+    g.addColorStop(0, "rgba(255,255,255,0)");
+    g.addColorStop(0.04, `rgba(255,250,240,${0.9 * fade})`);
+    g.addColorStop(0.22, `rgba(200,238,255,${0.5 * fade})`);
+    g.addColorStop(0.6, `rgba(126,200,255,${0.13 * fade})`);
+    g.addColorStop(1, "rgba(126,224,255,0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(0, 0, R1, 0, Math.PI * 2);
+    ctx.arc(0, 0, R0, 0, Math.PI * 2, true);
+    ctx.fill("evenodd");
+    const dg = ctx.createLinearGradient(-R1 * 0.7, 0, R1 * 0.4, 0);
+    dg.addColorStop(0, `rgba(255,252,245,${0.3 * fade})`);
+    dg.addColorStop(1, "rgba(255,252,245,0)");
+    ctx.fillStyle = dg;
+    ctx.beginPath();
+    ctx.arc(0, 0, R1 * 0.62, 0, Math.PI * 2);
+    ctx.arc(0, 0, R0, 0, Math.PI * 2, true);
+    ctx.fill("evenodd");
+    ctx.lineWidth = Math.max(0.5, 0.6 * s);
+    for (let i = 0; i < 6; i++) {
+      const rr = R0 + (R1 - R0) * (0.12 + i * 0.11);
+      const a0 = spin * (1.6 - i * 0.15) + i * 2.1;
+      ctx.strokeStyle = `rgba(220,245,255,${(0.26 - i * 0.03) * fade})`;
+      ctx.beginPath(); ctx.arc(0, 0, rr, a0, a0 + 1.1 + (i % 3) * 0.5); ctx.stroke();
+    }
+    ctx.restore();
+  };
+
+  if (pass === "back") {
+    drawHalo(ctx, px, py, r * 7, "#7ee0ff", isFocus ? 0.75 : 0.45);
+    disc(false);
+    ctx.save();
+    ctx.translate(px, py);
+    const lg = ctx.createRadialGradient(0, 0, r, 0, 0, r * 1.75);
+    lg.addColorStop(0, `rgba(255,250,240,${0.7 * fade})`);
+    lg.addColorStop(0.35, `rgba(190,235,255,${0.28 * fade})`);
+    lg.addColorStop(1, "rgba(126,224,255,0)");
+    ctx.fillStyle = lg;
+    ctx.beginPath(); ctx.arc(0, 0, r * 1.75, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+    ctx.fillStyle = "#000000";
+    ctx.beginPath(); ctx.arc(px, py, r, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = isFocus ? "rgba(255,255,255,0.95)" : "rgba(232,250,255,0.85)";
+    ctx.lineWidth = Math.max(0.7, 1.0 * s);
+    ctx.beginPath(); ctx.arc(px, py, r * 1.03, 0, Math.PI * 2); ctx.stroke();
+  } else {
+    disc(true);
+    if (isFocus) drawReticle(ctx, px, py, r * 3.6, "#7ee0ff", t);
+  }
+}
+
+// ===================================================================
+// PROJECTION + HELPERS
 // ===================================================================
 
 function projectPoint(x, y, z, st) {
-  // Galaxy intrinsic rotation: spin world around Y axis before camera transform
   const gr = st.galaxyRot || 0;
   const cosG = Math.cos(gr), sinG = Math.sin(gr);
   const gx = x * cosG + z * sinG;
   const gz = -x * sinG + z * cosG;
-  // Camera rotation around origin (Y then X)
   const cosY = Math.cos(st.rotY), sinY = Math.sin(st.rotY);
   const cosX = Math.cos(st.rotX), sinX = Math.sin(st.rotX);
   const x1 = gx * cosY + gz * sinY;
@@ -842,7 +1343,6 @@ function projectPoint(x, y, z, st) {
   const y1 = y;
   const y2 = y1 * cosX - z1 * sinX;
   const z2 = y1 * sinX + z1 * cosX;
-  // Perspective
   const fov = 800;
   const depth = fov + z2;
   const scale = (fov / depth) * st.zoom;
@@ -855,7 +1355,6 @@ function projectPoint(x, y, z, st) {
 }
 
 function unprojectScreen(screenX, screenY, depth, st) {
-  // Inverse of projectPoint, including galaxy rotation
   const fov = 800;
   const persp = fov / (fov + depth);
   const scale = persp * st.zoom;
@@ -868,7 +1367,6 @@ function unprojectScreen(screenX, screenY, depth, st) {
   const cosY = Math.cos(st.rotY), sinY = Math.sin(st.rotY);
   const gx = x1 * cosY - z1 * sinY;
   const gz = x1 * sinY + z1 * cosY;
-  // Inverse of galaxy rotation
   const gr = st.galaxyRot || 0;
   const cosG = Math.cos(gr), sinG = Math.sin(gr);
   const x = gx * cosG - gz * sinG;
@@ -876,156 +1374,48 @@ function unprojectScreen(screenX, screenY, depth, st) {
   return { x, y: y1, z };
 }
 
-function drawGalaxyBackdrop(ctx, st) {
-  const minDim = Math.min(st.size.w, st.size.h);
-  // Disk rings (in XZ plane, y=0)
-  const ringRadii = [minDim * 0.12, minDim * 0.22, minDim * 0.30, minDim * 0.42];
-  for (const r of ringRadii) {
-    drawProjectedCircle(ctx, r, st, "rgba(126,224,255,0.055)", 1);
-  }
-  // Central glow
-  const center = projectPoint(0, 0, 0, st);
-  const coreR = minDim * 0.4 * center.scale;
-  const grad = ctx.createRadialGradient(center.px, center.py, 0, center.px, center.py, coreR);
-  grad.addColorStop(0, "rgba(126,224,255,0.08)");
-  grad.addColorStop(0.35, "rgba(126,224,255,0.03)");
-  grad.addColorStop(1, "rgba(126,224,255,0)");
-  ctx.fillStyle = grad;
-  ctx.beginPath();
-  ctx.arc(center.px, center.py, coreR, 0, Math.PI*2);
-  ctx.fill();
-  // Two faint spiral-arm guides matching the node layout (NUM_ARMS=2,
-  // ARM_WIND≈3.1) so the grand-design spiral reads clearly.
-  const NUM_ARMS = 2;
-  const TWIST = 3.1;
-  const maxR = minDim * 0.46;
-  const armR0 = minDim * 0.08;
-  const armR1 = minDim * 0.46;
-  ctx.strokeStyle = "rgba(126,224,255,0.06)";
-  ctx.lineWidth = 1.5;
-  for (let i = 0; i < NUM_ARMS; i++) {
-    const baseA = i * Math.PI;
-    ctx.beginPath();
-    let first = true;
-    for (let t = 0; t <= 1.001; t += 0.03) {
-      const r = armR0 + (armR1 - armR0) * t;
-      const a = baseA + (r / maxR) * TWIST;
-      const p = projectPoint(Math.cos(a) * r, 0, Math.sin(a) * r, st);
-      if (first) { ctx.moveTo(p.px, p.py); first = false; }
-      else ctx.lineTo(p.px, p.py);
-    }
-    ctx.stroke();
-  }
-}
-
-function drawProjectedCircle(ctx, r, st, color, width) {
-  ctx.strokeStyle = color;
-  ctx.lineWidth = width;
-  ctx.beginPath();
-  let first = true;
-  const SEGMENTS = 80;
-  for (let i = 0; i <= SEGMENTS; i++) {
-    const a = (i / SEGMENTS) * Math.PI * 2;
-    const p = projectPoint(Math.cos(a) * r, 0, Math.sin(a) * r, st);
-    if (first) { ctx.moveTo(p.px, p.py); first = false; }
-    else ctx.lineTo(p.px, p.py);
-  }
-  ctx.stroke();
-}
-
+// Kept for compatibility (other code may call it)
 function nodeRadius(n) {
-  if (n.type === "phenomenon") return 18; // large enough to anchor, but specifically rendered
-  const base = { person: 4, agency: 5, event: 4.5, program: 4.5, concept: 4, channel: 6 }[n.type] || 4;
-  // Exponential compression: small nodes barely shrink, large nodes shrink much more.
-  // Asymptotic cap lowered so the most-connected nodes don't dominate the disc.
-  const deg = n.deg || 0;
-  return base + (1 - Math.exp(-deg / 18)) * 4.5;
+  if (n.type === "phenomenon") return CORE_R;
+  return n.rad || 4;
 }
 
-// Render the central black hole (the phenomenon).
-// Drawn as a dark disc with a luminous accretion ring rotating slowly.
-function drawBlackHole(ctx, n, isFocus, t) {
-  const r = 22 * n.scale;
-  const px = n.px, py = n.py;
-  const phase = (t * 0.0002) % (Math.PI * 2);
-
-  // Outer glow (lensing halo)
-  const glowR = r * 5;
-  const glow = ctx.createRadialGradient(px, py, r * 0.5, px, py, glowR);
-  glow.addColorStop(0, "rgba(126,224,255,0.22)");
-  glow.addColorStop(0.4, "rgba(126,224,255,0.08)");
-  glow.addColorStop(1, "rgba(126,224,255,0)");
-  ctx.fillStyle = glow;
-  ctx.beginPath();
-  ctx.arc(px, py, glowR, 0, Math.PI * 2);
-  ctx.fill();
-
-  // Accretion ring (luminous, asymmetric — brighter on one side)
-  const ringR = r * 1.55;
-  const ringW = r * 0.35;
-  for (let i = 0; i < 64; i++) {
-    const a0 = (i / 64) * Math.PI * 2 + phase;
-    const a1 = ((i + 1) / 64) * Math.PI * 2 + phase;
-    // Doppler-style brightness: brighter at the bottom half (closer side)
-    const bright = 0.4 + 0.6 * Math.sin(a0 + 0.5);
-    const alpha = isFocus ? 0.95 * bright : 0.7 * bright;
-    ctx.strokeStyle = `rgba(${Math.round(180 + bright*75)}, ${Math.round(230 + bright*25)}, 255, ${alpha})`;
-    ctx.lineWidth = ringW;
-    ctx.beginPath();
-    ctx.arc(px, py, ringR, a0, a1);
-    ctx.stroke();
-  }
-
-  // Event horizon (pitch black disc)
-  ctx.fillStyle = "#000000";
-  ctx.beginPath();
-  ctx.arc(px, py, r, 0, Math.PI * 2);
-  ctx.fill();
-  // Sub-thin event horizon rim (Doppler-bright sliver)
-  ctx.strokeStyle = isFocus ? "rgba(255,255,255,0.95)" : "rgba(126,224,255,0.7)";
-  ctx.lineWidth = isFocus ? 1.6 : 1;
-  ctx.beginPath();
-  ctx.arc(px, py, r, 0, Math.PI * 2);
-  ctx.stroke();
-
-  // Focus ring when selected
-  if (isFocus) {
-    ctx.strokeStyle = "rgba(255,255,255,0.85)";
-    ctx.lineWidth = 1.4;
-    ctx.beginPath();
-    ctx.arc(px, py, r + 10, 0, Math.PI * 2);
-    ctx.stroke();
-  }
-}
+function quant(v, steps) { return Math.round(v * steps) / steps; }
 
 function hexA(hex, a) {
   const h = hex.replace("#", "");
-  const r = parseInt(h.substring(0,2), 16);
-  const g = parseInt(h.substring(2,4), 16);
-  const b = parseInt(h.substring(4,6), 16);
+  const r = parseInt(h.substring(0, 2), 16);
+  const g = parseInt(h.substring(2, 4), 16);
+  const b = parseInt(h.substring(4, 6), 16);
   return `rgba(${r},${g},${b},${a})`;
 }
 
+const _lightCache = {};
 function lighten(hex, amount) {
+  const k = hex + amount;
+  if (_lightCache[k]) return _lightCache[k];
   const h = hex.replace("#", "");
-  const r = parseInt(h.substring(0,2), 16);
-  const g = parseInt(h.substring(2,4), 16);
-  const b = parseInt(h.substring(4,6), 16);
+  const r = parseInt(h.substring(0, 2), 16);
+  const g = parseInt(h.substring(2, 4), 16);
+  const b = parseInt(h.substring(4, 6), 16);
   const nr = Math.round(r + (255 - r) * amount);
   const ng = Math.round(g + (255 - g) * amount);
   const nb = Math.round(b + (255 - b) * amount);
-  return "#" + [nr, ng, nb].map(v => v.toString(16).padStart(2, "0")).join("");
+  return (_lightCache[k] = "#" + [nr, ng, nb].map(v => v.toString(16).padStart(2, "0")).join(""));
 }
 
+const _darkCache = {};
 function darken(hex, amount) {
+  const k = hex + amount;
+  if (_darkCache[k]) return _darkCache[k];
   const h = hex.replace("#", "");
-  const r = parseInt(h.substring(0,2), 16);
-  const g = parseInt(h.substring(2,4), 16);
-  const b = parseInt(h.substring(4,6), 16);
+  const r = parseInt(h.substring(0, 2), 16);
+  const g = parseInt(h.substring(2, 4), 16);
+  const b = parseInt(h.substring(4, 6), 16);
   const nr = Math.round(r * (1 - amount));
   const ng = Math.round(g * (1 - amount));
   const nb = Math.round(b * (1 - amount));
-  return "#" + [nr, ng, nb].map(v => v.toString(16).padStart(2, "0")).join("");
+  return (_darkCache[k] = "#" + [nr, ng, nb].map(v => v.toString(16).padStart(2, "0")).join(""));
 }
 
 function blendColors(a, b, t) {
@@ -1038,20 +1428,16 @@ function blendColors(a, b, t) {
 }
 function parseHex(hex) {
   const h = hex.replace("#", "");
-  return {
-    r: parseInt(h.substring(0,2), 16),
-    g: parseInt(h.substring(2,4), 16),
-    b: parseInt(h.substring(4,6), 16)
-  };
+  return { r: parseInt(h.substring(0, 2), 16), g: parseInt(h.substring(2, 4), 16), b: parseInt(h.substring(4, 6), 16) };
 }
 
 function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
-
 function easeOutCubic(p) { return 1 - Math.pow(1 - p, 3); }
+function easeInOutCubic(p) { return p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
 
 function labelBox(cx, cy, w, h, anchor) {
   let x = cx;
-  if (anchor === "center") x = cx - w/2;
+  if (anchor === "center") x = cx - w / 2;
   else if (anchor === "right") x = cx - w;
   return { x, y: cy, w, h };
 }
@@ -1061,6 +1447,7 @@ function rectOverlap(a, b) {
 }
 
 function roundRect(ctx, x, y, w, h, r) {
+  r = Math.min(r, h / 2, w / 2);
   ctx.beginPath();
   ctx.moveTo(x + r, y);
   ctx.lineTo(x + w - r, y);

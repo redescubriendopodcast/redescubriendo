@@ -101,6 +101,9 @@ function App({ tweaks }) {
   const [threadId, setThreadId] = useState(null);
   const [focusId, setFocusId] = useState(null);
   const [chatMode, setChatMode] = useState("closed"); // closed | open | thinking
+  // Barra lateral en móvil: cerrada por defecto, se abre como cajón
+  const [sbOpen, setSbOpen] = useState(false);
+  const closeSbOnMobile = () => { if (window.matchMedia("(max-width: 760px)").matches) setSbOpen(false); };
 
   const [filters, setFilters] = useState({
     types: { person: true, agency: true, event: true, program: true, concept: true, channel: true },
@@ -213,14 +216,21 @@ function App({ tweaks }) {
       </header>
 
       {tab === "graph" &&
-      <div className="layout">
+      <div className={"layout" + (sbOpen ? " sb-open" : "") + (selectedNode ? " has-panel" : "")}>
           <Sidebar
           data={data}
           query={query} setQuery={setQuery}
           filters={filters} setFilters={setFilters}
-          onSelect={handleSelect} selectedId={selectedId}
-          onThread={(id) => {setThreadId(id);setSelectedId(null);}}
+          onSelect={(id) => {handleSelect(id);closeSbOnMobile();}} selectedId={selectedId}
+          onThread={(id) => {setThreadId(id);setSelectedId(null);closeSbOnMobile();}}
           threadId={threadId} />
+          {/* Móvil: la barra lateral es un cajón que se abre con este botón */}
+          <button className="sb-toggle" onClick={() => setSbOpen((o) => !o)} aria-expanded={sbOpen}
+            aria-label={lang === "en" ? "Search and filters" : "Buscar y filtros"}>
+            <span className="sb-toggle-i" aria-hidden="true">{sbOpen ? "✕" : "☰"}</span>
+            <span>{lang === "en" ? "Search · Filters" : "Buscar · Filtros"}</span>
+          </button>
+          {sbOpen && <div className="sb-backdrop" onClick={() => setSbOpen(false)} />}
 
           <main className="canvas-wrap">
             <NetworkGraph

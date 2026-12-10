@@ -146,9 +146,20 @@ const BIO_APPEND = {
     '\n\nEl análisis de UAP Gerb (2024): Uno de los documentales más exhaustivos sobre Lockheed Martin examina el Tonopah Test Range como posible almacén de material recuperado, el rol de Skunk Works en programas de acceso especial de la USAF, y el Memo Wilson-Davis de 2002 — la reunión entre el almirante Thomas Wilson y el físico Eric Davis en la que Wilson describe haber sido bloqueado en el acceso a un programa de recuperación gestionado por un contratista privado cuyo perfil operativo Gerb considera consistente con Lockheed.'
 };
 
+// ── 5. RENAMES (nombres que se confundían con otro nodo) ─────────────────────
+const RENAME = {
+  // El evento es la denuncia, no la persona
+  david_grusch_event: { name: "Denuncia de David Grusch", name_en: "David Grusch's Whistleblower Complaint" },
+  // Segundo nodo "Lockheed Martin / Skunk Works": en realidad es el documental de UAP Gerb
+  lockheed_martin_skunk_works_org: { name: "Documental de UAP Gerb sobre Lockheed", name_en: "UAP Gerb's Lockheed Documentary" },
+  // La organización y su canal de YouTube se llamaban igual
+  ch_the_sol_foundation: { name: "The Sol Foundation (canal)", name_en: "The Sol Foundation (channel)" }
+};
+
 // ── APPLY ────────────────────────────────────────────────────────────────────
-let nPhotos = 0, nPapers = 0, nYt = 0, nBio = 0;
+let nPhotos = 0, nPapers = 0, nYt = 0, nBio = 0, nRen = 0;
 for (const node of data.nodes) {
+  if (RENAME[node.id]) { Object.assign(node, RENAME[node.id]); nRen++; }
   if (PHOTOS[node.id]) { node.photo = PHOTOS[node.id]; nPhotos++; }
   if (PAPERS[node.id]) { node.papers = PAPERS[node.id]; nPapers++; }
   if (YOUTUBE[node.id]) { node.youtube = YOUTUBE[node.id]; nYt++; }
@@ -166,4 +177,4 @@ const newContent = `// REDESCUBRIENDO — Dataset
 window.RDC_DATA = ${JSON.stringify(data, null, 2)};
 `;
 fs.writeFileSync(filePath, newContent, 'utf8');
-console.log(`✅ enriquecido: ${nPhotos} fotos, ${nPapers} nodos con papers, ${nYt} canales con YouTube, ${nBio} bios complementadas.`);
+console.log(`✅ enriquecido: ${nPhotos} fotos, ${nPapers} nodos con papers, ${nYt} canales con YouTube, ${nBio} bios complementadas, ${nRen} renombrados.`);
