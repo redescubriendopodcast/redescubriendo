@@ -1,3 +1,25 @@
+// Cloudflare retira modelos de vez en cuando: si falla el principal, se prueba el de reserva.
+const MODELS = [
+  '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
+  '@cf/meta/llama-3.1-8b-instruct-fp8-fast'
+];
+
+async function runChat(env, messages) {
+  let lastError;
+  for (const model of MODELS) {
+    try {
+      const r = await env.AI.run(model, { messages, max_tokens: 500 });
+      const text = String((r && r.response) || '').trim();
+      if (text) return text;
+      lastError = new Error('empty_response');
+    } catch (e) {
+      console.error('chat', model, e && e.message);
+      lastError = e;
+    }
+  }
+  throw lastError;
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
@@ -16,8 +38,7 @@ export default {
     try {
       const { messages } = await request.json();
 
-      const response = await env.AI.run('@cf/meta/llama-3.1-8b-instruct', { messages });
-      const text = response.response || 'Sin respuesta';
+      const text = await runChat(env, messages);
 
       return new Response(JSON.stringify({ text }), {
         headers: { ...corsHeaders, 'Content-Type': 'application/json' }

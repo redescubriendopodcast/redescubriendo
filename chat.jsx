@@ -4,7 +4,7 @@ const { useState: useStateChat, useEffect: useEffectChat, useRef: useRefChat } =
 
 // Render **bold** and line breaks from model output
 const renderText = (text) => {
-  return text.split('\n').reduce((acc, line, lineIdx) => {
+  return String(text || "").split('\n').reduce((acc, line, lineIdx) => {
     if (lineIdx > 0) acc.push(React.createElement('br', { key: 'br-' + lineIdx }));
     const parts = line.split(/(\*{1,3}[^*]+\*{1,3})/g);
     parts.forEach((part, i) => {
@@ -99,9 +99,11 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
         })
       });
       const data = await res.json();
+      if (!res.ok || !data.text) throw new Error(data.error || "HTTP " + res.status);
       setMessages(prev => [...prev, { role: "assistant", content: data.text }]);
     } catch (e) {
-      setMessages(prev => [...prev, { role: "assistant", content: t("chat.error").replace("...", e?.message || "error") }]);
+      console.error("chat:", e?.message || e);
+      setMessages(prev => [...prev, { role: "assistant", content: t("chat.error") }]);
     } finally {
       setThinking(false);
     }
