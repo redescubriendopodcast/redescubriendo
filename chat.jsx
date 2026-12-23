@@ -2,6 +2,19 @@
 
 const { useState: useStateChat, useEffect: useEffectChat, useRef: useRefChat } = React;
 
+// Puntos de partida: solo se añaden al prompt cuando preguntan por dónde empezar,
+// porque si van siempre el modelo los cuela en cualquier respuesta.
+const START_RE = /(por d[oó]nde|c[oó]mo) (empiezo|empezar|empezamos|comienzo|comenzar)|(where|how) (do|should|can|could) (i|we) (start|begin)|where to (start|begin)/i;
+const START_POINTS = {
+  es: "\n\nPuntos de partida para esta pregunta: propón dos o tres, nómbralos exactamente así, di en pocas palabras por qué importa cada uno e indica cuál abrir primero: " +
+    "**USS Nimitz** (2004: pilotos de la Marina describen el Tic Tac), **David Grusch** (2023: ex oficial de inteligencia que declaró bajo juramento ante el Congreso), " +
+    "**Roswell, Nuevo México** (1947: el caso que abre la era moderna), **AATIP** (el programa del Pentágono que la prensa reveló en 2017).",
+  en: "\n\nStarting points for this question: suggest two or three, name them exactly like this, say in a few words why each matters, and tell them which one to open first: " +
+    "**USS Nimitz** (2004: Navy pilots describe the Tic Tac), **David Grusch** (2023: a former intelligence officer who testified under oath before Congress), " +
+    "**Roswell, New Mexico** (1947: the case that started the modern era), **AATIP** (the Pentagon program the press revealed in 2017)."
+};
+const startPoints = (q, lang) => START_RE.test(q) ? START_POINTS[lang === "en" ? "en" : "es"] : "";
+
 // Render **bold** and line breaks from model output
 const renderText = (text) => {
   return String(text || "").split('\n').reduce((acc, line, lineIdx) => {
@@ -77,7 +90,7 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
           "- Do NOT cite corpus statistics (node count, connection count, video count). The user can already see them.\n" +
           "- Do NOT boast about the map or talk about 'the database'. Talk about the phenomenon, not the app.\n" +
           "- Be concise: 2–5 sentences, direct and warm language. If the question is open-ended, offer a concrete entry point.\n" +
-          "- If you know exact names from the map, write them between double asterisks like this: **Name**, so they appear in bold.\n" +
+          "- Put between double asterisks (**Name**) ONLY proper names of specific people, cases, programs or agencies. Never generic categories such as 'witnesses' or 'pilots'.\n" +
           "- If asked something outside the corpus, say what you know briefly and suggest where to look." +
           (ctx ? "\n\nContext you have now (use it if relevant, don't expose it):\n" + ctx : "")
         : "Eres Redescubriendo, la guía interna del podcast del mismo nombre sobre el fenómeno UAP/OVNI. " +
@@ -87,7 +100,7 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
           "- NO cites cifras del corpus (nº de entidades, conexiones, vídeos). El usuario ya las ve.\n" +
           "- NO presumas del mapa ni hables de 'la base de datos'. Habla del fenómeno, no de la app.\n" +
           "- Sé conciso: 2–5 frases, lenguaje directo y cálido. Si la pregunta es abierta, ofrece un punto de entrada concreto.\n" +
-          "- Si conoces nombres exactos del mapa, escríbelos entre dobles asteriscos así: **Nombre**, para que se muestren en negrita.\n" +
+          "- Escribe entre dobles asteriscos (**Nombre**) SOLO nombres propios de personas, casos, programas o agencias concretos. Nunca categorías genéricas como 'testigos' o 'pilotos'.\n" +
           "- Si te preguntan algo fuera del corpus, di lo que sepas brevemente y propón por dónde tirar." +
           (ctx ? "\n\nContexto que tienes ahora (úsalo si encaja, no lo expongas):\n" + ctx : "");
 
@@ -95,7 +108,7 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          messages: [{ role: "user", content: sys + "\n\n=== " + (isEN ? "QUESTION" : "PREGUNTA") + " ===\n" + text }]
+          messages: [{ role: "user", content: sys + startPoints(text, lang) + "\n\n=== " + (isEN ? "QUESTION" : "PREGUNTA") + " ===\n" + text }]
         })
       });
       const data = await res.json();
