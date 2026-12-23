@@ -1,8 +1,8 @@
 // REDESCUBRIENDO — Buzón de voz (fase 3)
-// Grabación de hasta 60 s en el navegador, envío con categoría y permisos,
+// Grabación de hasta 90 s en el navegador, envío con categoría y permisos,
 // lista de notas propias y panel de moderación para administración.
 
-const VOICE_MAX_SEC = 60;
+const VOICE_MAX_SEC = 90;   // si cambia, ajustar VOICE_MAX_MS en functions/api y los textos de i18n.js
 const VOICE_CATS = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "download", "other"];
 
 function pickMime() {
@@ -205,7 +205,7 @@ function VoiceSection() {
                 <div className="voice-rec-side">
                   {rec.phase === "recording" ? (
                     <>
-                      <div className="voice-time"><b>{fmtSec(rec.elapsed)}</b> <span>/ 1:00 · {t("voice.left").replace("{n}", Math.ceil(left))}</span></div>
+                      <div className="voice-time"><b>{fmtSec(rec.elapsed)}</b> <span>/ {fmtSec(VOICE_MAX_SEC)} · {t("voice.left").replace("{n}", Math.ceil(left))}</span></div>
                       <canvas ref={rec.canvasRef} className="voice-wave"></canvas>
                       <div className="voice-hint">{t("voice.tapStop")}</div>
                     </>
@@ -217,7 +217,7 @@ function VoiceSection() {
                     </>
                   ) : (
                     <>
-                      <div className="voice-time"><b>1:00</b> <span>{t("voice.max")}</span></div>
+                      <div className="voice-time"><b>{fmtSec(VOICE_MAX_SEC)}</b> <span>{t("voice.max")}</span></div>
                       <div className="voice-hint">
                         {rec.phase === "denied" ? <span className="acc-error">{t("voice.denied")}</span>
                           : rec.phase === "unsupported" ? <span className="acc-error">{t("voice.unsupported")}</span>

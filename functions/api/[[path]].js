@@ -449,8 +449,8 @@ async function adminReview(request, env, id) {
 // Audio en R2 (binding VOICE). Nada es público sin aprobación del admin.
 // La IA (binding AI) solo transcribe y marca posibles problemas: nunca aprueba.
 const VOICE_CATEGORIES = ["sighting", "experience", "question", "theory", "message", "ai", "abduction", "consciousness", "declassification", "legacy", "paranormal", "remote_viewing", "download", "other"];
-const VOICE_MAX_BYTES = 2 * 1024 * 1024;   // ~60 s de opus ocupa 200-500 KB
-const VOICE_MAX_MS = 62000;                // 60 s + margen del grabador
+const VOICE_MAX_BYTES = 2 * 1024 * 1024;   // ~90 s de opus ocupa 300-750 KB
+const VOICE_MAX_MS = 92000;                // 90 s + margen del grabador
 const VOICE_PER_DAY = 5;
 // Tope de almacenamiento: por debajo de los 10 GB gratuitos de R2, para no pagar nunca.
 // Se puede ajustar con la variable VOICE_MAX_GB.
