@@ -13,18 +13,66 @@ function errText(t, code) {
 function openLogin() { window.dispatchEvent(new CustomEvent("rdcOpenLogin")); }
 window.openLogin = openLogin;
 
-// ── Botón de la barra superior ──────────────────────────────────────────
+// ── Botón de la barra superior: con sesión, abre el menú de la cuenta ───
 function AuthButton({ onOpenMy }) {
   const { t } = window.useT();
   const auth = window.useAuth();
+  const [open, setOpen] = React.useState(false);
+  const [state, setState] = React.useState("idle"); // idle | busy | error
+  const ref = React.useRef(null);
+  const btnRef = React.useRef(null);
+
+  React.useEffect(() => {
+    if (!open) return;
+    setState("idle");
+    const close = (e) => {
+      if (e.type === "keydown") {
+        if (e.key !== "Escape") return;
+        btnRef.current && btnRef.current.focus();
+      } else if (ref.current && ref.current.contains(e.target)) return;
+      setOpen(false);
+    };
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("keydown", close);
+    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", close); };
+  }, [open]);
+  React.useEffect(() => { setOpen(false); }, [auth.status]);
+
+  // Cambiar de cuenta = cerrar esta y elegir otra en la ventana de inicio de sesión
+  const leave = async (thenLogin) => {
+    setState("busy");
+    const ok = await window.RDCAuth.signOut();
+    if (!ok) { setState("error"); return; }
+    if (thenLogin) openLogin();
+  };
+
   if (auth.status === "loading" || auth.status === "offline") return null;
   if (auth.status === "user") {
     const u = auth.user;
+    const initial = (u.name || u.email || "?").slice(0, 1).toUpperCase();
     return (
-      <button className="auth-btn auth-btn-user" onClick={onOpenMy} title={u.email}>
-        <span className="auth-avatar">{(u.name || u.email || "?").slice(0, 1).toUpperCase()}</span>
-        <span className="auth-btn-label">{t("acc.myAccount")}</span>
-      </button>
+      <div className="auth-menu" ref={ref}>
+        <button ref={btnRef} className={"auth-btn auth-btn-user" + (open ? " open" : "")} title={u.email}
+          aria-label={t("acc.myAccount")} aria-haspopup="menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+          <span className="auth-avatar">{initial}</span>
+          <span className="auth-btn-label">{t("acc.myAccount")}</span>
+          <span className="auth-caret" aria-hidden="true">▾</span>
+        </button>
+        {open &&
+          <div className="auth-menu-list" role="menu">
+            <div className="auth-menu-head">
+              <span className="auth-avatar">{initial}</span>
+              <span className="acc-who">
+                <b>{u.name || u.email}</b>
+                {u.name && <small>{u.email}</small>}
+              </span>
+            </div>
+            <button role="menuitem" onClick={() => { setOpen(false); onOpenMy(); }}><i aria-hidden="true">✦</i>{t("tabs.my")}</button>
+            <button role="menuitem" disabled={state === "busy"} onClick={() => leave(true)}><i aria-hidden="true">⇄</i>{t("acc.switch")}</button>
+            <button role="menuitem" disabled={state === "busy"} onClick={() => leave(false)}><i aria-hidden="true">→</i>{t("acc.signOut")}</button>
+            {state === "error" && <div className="acc-error" role="alert">{t("acc.err.signout_failed")}</div>}
+          </div>}
+      </div>
     );
   }
   return (
@@ -39,6 +87,7 @@ function AuthButton({ onOpenMy }) {
 function AccountCard({ loginNotice, onDismissNotice }) {
   const { t } = window.useT();
   const auth = window.useAuth();
+  const [outFailed, setOutFailed] = React.useState(false);
 
   if (auth.status === "loading") return <div className="acc-card acc-loading">{t("acc.loading")}</div>;
   if (auth.status === "offline") return null;
@@ -58,7 +107,8 @@ function AccountCard({ loginNotice, onDismissNotice }) {
             {u.admin && <span className="acc-admin-pill">{t("acc.admin")}</span>}
           </div>
         </div>
-        <button className="acc-out" onClick={() => window.RDCAuth.signOut()}>{t("acc.signOut")}</button>
+        <button className="acc-out" onClick={async () => setOutFailed(!(await window.RDCAuth.signOut()))}>{t("acc.signOut")}</button>
+        {outFailed && <div className="acc-notice err" onClick={() => setOutFailed(false)}>{t("acc.err.signout_failed")}</div>}
         {loginNotice === "ok" &&
           <div className="acc-notice ok" onClick={onDismissNotice}>{t("acc.notice.ok")}</div>}
       </div>
@@ -129,7 +179,7 @@ function LoginModal() {
       gRef.current.innerHTML = "";
       google.accounts.id.renderButton(gRef.current, {
         theme: "filled_black", size: "large", shape: "pill", text: "continue_with",
-        locale: lang, width: 336
+        locale: lang, width: Math.min(336, gRef.current.clientWidth || 336)
       });
     }).catch(() => {});
     return () => { cancelled = true; };
@@ -157,11 +207,18 @@ function LoginModal() {
 
   if (!open) return null;
 
-  const submit = async (e) => {
-    e.preventDefault();
+  const recent = cfg.emailEnabled ? window.RDCAuth.recentAccounts() : [];
+  // Cuenta reciente: enviarle el enlace directamente (o rellenar el email si falta el anti-bots)
+  const pickRecent = (addr) => {
+    setEmail(addr);
+    if (cfg.turnstileSiteKey && !tsToken) { emailRef.current && emailRef.current.focus(); return; }
+    sendLink(addr);
+  };
+  const submit = (e) => { e.preventDefault(); sendLink(email); };
+  const sendLink = async (addr) => {
     setState({ phase: "sending" });
     try {
-      const d = await window.RDCAuth.requestEmailLink(email, tsToken, lang);
+      const d = await window.RDCAuth.requestEmailLink(addr, tsToken, lang);
       setState({ phase: "sent", devLink: d.devLink || null });
     } catch (err) {
       setState({ phase: "error", code: err.message });
@@ -186,6 +243,26 @@ function LoginModal() {
           </div>
         ) : (
           <div className="login-methods">
+            {/* Cuentas usadas antes en este navegador */}
+            {recent.length > 0 &&
+              <div className="login-recent">
+                <span className="login-recent-h">{t("acc.recent.title")}</span>
+                <ul>
+                  {recent.map((a) =>
+                    <li key={a.email}>
+                      <button type="button" className="login-recent-pick" disabled={state.phase === "sending"} onClick={() => pickRecent(a.email)}>
+                        <span className="auth-avatar">{(a.name || a.email).slice(0, 1).toUpperCase()}</span>
+                        <span className="acc-who"><b>{a.name || a.email}</b>{a.name && <small>{a.email}</small>}</span>
+                      </button>
+                      <button type="button" className="login-recent-x" onClick={() => window.RDCAuth.forgetAccount(a.email)}
+                        title={t("acc.recent.forget")} aria-label={t("acc.recent.forget") + ": " + a.email}>×</button>
+                    </li>
+                  )}
+                </ul>
+                <span className="login-hint">{t("acc.recent.hint")}</span>
+                <div className="acc-or"><span>{t("acc.recent.other")}</span></div>
+              </div>}
+
             {/* Opción 1 · Google */}
             {cfg.googleClientId
               ? <div ref={gRef} className="login-google"></div>

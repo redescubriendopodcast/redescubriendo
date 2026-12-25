@@ -2339,7 +2339,45 @@ textarea.sugg-input { resize: vertical; min-height: 84px; line-height: 1.5; }
   display: grid; place-items: center;
   font-size: 12px; font-weight: 800; color: var(--bg); background: var(--cyan);
 }
-@media (max-width: 1100px) { .auth-btn-user .auth-btn-label { display: none; } .auth-btn-user { padding: 0 5px; } }
+.auth-caret { font-size: 10px; color: var(--cyan); transition: transform 0.15s; }
+.auth-btn-user.open .auth-caret { transform: rotate(180deg); }
+@media (max-width: 1100px) { .auth-btn-user .auth-btn-label { display: none; } .auth-btn-user { padding: 0 8px 0 5px; gap: 5px; } }
+
+/* Menú de la cuenta (cerrar sesión / cambiar de cuenta) */
+.auth-menu { position: relative; }
+.auth-menu-list {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 60;
+  width: 256px; max-width: calc(100vw - 24px);
+  display: flex; flex-direction: column; padding: 6px;
+  background: rgba(8,16,28,0.98); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.55), 0 0 22px rgba(126,224,255,0.1);
+}
+.auth-menu-head { display: flex; align-items: center; gap: 10px; padding: 8px 10px 12px; margin-bottom: 6px; border-bottom: 1px solid var(--line-soft); }
+.auth-menu-list > button {
+  display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px;
+  border-radius: 7px; font-size: 13px; text-align: left; color: var(--ink);
+}
+.auth-menu-list > button i { width: 16px; text-align: center; font-style: normal; font-size: 12px; color: var(--cyan); }
+.auth-menu-list > button:hover, .auth-menu-list > button:focus-visible { color: var(--cyan-bright); background: rgba(126,224,255,0.08); }
+.auth-menu-list > button:disabled { opacity: 0.5; cursor: default; }
+.auth-menu-list .acc-error { padding: 6px 10px 8px; line-height: 1.4; }
+.auth-avatar { flex-shrink: 0; }
+.acc-who { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; text-align: left; }
+.acc-who b, .acc-who small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.acc-who b { font-size: 13px; font-weight: 600; color: var(--ink); }
+.acc-who small { font-size: 11.5px; color: var(--ink-dim); }
+
+/* Cuentas recientes en la ventana de inicio de sesión */
+.login-recent { display: flex; flex-direction: column; gap: 8px; text-align: left; }
+.login-recent-h { font-size: 12px; font-weight: 600; color: var(--ink); }
+.login-recent ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.login-recent li { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 8px; background: rgba(126,224,255,0.04); }
+.login-recent li:hover { border-color: var(--cyan); }
+.login-recent-pick { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 8px 10px; }
+.login-recent-pick:disabled { opacity: 0.5; cursor: default; }
+.login-recent-x { width: 38px; align-self: stretch; font-size: 16px; color: var(--ink-dim); }
+.login-recent-x:hover { color: var(--ink); }
+.login-recent .acc-or { margin-top: 6px; }
 
 .acc-anon {
   display: flex; align-items: center; gap: 28px; flex-wrap: wrap;

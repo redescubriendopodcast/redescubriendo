@@ -87,7 +87,32 @@
     } catch (e) { window.RDCProgress.restorePending(ops); }
   });
 
+  // ── Cuentas usadas en este navegador ─────────────────────────────────
+  // Solo email y nombre, para volver a entrar sin escribirlos. No dan acceso:
+  // siempre hay que confirmar con Google o con el enlace del correo.
+  var ACCOUNTS_KEY = "rdc.accounts.v1";
+  var OWNER_KEY = "rdc.progress.owner"; // de qué cuenta es el progreso local
+  function recentAccounts() {
+    try {
+      var l = JSON.parse(localStorage.getItem(ACCOUNTS_KEY));
+      return Array.isArray(l) ? l.filter(function (a) { return a && a.email; }) : [];
+    } catch (e) { return []; }
+  }
+  function saveAccounts(l) {
+    try { localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(l.slice(0, 4))); } catch (e) {}
+  }
+  function withoutAccount(email) {
+    return recentAccounts().filter(function (a) { return a.email !== email; });
+  }
+
   async function onSignedIn(user) {
+    // Si el progreso de este navegador es de otra cuenta, no mezclarlo con esta
+    try {
+      var owner = localStorage.getItem(OWNER_KEY);
+      if (owner && owner !== user.email) window.RDCProgress.clearLocal();
+      localStorage.setItem(OWNER_KEY, user.email);
+    } catch (e) {}
+    saveAccounts([{ email: user.email, name: user.name || null }].concat(withoutAccount(user.email)));
     set({ status: "user", user: user });
     await sync(true);
   }
@@ -151,12 +176,17 @@
       await onSignedIn(d.user);
       return d.user;
     },
+    recentAccounts: recentAccounts,
+    forgetAccount: function (email) { saveAccounts(withoutAccount(email)); emit(); },
+    // Devuelve false si el servidor no pudo cerrarla (la sesión sigue abierta)
     signOut: async function () {
       clearTimeout(syncTimer);
       if (window.RDCProgress.hasPending()) await sync(false);
-      try { await api("/auth/logout", { method: "POST" }); } catch (e) {}
+      try { await api("/auth/logout", { method: "POST" }); } catch (e) { return false; }
       window.RDCProgress.clearLocal();
+      try { localStorage.removeItem(OWNER_KEY); } catch (e) {}
       set({ status: "anon", user: null, lastSync: null });
+      return true;
     },
     refresh: init,
     // Tras confirmar la mayoría de edad (solo se pide para notas de voz)
