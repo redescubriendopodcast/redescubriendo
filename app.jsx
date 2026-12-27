@@ -67,6 +67,14 @@ const TIMELINES_EN = [
   src: "https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vQ2MUGcKj40VAvc26ax_73Qx_7wC_0-5qn7tazNb2d5_PINPJBBoTUleWc3xiBEqA&font=Default&lang=en&initial_zoom=2&width=100%25&height=650"
 }];
 
+// Teléfonos y tabletas (o ventana estrecha). En ordenador no cambia nada: el visor
+// recibe la misma altura en píxeles de siempre. En móvil ocupa el 100 % del hueco
+// (así no se recarga ni pierde la ficha al girar) y la franja de fechas es más baja.
+const isSmallScreen = () => window.innerWidth <= 820 ||
+  (window.matchMedia("(pointer: coarse)").matches && Math.min(window.innerWidth, window.innerHeight) <= 820);
+const TL_FULL = "100%25";
+const TL_SMALL_OPTS = "&timenav_mobile_height_percentage=30&timenav_height_min=130&marker_height_min=25";
+
 // Static timeline labels (not in i18n because they live only in TIMELINES arrays)
 const TIMELINE_LABELS = {
   es: [
@@ -149,13 +157,7 @@ function App({ tweaks }) {
   const TAB_LIST = [["timelines", "⟶"], ["graph", "◉"], ["threads", "≋"], ["about", "?"], ["my", "✦"]];
   const [tabMenu, setTabMenu] = useState(false);
   const tabMenuRef = useRef(null);
-  useEffect(() => {
-    if (!tabMenu) return;
-    const close = (e) => { if (e.type === "keydown" ? e.key === "Escape" : !tabMenuRef.current?.contains(e.target)) setTabMenu(false); };
-    document.addEventListener("pointerdown", close);
-    document.addEventListener("keydown", close);
-    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", close); };
-  }, [tabMenu]);
+  window.useDismiss(tabMenu, tabMenuRef, setTabMenu);
   useEffect(() => { setTabMenu(false); }, [tab]);
   const curTab = TAB_LIST.find(([k]) => k === tab) || TAB_LIST[0];
 
@@ -502,8 +504,7 @@ function TimelinesView({ lang }) {
   const tlSet = lang === "en" ? TIMELINES_EN : TIMELINES;
   const labels = TIMELINE_LABELS[lang] || TIMELINE_LABELS.es;
 
-  const calcHeight = () =>
-    typeof window === "undefined" ? 600 : Math.max(420, window.innerHeight - 140);
+  const calcHeight = () => isSmallScreen() ? TL_FULL : Math.max(420, window.innerHeight - 140);
   const [iframeHeight, setIframeHeight] = useState(calcHeight);
 
   useEffect(() => {
@@ -512,7 +513,7 @@ function TimelinesView({ lang }) {
       clearTimeout(ti);
       ti = setTimeout(() => {
         const h = calcHeight();
-        setIframeHeight((prev) => (Math.abs(prev - h) > 30 ? h : prev));
+        setIframeHeight((prev) => (Math.abs(prev - h) <= 30 ? prev : h));
       }, 250);
     };
     window.addEventListener("resize", onResize);
@@ -522,12 +523,18 @@ function TimelinesView({ lang }) {
     };
   }, []);
 
+  // Desplegable para elegir la línea en pantallas estrechas
+  const [menu, setMenu] = useState(false);
+  const menuRef = useRef(null);
+  window.useDismiss(menu, menuRef, setMenu);
+
   useEffect(() => {
     const timer = setTimeout(() => window.RDCProgress.markTimeline(idx), 5000);
     return () => clearTimeout(timer);
   }, [idx]);
 
-  const currentSrc = tlSet[idx].src.replace(/height=\d+/, `height=${iframeHeight}`);
+  const currentSrc = tlSet[idx].src.replace(/height=\d+/, `height=${iframeHeight}`) +
+    (iframeHeight === TL_FULL ? TL_SMALL_OPTS : "");
 
   return (
     <div className="timelines-view">
@@ -544,9 +551,27 @@ function TimelinesView({ lang }) {
             </button>
           )}
         </div>
+        <div className={"tab-menu tl-menu" + (menu ? " open" : "")} ref={menuRef}>
+          <button className="tab-menu-btn" aria-haspopup="menu" aria-expanded={menu} onClick={() => setMenu((o) => !o)}>
+            <span className="tl-tab-num">{String(idx + 1).padStart(2, "0")}</span>
+            <span className="tab-menu-label">{labels[idx].title}</span>
+            <span className="tab-menu-caret" aria-hidden="true">▾</span>
+          </button>
+          {menu &&
+            <div className="tab-menu-list" role="menu">
+              {labels.map((l, i) =>
+                <button key={i} role="menuitem" className={"tab-menu-item" + (i === idx ? " on" : "")} onClick={() => { setIdx(i); setMenu(false); }}>
+                  <span className="tl-tab-num">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="tl-tab-body">
+                    <span className="tl-tab-title">{l.title}</span>
+                    <span className="tl-tab-sub">{l.subtitle}</span>
+                  </span>
+                </button>)}
+            </div>}
+        </div>
       </div>
       <div className="tl-frame-wrap">
-        <iframe key={`${idx}-${iframeHeight}-${lang}`} src={currentSrc} className="tl-iframe" allowFullScreen></iframe>
+        <iframe key={`${idx}-${iframeHeight}-${lang}`} src={currentSrc} aria-label={labels[idx].title} className="tl-iframe" allowFullScreen></iframe>
       </div>
     </div>);
 

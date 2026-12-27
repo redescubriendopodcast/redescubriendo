@@ -13,6 +13,32 @@ function errText(t, code) {
 function openLogin() { window.dispatchEvent(new CustomEvent("rdcOpenLogin")); }
 window.openLogin = openLogin;
 
+// ── Cerrar un desplegable: clic fuera, Escape o toque dentro de un iframe ─
+// (los toques en un iframe no llegan a la página, pero sí le quitan el foco)
+function useDismiss(open, ref, setOpen) {
+  React.useEffect(() => {
+    if (!open) return;
+    const out = (e) => { if (!ref.current || !ref.current.contains(e.target)) setOpen(false); };
+    const key = (e) => {
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      const b = ref.current && ref.current.querySelector("button");
+      if (b) b.focus();
+    };
+    const blur = () => setOpen(false);
+    document.addEventListener("pointerdown", out);
+    document.addEventListener("keydown", key);
+    // Solo en móvil: en ordenador los menús se cierran como siempre
+    if (window.innerWidth <= 820 || window.matchMedia("(pointer: coarse)").matches) window.addEventListener("blur", blur);
+    return () => {
+      document.removeEventListener("pointerdown", out);
+      document.removeEventListener("keydown", key);
+      window.removeEventListener("blur", blur);
+    };
+  }, [open]);
+}
+window.useDismiss = useDismiss;
+
 // ── Botón de la barra superior: con sesión, abre el menú de la cuenta ───
 function AuthButton({ onOpenMy }) {
   const { t } = window.useT();
@@ -20,22 +46,9 @@ function AuthButton({ onOpenMy }) {
   const [open, setOpen] = React.useState(false);
   const [state, setState] = React.useState("idle"); // idle | busy | error
   const ref = React.useRef(null);
-  const btnRef = React.useRef(null);
 
-  React.useEffect(() => {
-    if (!open) return;
-    setState("idle");
-    const close = (e) => {
-      if (e.type === "keydown") {
-        if (e.key !== "Escape") return;
-        btnRef.current && btnRef.current.focus();
-      } else if (ref.current && ref.current.contains(e.target)) return;
-      setOpen(false);
-    };
-    document.addEventListener("pointerdown", close);
-    document.addEventListener("keydown", close);
-    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", close); };
-  }, [open]);
+  useDismiss(open, ref, setOpen);
+  React.useEffect(() => { if (open) setState("idle"); }, [open]);
   React.useEffect(() => { setOpen(false); }, [auth.status]);
 
   // Cambiar de cuenta = cerrar esta y elegir otra en la ventana de inicio de sesión
@@ -52,7 +65,7 @@ function AuthButton({ onOpenMy }) {
     const initial = (u.name || u.email || "?").slice(0, 1).toUpperCase();
     return (
       <div className="auth-menu" ref={ref}>
-        <button ref={btnRef} className={"auth-btn auth-btn-user" + (open ? " open" : "")} title={u.email}
+        <button className={"auth-btn auth-btn-user" + (open ? " open" : "")} title={u.email}
           aria-label={t("acc.myAccount")} aria-haspopup="menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
           <span className="auth-avatar">{initial}</span>
           <span className="auth-btn-label">{t("acc.myAccount")}</span>
