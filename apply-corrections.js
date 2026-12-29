@@ -55,6 +55,14 @@ for (const file of fs.readdirSync(facesDir)) {
   const m = file.match(/^(.+)\.(jpg|jpeg|png|webp)$/i);
   if (m && byId[m[1]]) byId[m[1]].photo = 'assets/faces/' + file + '?v=' + fs.statSync(path.join(facesDir, file)).size;
 }
+// Versión inglesa: categorías, pies y créditos de vídeo
+const sp = v => String(v || '').replace(/\s+/g, ' ').trim();
+for (const n of data.nodes) {
+  if (C.en.groups[n.group]) n.group_en = C.en.groups[n.group];
+  const cr = C.en.credits[sp(n.mediaCredit)], cp = C.en.captions[sp(n.mediaCaption)];
+  if (cr) n.mediaCredit_en = cr;
+  if (cp) n.mediaCaption_en = cp;
+}
 const deg = {};
 for (const e of data.edges) { deg[e[0]] = (deg[e[0]] || 0) + 1; deg[e[1]] = (deg[e[1]] || 0) + 1; }
 for (const n of C.newNodes) byId[n.id].degree = deg[n.id] || 0;

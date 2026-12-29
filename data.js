@@ -64,7 +64,9 @@ window.RDC_DATA = {
       "role_en": "AATIP Revelation",
       "bio_en": "Professional Background: Independent investigative journalist.\n\nKey Publications & Statements: Co-author, with Ralph Blumenthal and Helene Cooper, of the landmark December 2017 New York Times article that revealed AATIP alongside the FLIR and Gimbal videos. The third video, GoFast, came out in March 2018. Author of the influential book UFOs: Generals, Pilots, and Government Officials Go on the Record (2010).\n\nMedia Appearances: She is a frequent guest on news programs to discuss the topic.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/leslie_kean.jpg?v=347783"
+      "photo": "assets/faces/leslie_kean.jpg?v=347783",
+      "mediaCredit_en": "Leslie Kean — La Señal (in Spanish)",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "luis_elizondo",
@@ -168,7 +170,8 @@ window.RDC_DATA = {
       "role_en": "Going Public",
       "bio_en": "Professional Background: Former U.S. Army Counterterrorism intelligence officer and investigator with a 20-year career that included sensitive missions in South Asia and Latin America. Within the Department of Defense, he was assigned to the Office of the Undersecretary of Defense for Intelligence, where he became the de facto director of the Advanced Aerospace Threat Identification Program (AATIP), a UAP research program funded from 2007 to 2012. His 2017 resignation, through a letter citing internal bureaucracy and opposition to disclosure, catapulted him to public fame.\n\nKey Publications & Statements: Elizondo was the key source behind the 2017 New York Times articles that exposed the existence of AATIP. He was instrumental in the declassification and release of the now-famous Navy videos: 'FLIR' (Tic Tac), 'Gimbal' and 'GoFast'. To frame the phenomenon, he coined the '5 Observables' framework: 1) Lift without aerodynamic surfaces, 2) Sudden Acceleration, 3) Hypersonic Travel, 4) Low Observability (stealth), and 5) Transmedium Capability (traveling unimpeded between air, water and space). His book, Imminent (2024), addresses the evidence of a non-human intelligence. He has consistently maintained that UAPs represent a national security 'unknown' and a scientific opportunity.\n\nWhat is disputed: The Pentagon maintains that Elizondo had no assigned responsibilities in AATIP. Senator Harry Reid, who promoted the program, backed him in writing, and Jay Stratton describes him as a colleague in his working group. He has also stumbled with images: in October 2024 he showed as a possible mothership what turned out to be the reflection of a lamp, and in May 2025 a supposed giant disc that was almost certainly two irrigation fields seen from the air.\n\nMedia Appearances: He was a central piece of the 60 Minutes UFO report. He starred in the History Channel series Unidentified: Inside America's UFO Investigation. He is a frequent guest on podcasts and news programs.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/luis_elizondo.png?v=283122"
+      "photo": "assets/faces/luis_elizondo.png?v=283122",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "christopher_mellon",
@@ -247,7 +250,8 @@ window.RDC_DATA = {
       "role_en": "Support from Defense",
       "bio_en": "Professional Background: Member of the influential Mellon family and intelligence community professional. He held senior positions as Deputy Assistant Secretary of Defense for Intelligence during the Clinton and Bush administrations, and as Staff Director of the Senate Select Committee on Intelligence. This unique combination of experience in the inner workings of the Pentagon and legislative oversight grants him unmatched credibility and access. He is the quintessential 'establishment' link within the modern disclosure movement.\n\nKey Publications & Statements: Mellon uses his position to advocate for a formal, transparent government process. He was one of the founders of To The Stars Academy of Arts & Science (TTSA), the vehicle that helped Luis Elizondo come to light. He has written numerous op-eds for media such as The Washington Post and Politico, and wrote the foreword to Leslie Kean's foundational book, UFOs: Generals, Pilots, and Government Officials Go on the Record. His central argument is that UAPs represent an 'intelligence process failure' and a potential national security threat that Congress must thoroughly investigate, criticizing excessive compartmentalization and the stigma within the Pentagon.\n\nMedia Appearances: Mellon is a frequent and highly sought-after commentator on news networks such as CNN and NewsNation. Like Elizondo, he was a key figure in the 60 Minutes segment and has participated in numerous documentaries, including The Phenomenon (2020).",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/christopher_mellon.jpg?v=50868"
+      "photo": "assets/faces/christopher_mellon.jpg?v=50868",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "j_allen_hynek",
@@ -310,7 +314,9 @@ window.RDC_DATA = {
       "role_en": "The UFO Experience",
       "bio_en": "Professional Background: Astronomer and professor at Northwestern University. He is the most important historical figure in American ufology. He began as a declared skeptic and was hired as the scientific advisor to the U.S. Air Force's Project Blue Book, initially tasked with explaining and debunking UFO sightings.\n\nKey Publications & Statements: Over two decades (1948-1969), Hynek reviewed thousands of cases. His initial skepticism transformed into a deep conviction that a small but significant percentage of cases represented a real and unexplainable physical phenomenon. Frustrated by Blue Book's dismissive attitude and its predetermined goal of 'debunking' rather than investigating, he became one of its most outspoken critics. He created the 'Close Encounters Scale' (Close Encounter of the First, Second and Third Kind) to scientifically classify sightings. His book, The UFO Experience, was a manifesto for serious scientific study of the phenomenon and was the direct inspiration for the film Close Encounters of the Third Kind, for which he served as scientific advisor to Steven Spielberg. He founded the Center for UFO Studies (CUFOS) to continue scientific research after the closure of Blue Book.\n\nMedia Appearances: Hynek was the public face of scientific ufology for decades. The TV series Project Blue Book is based on his life and work. He is the 'founding grandfather' without whose work modern disclosure would not be possible.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/j_allen_hynek.jpg?v=33701"
+      "photo": "assets/faces/j_allen_hynek.jpg?v=33701",
+      "mediaCredit_en": "UFOs: Dr. Hynek's Secret — Moisés Garrido and Claudia M. Moctezuma (in Spanish)",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "jacques_vallee",
@@ -418,7 +424,8 @@ window.RDC_DATA = {
           "titulo": "Improved instrumental techniques, including isotopic analysis, applicable to the characterization of unusual materials (Progress in Aerospace Sciences, 2022)",
           "url": "https://doi.org/10.1016/j.paerosci.2021.100788"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "george_knapp",
@@ -514,7 +521,8 @@ window.RDC_DATA = {
       "role_en": "The Journalist Who Exposed Everything",
       "bio_en": "Professional Background: Investigative journalist for KLAS-TV in Las Vegas and radio host on Coast to Coast AM.\n\nKey Publications & Statements: He is the journalist who 'discovered' Bob Lazar in 1989 and has continued investigating his story for decades. He has also conducted exhaustive investigations into Area 51, Skinwalker Ranch and Bigelow's BAASS program. His archival work is a goldmine of information.\n\nMedia Appearances: His reports for KLAS-TV are legendary. Co-host of the Weaponized podcast with Jeremy Corbell.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/george_knapp.jpg?v=53444"
+      "photo": "assets/faces/george_knapp.jpg?v=53444",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "avi_loeb",
@@ -610,7 +618,8 @@ window.RDC_DATA = {
           "titulo": "Overview of the Galileo Project (J. Astron. Instrum., 2023)",
           "url": "https://arxiv.org/abs/2209.02479"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "hal_puthoff_y_el_programa_baass",
@@ -722,7 +731,8 @@ window.RDC_DATA = {
           "titulo": "Information transmission under conditions of sensory shielding (Nature, 1974)",
           "url": "https://www.nature.com/articles/251602a0"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "eric_w_davis",
@@ -832,7 +842,8 @@ window.RDC_DATA = {
           "titulo": "Teleportation Physics Study (Air Force Research Laboratory, 2004)",
           "url": "https://www.theblackvault.com/documentarchive/teleportation-physics-study-air-force-research-laboratory-august-2004-dr-eric-w-davis/"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "david_grusch",
@@ -936,7 +947,8 @@ window.RDC_DATA = {
       "role_en": "Historic Congressional Testimony",
       "bio_en": "Year of Key Testimony: 2023 (Public statements and sworn testimony before Congress).\n\nProfessional Background: U.S. Air Force intelligence officer with 14 years of service, holding Top Secret/SCI clearances. He served in prominent roles within the National Geospatial-Intelligence Agency (NGA) and the National Reconnaissance Office (NRO). His most relevant position for the UAP phenomenon was as the NRO's representative on the Pentagon's UAP Task Force between 2019 and 2021. He then led UAP analysis at the NGA. His transition from government insider to public whistleblower has made him the most significant figure in modern disclosure.\n\nKey Publications & Statements: Grusch has not published books, but his testimony — delivered under oath and after an exhaustive review by the Office of the Director of National Intelligence to remove classified information — is monumental. Through journalist Leslie Kean, he alleged the existence of an illegal 'misappropriation' program using public funds to finance a recovery and reverse-engineering program of vehicles of non-human origin. Specifically, he stated that the U.S. possesses intact or partially intact craft and biological remains of their pilots. He did not see them himself: he says some forty people with direct access told him. He also described a sophisticated disinformation and intimidation program to silence witnesses.\n\nMedia Appearances: His first in-depth televised interview was with Ross Coulthart on NewsNation. The culmination of his disclosure was his sworn testimony before the House Oversight Committee's Subcommittee on National Security, the Border, and Foreign Affairs on July 26, 2023 — a historic nationally-televised hearing that placed the UAP topic at the center of U.S. political debate.\n\nThe ICIG complaint: He filed it in May 2022. It was considered 'credible and urgent'. That phrase needs careful reading: according to the firm that represented him, it referred to information having been withheld from Congress, not to the existence of craft.\n\n2025 — Congressional Advisor: In 2025, Representative Eric Burlison (R-MO) brought Grusch on as Special Advisor to the House Oversight Committee staff, a post he left around September 2026. That same month he told his story at greater length in a long interview with Joe Rogan.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/david_grusch.jpg?v=32973"
+      "photo": "assets/faces/david_grusch.jpg?v=32973",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "ralph_blumenthal",
@@ -958,7 +970,8 @@ window.RDC_DATA = {
       "role_en": "In-depth Journalism",
       "bio_en": "Professional Background: Veteran journalist at the New York Times for 45 years.\n\nKey Publications & Statements: Together with Leslie Kean and Helene Cooper, he co-authored the landmark 2017 articles and the subsequent 2020 article that revealed the existence of a secret Pentagon program and mentioned Eric Davis.\n\nMedia Appearances: His contribution from the pages of the NYT was fundamental in legitimizing the topic before a skeptical, highly educated audience.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/ralph_blumenthal.PNG?v=164453"
+      "photo": "assets/faces/ralph_blumenthal.PNG?v=164453",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "linda_moulton_howe",
@@ -990,7 +1003,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: American investigative journalist, documentary filmmaker and producer. With a master's degree in Communication from Stanford University, she began her career making documentaries for networks such as CNN and CBS. Her investigation into cattle mutilations in the early 1980s marked a turning point, leading her to dedicate her life to researching frontier phenomena. She is the creator of the award-winning website EarthFiles.com. Howe is an iconic figure in the UFO community, known for her meticulous style and willingness to tackle highly controversial topics.\n\nKey Publications & Statements: Howe is known for presenting cases that mix UFO phenomena, cattle mutilations and alleged government covert agendas. She has produced numerous whistleblower testimonies and reports about alleged exotic materials and secret programs. Her documentary A Strange Harvest argues that cattle mutilations are carried out by non-human intelligence for reasons including genetic engineering.\n\nMedia Appearances: Linda Moulton Howe is a constant presence in alternative radio and television. She is a very popular guest on the late-night radio program Coast to Coast AM. She has also produced and appeared in numerous documentaries and TV series, including Ancient Aliens on The History Channel.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/linda_moulton_howe.jpg?v=68911"
+      "photo": "assets/faces/linda_moulton_howe.jpg?v=68911",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "carey_schmitt",
@@ -1012,7 +1026,8 @@ window.RDC_DATA = {
       "role_en": "The Truth About Roswell",
       "bio_en": "Professional Background: Carey was a forensic anthropologist. Schmitt is a researcher and director of the UFO Study Center.\n\nKey Publications & Statements: They are the most important contemporary investigators of the Roswell incident. Key book: Witness to Roswell: Unmasking the 60-Year Cover-Up (2007). Their work focuses on testimonial evidence of a crash of an object of non-terrestrial origin.\n\nMedia Appearances: Frequent guests in Roswell documentaries and history programs.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/carey_schmitt.PNG?v=347623"
+      "photo": "assets/faces/carey_schmitt.PNG?v=347623",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "william_tompkins",
@@ -1034,7 +1049,9 @@ window.RDC_DATA = {
       "role_en": "Selected by Extraterrestrials",
       "bio_en": "Professional Background: Design engineer who claimed to have worked for aerospace corporations such as Douglas Aircraft Company and TRW.\n\nKey Publications & Statements: In his books (Selected by Extraterrestrials), he claimed to have participated in secret U.S. Navy programs to design spacecraft based on reverse-engineered extraterrestrial technology.\n\nMedia Appearances: His claims are considered by most to be science fiction, but he has a following among proponents of the 'Secret Space War' theory.",
       "group_en": "Historical Figures",
-      "photo": "assets/faces/william_tompkins.PNG?v=123279"
+      "photo": "assets/faces/william_tompkins.PNG?v=123279",
+      "mediaCredit_en": "William Tompkins: Navy Spaceships — Cosmic DT",
+      "mediaCaption_en": "Historical Figures"
     },
     {
       "id": "carl_gustav_jung",
@@ -1056,7 +1073,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Publication on Flying Saucers: 1958 (First German edition; English edition 1959).\n\nProfessional Background: Swiss psychiatrist, psychologist and essayist. Founder of Analytical Psychology. His most well-known contributions include the concepts of the collective unconscious, archetypes, synchronicity and the individuation process.\n\nKey Publications & Statements: Although not a UFO researcher in the traditional sense, Jung applied his psychological framework to analyze the phenomenon as a modern myth. In his book Flying Saucers: A Modern Myth of Things Seen in the Skies, he argued that 'flying saucers' were psychic projections or archetypal manifestations of the collective unconscious at a moment of profound cultural anxiety (the Cold War, nuclear threat). For Jung, the symbol of the 'mandala' or circle, so common in saucer accounts, represented a longing for psychic wholeness and order in a fragmented world.\n\nThe 1957 letter: A year before the book, Jung wrote that something does seem to be seen, that it is even confirmed by radar, and that nobody knows exactly what it is. In 1958 part of the press reported that he believed in flying saucers, and he had to clarify that he had not said so.\n\nMedia Appearances: Jung's contribution spread primarily through his writings and academic analysis. His influence is fundamental and enduring, frequently cited in modern analyses seeking to understand the psychosocial and symbolic dimension of the UAP phenomenon.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/carl_gustav_jung.jpg?v=55347"
+      "photo": "assets/faces/carl_gustav_jung.jpg?v=55347",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "diana_walsh_pasulka",
@@ -1127,7 +1145,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Professor and Chair of Philosophy and Religion at the University of North Carolina, Wilmington. She is a religious historian specializing in contemporary religion, new religious movements, and the intersection between technology and belief. Her academic approach allows her to analyze the UFO/UAP phenomenon from a unique perspective — not as a matter of belief or skepticism, but as an emerging cultural and religious meaning system.\n\nKey Publications & Statements: Her most influential book, American Cosmic: UFOs, Religion, Technology, is the result of six years of immersive research within the UFO community. Her central thesis is that ufology has developed all the characteristics of a modern religious system: relics (alleged UFO materials), sacred texts (key witness books), rituals (artifact searches) and technology that functions as miracle. Her subsequent work, Encounters: Experiences with Non-Human Intelligences (2023), deepens the narrative of those experiences and their transformative impact on individuals, comparing them to historical religious and mystical experiences.\n\nDistinctive Academic Contributions: In 2016 she accompanied Garry Nolan and an aerospace engineer identified only as 'Tyler' to a 'donation' site of materials in New Mexico, accessing what she described as crash retrieval remains on federal land. Her visit to Vatican archives on Marian apparitions led her to conclude that the Catholic Church has a much more active internal history with the NHI phenomenon than its public position suggests.\n\nMedia Appearances: She is a frequent guest on high-audience podcasts such as The Joe Rogan Experience, where she details her surprising findings about the secret culture surrounding the phenomenon.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/diana_walsh_pasulka.PNG?v=111531"
+      "photo": "assets/faces/diana_walsh_pasulka.PNG?v=111531",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "dylan_borland",
@@ -1189,7 +1208,8 @@ window.RDC_DATA = {
       "role_en": "The Langley Triangle",
       "bio_en": "Who he is: U.S. Air Force veteran who worked as an imagery and geospatial intelligence analyst at Langley (Virginia). He later moved to the private sector, on defence-related contracts.\n\nWhat he says he saw: Summer of 2012, Langley, around half past one in the morning. A triangle some thirty metres across rises, approaches and stops almost above him, without a sound. His phone heats up and freezes. He describes the surface as an almost liquid material. The object then climbs in seconds to airliner altitude.\n\nUnder oath: On September 9, 2025 he testified before the House declassification task force, at the same hearing as Jeffrey Nuccetelli, Alexandro Wiggins and George Knapp. He said that years later he learned about these programs from the inside, that he took the information to the intelligence community inspector general, and that his career has been blocked ever since. Asked whether he feared for his safety, he recalled that one wrong word could mean an espionage charge.\n\nMedia appearances: He told his story on Weaponized, the podcast by Jeremy Corbell and George Knapp, and together with Matthew Brown he has promoted an organisation to take disclosure to the courts.\n\nWhat is verified and what is not: His military service and sworn testimony are on record. The sighting rests on his word: as far as is known, there is no public image or record from that night.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/dylan_borland.PNG?v=169481"
+      "photo": "assets/faces/dylan_borland.PNG?v=169481",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "jeremy_corbell",
@@ -1290,7 +1310,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Impact Documentary: 2018 (Release of 'Bob Lazar: Area 51 & Flying Saucers').\n\nProfessional Background: Documentary filmmaker, UFO/UAP investigator and media personality. Corbell describes himself as a 'cinematic investigator' and has positioned himself as a bridge between government insiders and the general public. He is the creator and host of the Weaponized podcast, alongside former Pentagon official George Knapp, and is a frequent contributor to the radio program Coast to Coast AM.\n\nKey Publications & Statements: Corbell is known for obtaining and leaking classified or restricted visual material related to UAPs. Some of his most significant releases include the Navy videos 'GOFAST' and 'GIMBAL' (which he helped verify and popularize), the video of the 'triangular UAP' over a Navy destroyer, and images of so-called 'cube-in-sphere drones' that affected an aircraft carrier. His documentary about Bob Lazar revitalized public interest in the most controversial figure in the field. More recently, he has presented cases such as the 'Jellyfish UAPs' and interviewed whistleblowers like David Grusch.\n\nWeaponized and the Whistleblower Network: Since 2022 Corbell co-hosts with George Knapp the Weaponized podcast, which has produced over 200 episodes and has become the primary communication channel between UAP whistleblowers and the public. Corbell was the first journalist to verify and publish David Grusch's identity before his public declaration, the first to extensively interview Matthew Brown (Immaculate Constellation), Jake Barber (crash retrieval and NDE), Michael Herrera (Sumatra 2009) and Dylan Borland. His methodology involves verifying credentials before publishing.\n\nMedia Appearances: Jeremy Corbell is a constant presence in the UAP media ecosystem. He is a regular guest on news programs such as NewsNation and on high-audience podcasts like The Joe Rogan Experience.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/jeremy_corbell.PNG?v=398422"
+      "photo": "assets/faces/jeremy_corbell.PNG?v=398422",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "bob_lazar",
@@ -1392,7 +1413,8 @@ window.RDC_DATA = {
       "role_en": "The Singular Figure of Modern UAP",
       "bio_en": "The foundational case: In 1989, physicist (or technician, according to critics) Bob Lazar publicly claimed to have worked at Site S-4 — an underground facility approximately 15 km south of Area 51 — where he allegedly studied nine gravitational propulsion craft of non-human origin under the project 'Galileo'. The interview was conducted by journalist George Knapp, who before publishing it performed independent verification: he took Lazar to the Los Alamos laboratory, where Lazar moved comfortably around the campus, was identified by former supervisors and his name was found in an old internal telephone directory.\n\nVerifiable details: Lazar described in 1989 the operational mechanics of S-4 — including a hand scanner at the entrance, hangar configuration, security procedures — which in the documentary film Bob Lazar: Area 51 & Flying Saucers (Jeremy Corbell, 2018) and in the Project Gravitar are corroborated with a level of detail that could hardly be invented. The five behavioral observables he described for the craft (instantaneous antigravity, absence of acoustic signature, inertia-free maneuvers, submersion capability, vector reversal without curve) are today the Pentagon's technical reference framework for cataloging UAPs.\n\nDisputed credentials: Lazar's academic credentials — masters from MIT and Caltech — do not appear in the records of those institutions. A supposed professor at Caltech turned out to teach at Pierce Junior College. At Los Alamos he worked as a contractor technician. Lazar explains the absence of records as part of an identity-erasure operation preceding his hiring; his critics interpret it as fabrication.\n\nElement 115: Lazar described the propulsion system using a stable isotope of element 115. The element was synthesized in 2003 (moscovium), but the known isotopes are highly unstable. However, Lazar always specified that it was a stable isotope — one that science has not yet synthesized. Nuclear physics does not rule out the existence of stable isotopes of superheavy elements in the so-called 'island of stability' theoretically predicted. The prediction remains the only one of Lazar's claims without definitive verification or refutation.\n\nEvidence level: ★ Singular case — historical foundational figure with partially verified details and unconfirmed academic credentials.",
       "group_en": "Historical Figures",
-      "photo": "assets/faces/bob_lazar.PNG?v=1175178"
+      "photo": "assets/faces/bob_lazar.PNG?v=1175178",
+      "mediaCaption_en": "Historical Figures"
     },
     {
       "id": "bob_salas",
@@ -1453,7 +1475,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Incident and Key Public Testimony: 1967 (Malmstrom Incident); 2010 (National Press Club press conference).\n\nProfessional Background: Former U.S. Air Force officer, a lieutenant at the time, who served as a Minuteman ICBM launch officer at Malmstrom Air Force Base, Montana. His job involved being buried in a concrete launch control center (LCC) with the ability to activate nuclear missiles under Presidential orders.\n\nKey Publications & Statements: Salas is the primary witness of the 1967 Malmstrom Incident. He recounts that while on duty at the 'Oscar-Flight' launch facility, his surface security officer radioed a report of a glowing, pulsating, reddish-orange object hovering over the main gate. Minutes later, one by one, his missiles began going into a 'No Go' (non-operational) status, effectively being shut down remotely. A nearly identical incident had occurred days earlier at 'Echo-Flight'. Salas has stated that he was ordered never to speak of the event. He is co-author of the book Faded Giant: The 1967 Malmstrom UFO Incident. His testimony is one of the best known among those linking UAPs to interference with the strategic nuclear arsenal.\n\nEcho, Oscar and what is on record: The Echo shutdown, on March 16, 1967, is documented. For Oscar, on March 24, there are only testimonies: that of Salas and that of his commander, Fred Meiwald, who confirmed the essentials. For years Salas believed he had been at Echo; he cleared it up in 1996 when he spoke with Meiwald. In 2023 he gave his testimony to AARO. There is no record of him testifying before Congress, although it is sometimes claimed.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/bob_salas.PNG?v=917210"
+      "photo": "assets/faces/bob_salas.PNG?v=917210",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "david_fravor",
@@ -1493,7 +1516,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Incident and Public Revelation: 2004 (USS Nimitz Incident); 2017 (Public interview in NYT and 60 Minutes).\n\nProfessional Background: Retired U.S. Navy Commander with a distinguished 18-year career. Combat pilot with thousands of hours in the F/A-18F Super Hornet and Commander of Fighter Squadron 41 ('Black Aces'). His training, experience and rank make him one of the most credible and difficult-to-dismiss eyewitnesses in the history of the phenomenon.\n\nKey Publications & Statements: Fravor is the primary witness of the now-famous 2004 USS Nimitz 'Tic Tac' Incident. While conducting routine training off the coast of San Diego, he was dispatched to investigate an unknown object detected by the USS Princeton cruiser's radar. Upon arrival, he and his wingman observed a white object approximately 40 feet long, with the shape of a 'Tic Tac' candy, no wings, no control surfaces, no windows and no visible propulsion system. The object moved erratically, stopping, instantly accelerating, and descending from 28,000 feet to 50 feet above the ocean in less than a second. It later reappeared on radar at the CAP point: the holding position assigned to the fighters for the exercise, some 100 km away and known only to them. His detailed and coherent testimony about the object's capabilities, which defy known laws of physics, is considered the 'gold standard' of UAP encounters.\n\nMedia Appearances: His 2017 60 Minutes interview was a crucial moment for the credibility of the phenomenon. His extensive appearance on The Joe Rogan Experience (#1361) is one of the most complete narratives of the incident.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/david_fravor.PNG?v=621828"
+      "photo": "assets/faces/david_fravor.PNG?v=621828",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "ryan_graves",
@@ -1586,7 +1610,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Encounters and Public Testimony: 2014-2015 (UAP Encounters); 2023 (Congressional Testimony).\n\nProfessional Background: Former U.S. Navy F/A-18 Super Hornet pilot and Squadron Commander. Graves and his squadron, the VFA-11 ('Red Rippers'), were stationed aboard the USS Theodore Roosevelt and conducting high-level training exercises in the U.S. East Coast Training Area (W-72), a restricted and highly controlled airspace.\n\nKey Publications & Statements: Graves has reported that between 2014 and 2015, his squadron detected UAPs almost daily over a period of several months. These objects were typically described as a 'dark or translucent sphere enclosing a cube' ('cube-inside-a-sphere'). They could hold stationary against winds over 120 knots and accelerate to supersonic speeds. In response, Graves founded Americans for Safe Aerospace (ASA), a non-profit advocacy organization dedicated to addressing the flight safety risk that UAPs represent, advocating for the destigmatization of pilot reports.\n\nMedia Appearances: Graves testified alongside David Fravor and David Grusch at the landmark Congressional hearing in July 2023. He has shared his story in depth on The Joe Rogan Experience (#2086) and is a frequent guest on the Weaponized podcast.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/ryan_graves.png?v=390774"
+      "photo": "assets/faces/ryan_graves.png?v=390774",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "john_b_alexander",
@@ -1634,7 +1659,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Publication of Definitive Work: 2011 (Publication of 'UFOs: Myths, Conspiracies, and Realities').\n\nProfessional Background: Former U.S. Army Colonel with a 30+ year career that included service in Special Forces (Green Berets). He holds a doctorate and has worked on advanced technology programs for the Department of Defense, including an assignment at Los Alamos National Laboratory.\n\nKey Publications & Statements: Alexander's stance is unique and often misunderstood. He does not deny the reality of the UFO phenomenon; in fact, he affirms it is real and has been seriously studied by several government agencies. However, his central thesis in UFOs: Myths, Conspiracies, and Realities is that there is no centralized, monolithic 'UFO conspiracy' (like an all-powerful MJ-12). Instead, he argues that information is highly compartmentalized and dispersed among multiple non-cooperating agencies (Air Force, Navy, CIA, DIA, etc.), and that the main obstacle to understanding is bureaucratic 'stigma' and the lack of a centralized coordinating body — not a cover-up order.\n\nMedia Appearances: Alexander is a frequent guest at conferences and documentaries, offering a perspective from inside the military-intelligence establishment that challenges both absolute skepticism and broader conspiracy theories.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/john_b_alexander.jpg?v=38300"
+      "photo": "assets/faces/john_b_alexander.jpg?v=38300",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "joe_mcmoneagle",
@@ -1696,7 +1722,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Former U.S. Army intelligence chief warrant officer, retired in 1984, and one of the most prominent figures of the government-controlled remote viewing program. He served in Vietnam. On retirement he received the Legion of Merit, one of the highest decorations the Army awards outside combat. It is the significant medal in this story: it recognised his last ten years, five in signals intelligence and five as a remote viewer, and the citation he has shared speaks of vital intelligence unavailable from any other source. The program was secret, so for more than a decade he could not explain why he had been given it: it did not become public until 1995. In 1978, he was recruited for the Army's remote viewing unit, which would later become the well-known Project Stargate, investigating the potential of extrasensory perception for intelligence applications. McMoneagle was designated as the project's 'Remote Viewer Number 1'. After his military retirement, he continued his work as a civilian remote viewer for various government agencies and private corporations.\n\nKey Publications & Statements: McMoneagle is the author of several books detailing his experiences and methodology, including Mind Trek: Exploring Consciousness, Time, and Space Through Remote Viewing (1993) and The Stargate Chronicles: Memoirs of a Psychic Spy (2002). In the context of the UAP phenomenon, his most relevant work was a 1993 remote viewing session in which he attempted to perceive the origin and nature of UFOs. According to his account, he perceived that UFOs were not extraterrestrial craft in the conventional sense, but biological probes or 'place markers' created by a non-human intelligence existing on a different timeline. He described these entities as 'the Ancients', beings who had evolved millions of years before humanity and used these probes to monitor the planet.\n\nMedia Appearances: McMoneagle has appeared in numerous paranormal documentaries and television programs, including 60 Minutes and The Unexplained.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/joe_mcmoneagle.PNG?v=757826"
+      "photo": "assets/faces/joe_mcmoneagle.PNG?v=757826",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "sgt_lyn_buchanan",
@@ -1728,7 +1755,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Former U.S. Army sergeant (retired) and core member of the government-controlled remote viewing program, Project Stargate. With initial training in linguistics and intelligence, Buchanan was recruited for the unit in 1984 and quickly distinguished himself both for his skills as a viewer and his ability to teach the discipline to others. He became the program's lead instructor, training the viewers who came later. Joe McMoneagle was not his student: he retired the same year Buchanan joined. After his military retirement, he founded Problems>Solutions>Innovations (PSI) and Controlled Remote Viewing (CRV) Services, through which he continued teaching and applying the remote viewing methodology.\n\nKey Publications & Statements: Buchanan is the author of The Seventh Sense: The Secrets of Remote Viewing as Told by a 'Psychic Spy' for the U.S. Military (2003). In the context of the UAP phenomenon, Buchanan has openly stated that one of the applications of remote viewing within the program was to investigate unidentified flying objects. He claimed that he and his colleagues were used to 'visit' and describe alleged extraterrestrial craft, their interiors and, on occasion, their occupants. Buchanan always emphasized that remote viewing is a trainable skill and a disciplined process, not a psychic gift, and warned about the disinformation and sensationalism surrounding the topic.\n\nThe man of the goats: Buchanan says that he and his colleagues are the people The Men Who Stare at Goats is based on, and he is often presented as the inspiration for George Clooney's character. The goat, he explains, was not him but another sergeant.\n\nMedia Appearances: Lyn Buchanan has appeared in several documentaries and TV series exploring Project Stargate and psychic phenomena, such as The Real X-Men and Third Eye Spies.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/sgt_lyn_buchanan.PNG?v=136981"
+      "photo": "assets/faces/sgt_lyn_buchanan.PNG?v=136981",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "richard_dolan",
@@ -1827,7 +1855,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Historian, author and researcher specializing in the UFO phenomenon. He holds a master's degree in History from the University of Rochester and did doctoral work at Oxford University before dedicating himself fully to UFO research. Dolan is considered one of the most important and meticulous historians of the phenomenon, known for his scholarly and analytical approach to government documentation and historical context.\n\nKey Publications & Statements: Dolan is best known for his monumental multi-volume work, UFOs and the National Security State. Volume 1 (2000) covers 1941-1973, Volume 2 (2009) 1973-1991, and a third is in development. This trilogy is considered the most complete political and military history of the UFO cover-up, meticulously tracing the response of intelligence agencies and the military to the phenomenon. Dolan coined the term 'National Security State' to describe the alliance between intelligence agencies, military corporations and private elements that, according to him, manages the UFO secret independently of elected government. His voice provides academic depth and a long-term perspective on the phenomenon, arguing that it is the 'greatest secret' in human history.\n\nMedia Appearances: Richard Dolan is a frequent and highly respected guest at UFO conferences, documentaries and podcasts. He has his own YouTube channel where he offers in-depth analysis of UFO news and history.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/richard_dolan.jpg?v=60432"
+      "photo": "assets/faces/richard_dolan.jpg?v=60432",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "danny_sheehan",
@@ -1911,7 +1940,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Renowned constitutional and civil rights attorney with a long history of landmark cases. He was attorney for the New York Times in the 'Pentagon Papers' case, counsel for the American Civil Liberties Union (ACLU) and co-founder of the Christic Institute, where he led investigations into the Nicaraguan contra affair (Iran-Contra). His experience in uncovering government conspiracies has prepared him for what he considers the 'greatest cover-up in history'. In recent years, he has focused his practice and activism almost exclusively on the UAP phenomenon, representing whistleblowers such as Luis Elizondo and David Grusch.\n\nKey Publications & Statements: Sheehan is the founder and president of the New Paradigm Institute (NPI) in 2021, a non-profit organization whose stated goal is to achieve a 'controlled disclosure' of the UAP phenomenon. The NPI advocates for the creation of a presidential or Congressional Truth and Reconciliation Commission to investigate the cover-up, offer immunity to whistleblowers and reveal non-human origin technology to the world to address global crises such as climate change. He has made extraordinary claims in interviews, alleging the existence of an 'illegal acquisition program' run by a 'secret government within the government' that has been operating for 80 years.\n\nMedia Appearances: Danny Sheehan has become a frequent presence in UAP media, appearing in long interviews on the Richard Dolan Show. His status as a serious attorney with a proven track record gives significant weight to his claims.",
       "group_en": "Historical Figures",
-      "photo": "assets/faces/danny_sheehan.png?v=246727"
+      "photo": "assets/faces/danny_sheehan.png?v=246727",
+      "mediaCaption_en": "Historical Figures"
     },
     {
       "id": "admiral_tim_gallaudet",
@@ -1974,7 +2004,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Retired U.S. Navy officer with the rank of Rear Admiral (Two-Star). He is an oceanographer with a doctorate from the Scripps Institution of Oceanography. His career includes senior leadership positions: he served as Chief of Naval Research, Oceanographer and Navigator of the Navy, and ultimately as Deputy Administrator of NOAA (National Oceanic and Atmospheric Administration) and Acting Administrator under the Trump administration. This unique combination of naval operational experience, scientific leadership and ocean policy authority makes him an exceptionally credible voice, especially regarding UAPs in the maritime domain.\n\nKey Publications & Statements: Admiral Gallaudet has positioned himself as a key advocate for expanding UAP research beyond the aerospace domain and into the transmedium domain (air and sea). He has stated he is 'completely convinced' that UAPs exhibiting advanced capabilities are real. He co-authored a Politico op-ed titled 'The Government Should Tell the Truth About UFOs'. Gallaudet advocates for greater investment in ocean sensors and better integration of Navy and NOAA data to track these objects.\n\nMedia Appearances: Admiral Gallaudet testified at the landmark House Intelligence Committee hearing on UAPs in 2022. He has been a constant presence in serious media, including interviews on NewsNation and appearances on the Weaponized podcast.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/admiral_tim_gallaudet.jpg?v=62337"
+      "photo": "assets/faces/admiral_tim_gallaudet.jpg?v=62337",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "skip_atwater",
@@ -1996,7 +2027,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Former U.S. Army officer and a fundamental figure in the government-controlled remote viewing program, Project Stargate. Atwater served as the unit's Training Director and later became its Commanding Officer. His focus centered on refining remote viewing techniques and exploring the limits of human consciousness for intelligence applications. After his military service, he continued his work at the Monroe Institute, a consciousness research center, where he served as President and Research Director. The institute is famous for developing sound technologies (Hemi-Sync) to induce altered states of consciousness — a tool also used in training remote viewers.\n\nKey Publications & Statements: Atwater is the author of Captain of My Ship, Master of My Soul (2001). In the context of the UAP phenomenon, Atwater has confirmed that Project Stargate was used to investigate UFOs. He has described sessions in which remote viewers, including himself, attempted to perceive the origin, nature and purpose of UFOs.\n\nMedia Appearances: Skip Atwater has appeared in several documentaries and TV series exploring Project Stargate and psychic phenomena, such as The Real X-Men and Third Eye Spies.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/skip_atwater.PNG?v=155822"
+      "photo": "assets/faces/skip_atwater.PNG?v=155822",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "prof_garry_nolan",
@@ -2092,7 +2124,8 @@ window.RDC_DATA = {
           "titulo": "Improved instrumental techniques, including isotopic analysis, applicable to the characterization of unusual materials (Progress in Aerospace Sciences, 2022)",
           "url": "https://doi.org/10.1016/j.paerosci.2021.100788"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "timothy_tyler_d_taylor",
@@ -2132,7 +2165,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Public Revelation through an Academic: 2019 (Identified as 'Tyler D' in Diana Pasulka's book American Cosmic).\n\nProfessional Background: According to Professor Diana Pasulka, who interviewed him extensively using the pseudonym 'Tyler D' for American Cosmic, Taylor is a scientist and engineer who has worked for Department of Defense and NASA contractor entities. His work appears to center on cutting-edge and extremely sensitive technologies. Pasulka describes him as a figure operating at the intersection of official science and unacknowledged special access programs (USAPs). The description strongly suggests an affiliation with what is often called in the UAP community a 'Secret Space Program' or classified space programs operating independently of public civilian entities like NASA.\n\nKey Publications & Statements: Timothy Taylor does not make direct public statements or publish open scientific articles about his most sensitive work. His testimony and perspectives come to us filtered through Diana Pasulka's ethnographic work. According to Pasulka, 'Tyler D' is fundamental to understanding how a new generation of scientists and engineers within the military-industrial complex is approaching the UAP phenomenon — representing the idea that the phenomenon is real, is being seriously studied with significant resources, and is driving a technological revolution in secret.\n\nMedia Appearances: Timothy Taylor does not make public media appearances. His existence and role are known only through the books and interviews of Diana Pasulka.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/timothy_tyler_d_taylor.PNG?v=111664"
+      "photo": "assets/faces/timothy_tyler_d_taylor.PNG?v=111664",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "harald_malmgren",
@@ -2178,7 +2212,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Death and Public Legacy: 2023 (Death); 2017–2023 (Period of his most specific UAP statements).\n\nProfessional Background: High-level economist and geopolitical analyst with exceptional credentials. He served as Special Assistant to President Lyndon B. Johnson and as U.S. Deputy Trade Representative. Malmgren was a prominent international consultant whose clients included foreign governments and multinational corporations. His deep experience at the intersection of politics, economics and national security, together with his access to top governmental circles for decades, positioned him as an unusual and well-connected information source in the later years of his life.\n\nKey Publications & Statements: Although not a central public figure in ufology, Malmgren came to prominence within the community after researcher Richard Dolan revealed private conversations with him. According to Dolan, Malmgren claimed to have first-hand knowledge — through his high-level intelligence contacts — that the UAP phenomenon was absolutely real and of non-human origin. Specifically, Malmgren allegedly stated that a 'mothership' of enormous dimensions was located in the solar system and that several world powers, including the U.S., Russia and China, were aware of its presence. His statements, filtered through Dolan, carried significant weight due to his credible track record in matters of state.\n\nMedia Appearances: Harald Malmgren did not give extensive public interviews on the UAP topic. His impact occurred almost entirely through his private communications with Richard Dolan.",
       "group_en": "Historical Figures",
-      "photo": "assets/faces/harald_malmgren.png?v=311508"
+      "photo": "assets/faces/harald_malmgren.png?v=311508",
+      "mediaCaption_en": "Historical Figures"
     },
     {
       "id": "thomas_townsend_brown",
@@ -2289,7 +2324,8 @@ window.RDC_DATA = {
           "titulo": "Electrokinetic Apparatus (US3187206A, 1965)",
           "url": "https://patents.google.com/patent/US3187206A/en"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "ross_coulthart",
@@ -2389,7 +2425,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Public Immersion in UAP Phenomenon: 2020-2021 (Research for his book 'In Plain Sight' and coverage on NewsNation).\n\nProfessional Background: Award-winning Australian investigative journalist and TV presenter with over 40 years of experience. Known for his work on high-profile investigative programs such as '60 Minutes' in Australia and the BBC. He has won five Logie awards and a Walkley Award, Australia's most prestigious journalism honor. His track record has centered on exposing corruption, organized crime and government scandals.\n\nKey Publications & Statements: Coulthart is the author of the acclaimed book In Plain Sight: An investigation into UFOs and impossible science (2021). This work represents one of the most exhaustive and well-referenced journalistic investigations into the phenomenon in the modern era. He was one of the first journalists, alongside Leslie Kean and Ralph Blumenthal, to extensively interview David Grusch, bringing his stunning claims to a global audience. Coulthart has repeatedly stated that, based on his research, he is convinced that the U.S. government and its contractors possess intact or partially intact craft and that there has been a massive and illegal cover-up that has evaded Congressional oversight for decades.\n\nReality Check and Trump archives coverage: From 2022, Coulthart produced over 46 episodes of the Reality Check program on NewsNation, making it the leading mainstream television program dedicated to the UAP phenomenon. In 2024-2026 he coordinated coverage of the Trump administration's UAP archives, being one of the first journalists to access the war.gov/UFO documents. Coulthart has stated under his own name to have had access to direct witnesses of crash retrieval in multiple countries.\n\nMedia Appearances: Ross Coulthart has become one of the most prominent journalistic voices on the UAP topic. He is a frequent contributor to NewsNation's Reality Check and a regular guest on influential podcasts such as The Joe Rogan Experience and That UFO Podcast.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/ross_coulthart.jpg?v=60292"
+      "photo": "assets/faces/ross_coulthart.jpg?v=60292",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "salvatore_pais",
@@ -2496,7 +2533,8 @@ window.RDC_DATA = {
           "titulo": "Plasma Compression Fusion Device (US20190295733A1, US Navy)",
           "url": "https://patents.google.com/patent/US20190295733A1/en"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "jay_stratton",
@@ -2594,7 +2632,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Jay Stratton worked for the U.S. government for more than thirty-two years, mostly in intelligence: the DIA, Naval Intelligence and naval aviation, among other posts. He took part in the AAWSAP program and was the first director of the Pentagon's UAP Task Force, AARO's predecessor. He retired in 2022 and joined Radiance Technologies.\n\nWhat he says about his work: For years his was a name others mentioned quietly. In October 2026 he published his memoir, Out of the Shadows. In it he maintains that the phenomenon is real and that he studied it officially. He also reports that Jim Ryder, a former Lockheed Martin executive, spoke of twelve craft; Stratton tells this as hearsay.\n\nWhat he says about his home: This is the most personal part. At Skinwalker Ranch he says he saw a triangle and a tall, almost transparent figure. And he claims the phenomenon followed him home: since 2009 his wife, his children and he himself have reportedly seen orbs and creatures he considers non-human, including a grey being at his son's window. In that world it is called the 'hitchhiker effect'.\n\nSkinwalker Ranch: He defends it as a place of the highest interest for research. His comparison is simple: if you want to see aircraft, you go to an air show; if you want to see the phenomenon, you go to Skinwalker.\n\nHow to read it: There is no public evidence of what happened in his home; it is his testimony and his family's. But it comes from the person the Pentagon asked to study this, and it deserves to be taken into account.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/jay_stratton.PNG?v=261968"
+      "photo": "assets/faces/jay_stratton.PNG?v=261968",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "marco_rubio",
@@ -2649,7 +2688,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Senior Republican Senator for the state of Florida, in office since 2011. He holds influential positions including Vice Chairman of the Senate Select Committee on Intelligence and member of the Foreign Relations Committee. These positions, particularly on Intelligence, grant him access to high-level classified information ('briefings') and oversight authority over intelligence agencies and the Department of Defense.\n\nKey Publications & Statements: Senator Rubio has not published books on the topic, but his public statements are among the most significant from the political establishment. In interviews with 60 Minutes and in the documentary The Age of Disclosure, he has made crucial statements. He has confirmed receiving reports from 'credible people' with impressive government and industry credentials who have alleged the existence of non-human artifact recovery programs. He has expressed frustration at the Pentagon's lack of cooperation, stating that there are 'actors within the government who don't want it to be known'. He was a key architect of UAP provisions in the National Defense Authorization Act (NDAA), including the creation of AARO.\n\nHis central argument is one of national security and constitutional oversight: 'If it's something from this world, it's a national security problem. And if it's from another world, it's a national security problem of a different kind, but it's still a national security problem we need to know about.'\n\nMedia Appearances: His 2021 60 Minutes interview was a turning point in bringing Congressional concern to a mass audience. He participated in the documentary The Age of Disclosure and is regularly cited in CNN, NewsNation and Politico reporting.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/marco_rubio.jpg?v=42101"
+      "photo": "assets/faces/marco_rubio.jpg?v=42101",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "jim_semivan",
@@ -2704,7 +2744,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Former senior officer of the Central Intelligence Agency (CIA) with a 25-year career in the clandestine service (Directorate of Operations). Semivan specialized in covert foreign operations, asset handling and counterintelligence. After his CIA retirement, he became co-founder and board member of To The Stars Academy of Arts & Science (TTSA), the vehicle that helped Luis Elizondo and others bring the UAP phenomenon to the mainstream.\n\nKey Publications & Statements: Semivan is co-author of the book Truth (2023) with his wife. In it and in his public statements, he provides a unique perspective that fuses his intelligence experience with a deep personal acceptance of the reality of the phenomenon. He not only confirms that the UAP phenomenon is real and has been of intelligence community interest, but goes further by affirming that it has a fundamental 'paranormal' or 'interdimensional' component. Semivan has recounted personal and family experiences with poltergeist phenomena, apparitions and non-human presences, suggesting that the intelligence behind UAPs may interact with human consciousness and the domestic environment in ways that transcend the merely physical — a position similar to that of Jacques Vallée.\n\nMedia Appearances: Jim Semivan has been a less high-profile figure than other TTSA members, but his appearances carry high impact due to his credentials. He has given in-depth interviews for documentaries and podcasts such as Weaponized and Micah Hanks Program.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/jim_semivan.PNG?v=1253091"
+      "photo": "assets/faces/jim_semivan.PNG?v=1253091",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "sen_kirsten_gillibrand",
@@ -2765,7 +2806,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Democratic Senator for New York State, in office since 2009. She is a senior member of several key committees, including the Armed Services Committee and the Senate Intelligence Committee. This dual membership grants her unique oversight authority over both the military apparatus and intelligence agencies, ideally positioning her to address the UAP phenomenon from a national security and intelligence perspective.\n\nKey Publications & Statements: Senator Gillibrand is the most important legislative architect of the current official UAP investigation framework. In 2021, she drafted and sponsored a historic amendment to the NDAA that, by law, established the All-domain Anomaly Resolution Office (AARO) within the Department of Defense. This amendment not only created the office but granted it broad powers to centralize data collection, investigate reports from any domain (air, sea, space, subsurface land) and require reports to Congress. She has been highly critical of AARO's slowness and initial lack of transparency under Sean Kirkpatrick's direction.\n\nMedia Appearances: Senator Gillibrand has addressed the topic in interviews with media such as CNN and in Armed Services Committee public hearings. Her legislative action has been fundamental in transforming the UAP phenomenon from a peripheral topic of interest into a bureaucratic, funded and permanently supervised Congressional research program.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/sen_kirsten_gillibrand.jpg?v=50163"
+      "photo": "assets/faces/sen_kirsten_gillibrand.jpg?v=50163",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "sen_mike_rounds",
@@ -2812,7 +2854,9 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Republican Senator for South Dakota, in office since 2015. He is a member of the Senate Armed Services Committee and the Senate Select Committee on Intelligence. Like his colleague Kirsten Gillibrand, this dual membership provides him with a unique perspective and oversight authority over both the military and intelligence dimensions of the UAP phenomenon.\n\nKey Publications & Statements: Senator Rounds is known for his firm and bipartisan support for UAP legislation. Together with Senator Gillibrand, he was the main Republican co-sponsor of the amendment that created the All-domain Anomaly Resolution Office (AARO). His backing was fundamental in ensuring broad support and preventing the topic from being seen as a partisan concern. Rounds has repeatedly emphasized the need for a scientific, data-based process to investigate UAPs, stripping the topic of its stigma. He has underlined the importance of determining whether these anomalies represent advanced technology from terrestrial adversaries such as China or Russia.\n\nMedia Appearances: Senator Rounds has addressed the topic in Armed Services Committee hearings and in brief press statements. His role has been that of a bipartisan stabilizer and facilitator, working behind the scenes and through formal legislation to ensure that UAP research has a solid, ongoing foundation within the defense establishment.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/sen_mike_rounds.jpg?v=75465"
+      "photo": "assets/faces/sen_mike_rounds.jpg?v=75465",
+      "mediaCredit_en": "Sen. Rounds - Reality Check, NewsNation and Ross Coulthart",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "brett_feddersen",
@@ -2834,7 +2878,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Imagery Intelligence (IMINT) analyst with more than a decade of experience. He served as Deputy Chief of the Unidentified Aerial Phenomena Group at the Office of the Director of National Intelligence (ODNI). This group was responsible for producing the landmark unclassified report to Congress titled 'Preliminary Assessment: Unidentified Aerial Phenomena' in June 2021, as well as the 2022 update.\n\nKey Publications & Statements: In a 2022 interview with NewsNation journalist Brian Entin, Feddersen described the enormous challenge of his task: dealing with fragmented data, outdated reporting systems and persistent stigma. He confirmed that of the 144 cases reviewed in the 2021 report, only one could be conclusively explained (a deflated balloon). He expressed personal frustration at the lack of a robust, standardized data collection system and the 'culture of secrecy' within agencies that delayed information sharing. His testimony provided unprecedented insight into the real bureaucratic efforts and limitations of the government in understanding the phenomenon.\n\nMedia Appearances: Brett Feddersen's exclusive interview with Brian Entin on NewsNation is his only significant public appearance. This interview was crucial because it showed for the first time the face and heard the voice of one of the government analysts directly responsible for evaluating the UAP phenomenon.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/brett_feddersen.PNG?v=287670"
+      "photo": "assets/faces/brett_feddersen.PNG?v=287670",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "andre_carson",
@@ -2845,7 +2890,7 @@ window.RDC_DATA = {
       "bio": "Carrera Profesional: Representante demócrata por el 7º distrito de Indiana, en el cargo desde 2008. Es miembro de alto rango del Comité Permanente de Inteligencia de la Cámara de Representantes y se desempeñó como Presidente del influyente Subcomité de Contraterrorismo, Contrainteligencia y Contrarrproliferación. Esta posición le otorgó la autoridad para convocar y presidir audiencias de supervisión sobre asuntos de inteligencia, incluido el fenómeno UAP. Carson ha utilizado esta plataforma para presionar por una mayor transparencia y para desafiar la narrativa oficial.\n\nPublicaciones y Declaraciones Clave: El Congresista Carson fue la fuerza impulsora y el presidente de la primera audiencia pública del Congreso sobre OVNIs/UAP en más de 50 años, celebrada en mayo de 2022. En esa audiencia, interrogó a los testigos del Pentágono y dejó claro su frustración con la falta de progreso y transparencia. Carson ha hecho declaraciones contundentes, afirmando que los UAP son un \"asunto de seguridad nacional\" y que el gobierno debe \"desestigmatizar\" el tema para que los pilotos y el personal puedan informar sin miedo. Ha criticado abiertamente la lentitud y opacidad de la Oficina de Resolución de Anomalías (AARO), exigiendo respuestas más claras. En una entrevista con NewsNation, Carson declaró que había sido informado sobre \"actividades interesantes\" en instalaciones nucleares por parte de estos objetos, vinculando implícitamente el fenómeno a la seguridad nuclear. Su enfoque ha sido agresivo y directo, argumentando que el encubrimiento no solo oculta la verdad al público, sino que también impide una evaluación de seguridad nacional adecuada y podría estar permitiendo que adversarios terrestres obtengan ventajas tecnológicas.\n\nApariciones en Medios: André Carson se ha convertido en una de las caras más visibles de la presión congresional sobre UAP. Fue el rostro principal de la audición de 2022, ampliamente cubierta por todos los medios importantes. Ha concedido entrevistas extensas a NewsNation y ha aparecido en programas de noticias y podcasts, donde continúa abogando por una mayor divulgación. Su papel es el de un supervisor legislativo proactivo y desafiante, utilizando su posición en el comité de inteligencia para mantener el tema en la agenda pública y exigir responsabilidad al establishment de defensa e inteligencia.",
       "year": 2022,
       "media": "https://www.youtube.com/watch?v=7gZIGBi3G1s",
-      "mediaCredit": "WISH-TV «IN Focus» — Carson lidera la audiencia UAP (2022)",
+      "mediaCredit": "FOX59 News «IN Focus» — Carson lidera la audiencia UAP (2022)",
       "mediaCaption": "Figura política",
       "blocs": [],
       "videos": [],
@@ -2856,7 +2901,9 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Democratic Representative for Indiana's 7th district, in office since 2008. He is a senior member of the House Permanent Select Committee on Intelligence and served as Chairman of the influential Subcommittee on Counterterrorism, Counterintelligence and Counterproliferation. This position granted him the authority to convene and chair oversight hearings on intelligence matters, including the UAP phenomenon.\n\nKey Publications & Statements: Congressman Carson was the driving force and chairman of the first public Congressional hearing on UFOs/UAPs in over 50 years, held in May 2022. He has made forceful statements, affirming that UAPs are a 'national security matter' and that the government must 'destigmatize' the topic so that pilots and personnel can report without fear. He has been openly critical of AARO's slowness and opacity. In a NewsNation interview, Carson stated he had been briefed on 'interesting activities' at nuclear facilities by these objects, implicitly linking the phenomenon to nuclear security.\n\nMedia Appearances: André Carson has become one of the most visible faces of Congressional pressure on UAPs. He was the primary face of the 2022 hearing, widely covered by all major media.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/andre_carson.jpg?v=59497"
+      "photo": "assets/faces/andre_carson.jpg?v=59497",
+      "mediaCredit_en": "FOX59 News — IN Focus: Carson leads the UAP hearing (2022)",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "jared_moskowitz",
@@ -2878,7 +2925,9 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Democratic Representative for Florida's 23rd district, in office since 2023. Previously served as Director of the Florida Division of Emergency Management (FDEM) under Governor Ron DeSantis, where he managed crises such as the COVID-19 pandemic and hurricanes. In Congress, he is a member of the Committee on Oversight and Accountability, which has broad authority to investigate any matter within federal law jurisdiction.\n\nKey Publications & Statements: Congressman Moskowitz emerged as a surprisingly outspoken and effective voice during the historic House Oversight Committee hearing on UAPs in July 2023. He made forceful statements, suggesting that if the military is hiding UAP programs from Congress, it would be an act of 'treason'. He has been a vocal critic of AARO, calling its early reports inadequate and accusing the Pentagon of lack of cooperation. He has advocated using Congress's appropriations power ('the power of the purse') to force transparency.\n\nMedia Appearances: Jared Moskowitz became a media sensation after the July 2023 hearing, with clips of his intense questioning circulating widely. He has given follow-up interviews to NewsNation. His combative style and position on the powerful Oversight Committee have quickly made him a key figure in the legislative effort.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/jared_moskowitz.jpg?v=67384"
+      "photo": "assets/faces/jared_moskowitz.jpg?v=67384",
+      "mediaCredit_en": "NewsNation — UAP Hearing (Moskowitz questions Grusch)",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "rep_tim_burchett",
@@ -2947,7 +2996,9 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Republican Representative for Tennessee's 2nd district, in office since 2019. He is a member of the House Committee on Oversight and Accountability and the Committee on Transportation and Infrastructure. Burchett is known for his direct, often blunt political style and for positioning himself as an outsider who distrusts the 'Washington establishment', including the Pentagon and the intelligence bureaucracy.\n\nKey Publications & Statements: Congressman Burchett has become one of the loudest and most media-savvy voices in favor of full disclosure. Together with Congressman Matt Gaetz, he was a driving force behind the July 2023 UAP oversight hearing. He has made extremely dramatic claims, repeatedly declaring that the government is involved in a 'massive cover-up' dating back decades and that 'they are lying to us'. He has claimed there exists technology that could 'turn this world upside down' and accuses a 'secret government within the government' of hiding it. His effective slogan is that Americans 'deserve to know the truth'.\n\nMedia Appearances: Tim Burchett is a constant media presence on UAP topics. He is a frequent guest on NewsNation, Fox News and podcasts such as Weaponized. His straightforward and often explosive statements are widely quoted.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/rep_tim_burchett.jpg?v=74696"
+      "photo": "assets/faces/rep_tim_burchett.jpg?v=74696",
+      "mediaCredit_en": "Rep. Tim Burchett - Reality Check, NewsNation and Ross Coulthart",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "john_blitch",
@@ -2987,7 +3038,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Former U.S. Army Colonel and former Defense Advanced Research Projects Agency (DARPA) official, the high-tech research and development arm of the Department of Defense. At DARPA, Blitch directed pioneering programs in autonomous robotics for search and rescue in collapsed urban environments. Before that, he had a long career in Army Special Forces, including the Green Berets, where he participated in high-risk operations and developed expertise in cutting-edge tactical technologies.\n\nKey Publications & Statements: Blitch came to prominence in the UAP community after a 2023 interview with journalist Ross Coulthart. He revealed that during his time at DARPA in the early 2000s, he was approached by an anonymous intelligence community contractor who offered him access to extremely advanced technology, of non-human origin, for study and reverse engineering. Blitch claimed to have declined the offer because he felt he lacked the appropriate expertise and was suspicious of the contact's motivations. His testimony is significant because it comes from a DARPA official with verifiable credentials, who claims that the existence of such programs and technology is not only real, but an 'open secret' among certain elite circles within the military-industrial complex.\n\nMedia Appearances: John Blitch's interview with Ross Coulthart is his main public appearance on the topic, and had high impact due to its provenance.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/john_blitch.PNG?v=557394"
+      "photo": "assets/faces/john_blitch.PNG?v=557394",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "jake_barber",
@@ -3093,7 +3145,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Who he is: Jake Barber is a U.S. Air Force veteran who came to public attention in January 2025, in an interview with Ross Coulthart on NewsNation. He says that his official job was aircraft mechanic, that this was a cover, and that he later worked as a helicopter pilot for contractors who recovered objects.\n\nWhat he said: He claims to have taken part in the retrieval, slung on a cable beneath the helicopter, of a white egg-shaped object that did not look man-made. NewsNation broadcast a video said to show it. There is no official confirmation. He later founded Skywatcher, a group that tries to attract and film UAP.\n\nHe now works for Congress: Since autumn 2026 he has been senior UAP adviser to Representative Eric Burlison, the post David Grusch left. That changes the weight of his words: he is no longer just a television witness, but part of a member of Congress's team.\n\nMaterial 1 and material 2: In December 2026, on Burlison's official channel, he explained that the office has asked a long list of agencies, laboratories and companies, among them Battelle, MITRE, Raytheon and the Walter Reed institute, to preserve any documents on two alleged materials. The first would be biological, shaped like a white egg or sphere, with a chemistry unlike that of known life. The second, a clear liquid said to act on the first at a distance, with levitation effects in tests.\n\nHow to read it: Barber always speaks of information received, not of verified facts, and makes clear that failing to answer a letter proves nothing. These are requests to preserve papers, not proven accusations. But if any of it were confirmed, the consequences would be immense.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/jake_barber.PNG?v=109153"
+      "photo": "assets/faces/jake_barber.PNG?v=109153",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "karl_nell",
@@ -3186,7 +3239,9 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Former U.S. Army Colonel (retired) with a distinguished career including service as an Aviation Support Battalion Commander. After his military retirement, Nell developed a successful executive career in the aerospace and defense sector, holding senior positions at companies such as Bell Flight (Textron) and L3Harris Technologies, specializing in advanced concepts and business development for next-generation systems.\n\nKey Publications & Statements: Karl Nell rose to prominence not through direct public statements, but by being identified by journalist Leslie Kean as one of the people who vouched for David Grusch's claims before the Intelligence Community Inspector General (ICIG). Nell worked alongside Grusch in the Pentagon's UAP Task Force in 2021-22, as the Army's liaison. He was not his supervisor at the NGA. He described him as 'beyond reproach'. He has since gone further in public: he says he has 'zero doubt' that a non-human intelligence is interacting with humanity, and advocates an orderly, legislated 'controlled disclosure'.\n\nThe UAP Campaign Plan: Colonel Nell is arguably the most explicit figure in articulating a disclosure roadmap. At the Sol Foundation 2024 symposium he presented a '5-phase UAP Campaign Plan' with a horizon through October 2030, distinguishing between 'controlled disclosure' (ordered process with democratic oversight) and 'catastrophic disclosure' (mass leak or adversarial action that could create panic or institutional chaos). He technically distinguishes between UAP (Unidentified Aerial Phenomenon) and TNO (Temporarily Non-attributed Object), arguing that most sightings are TNOs, but those with impossible characteristics are genuine UAPs.\n\nMedia Appearances: His support for Grusch was first reported in The Debrief, in the article by Leslie Kean and Ralph Blumenthal. His speech at the 'SOL' conference was covered by specialist media.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/karl_nell.PNG?v=1034611"
+      "photo": "assets/faces/karl_nell.PNG?v=1034611",
+      "mediaCredit_en": "Col. Karl Nell — La Otra Dimensión OVNI",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "peter_levenda",
@@ -3232,7 +3287,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Author and researcher specializing in occult history, politics, comparative religions and anomalous phenomena. He is known for his monumental Sinister Forces trilogy, which traces a 'hidden history' of the United States. Levenda has an academic background in Eastern religions and has conducted extensive fieldwork around the world investigating cults, magic and esoteric traditions.\n\nKey Publications & Statements: Levenda is co-author, together with Jacques Vallée, of the foundational book Trinity: The Best-Kept Secret (2021). In this work, they investigate an alleged UFO incident with artifact recovery that supposedly occurred in the New Mexico desert in August 1945, two years before the famous Roswell incident. Through meticulous investigation of declassified military documents, witness testimonies and historical analysis, they build a compelling case that the U.S. government recovered a crashed craft near the site of the first atomic test, the 'Trinity Test'. Their thesis is that this event, not Roswell, was the true starting point of the modern cover-up and established an early and deep link between the phenomenon, the atomic project and intelligence operations.\n\nMedia Appearances: Peter Levenda has been interviewed on numerous podcasts and documentaries exploring the deeper and more conspiratorial aspects of the UAP phenomenon. His work has redefined the accepted timeline of the cover-up.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/peter_levenda.PNG?v=1143883"
+      "photo": "assets/faces/peter_levenda.PNG?v=1143883",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "angela_ford",
@@ -3280,7 +3336,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Professional Background: Former military remote viewer (Psychic) for the U.S. Army's STARGATE Program. She served at Fort Meade, Maryland, from the late 1980s to the early 1990s. Her recruitment was unconventional: following a near-death experience in her teens, she began having spontaneous psychic capabilities and intense premonitory dreams, which eventually led military personnel to locate and recruit her directly for the secret program.\n\nKey Publications & Statements (2025): In her 2025 interview, Ford offered unprecedented operational details and confirmed the direct link between STARGATE and UFO/UAP investigation. She confirmed explicitly that a significant portion of her missions in STARGATE were dedicated to UFO/UAP targets — assigned coordinates to 'visit' and describe crashed or intact craft, their interiors, technology and, critically, their occupants. She described a variety of beings, including classic 'Greys', but also interdimensional entities she perceived more as 'consciousnesses' or 'energy packets' than conventional biological life forms. She also revealed that a faction within or affiliated with these programs (referred to as '3I' or 'Intelligence/Interdimensional Interface Initiative') was deeply interested in what she called 'Soul Work', using remote viewing and channeling techniques to interact with these non-human intelligences (NHI) with the stated goal of accelerating human consciousness evolution.\n\nMedia Appearances: Her 2025 interview on the 'DEBRIEFED — An AREA52 Podcast' is currently her most complete and revealing public testimony.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/angela_ford.PNG?v=1597543"
+      "photo": "assets/faces/angela_ford.PNG?v=1597543",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "dr_robert_irving_sarbacher",
@@ -3312,7 +3369,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Key Testimony: 1950 (initial statement to Canadian engineer Wilbert Smith) and 1983 (signed letter to researcher William Steinman confirming the substance of his testimony).\n\nProfessional Background: American physicist (1907-1986), former student of Albert Einstein at the Institute for Advanced Study, Dean of the Graduate School of Georgia Institute of Technology and consultant to the Research and Development Board (RDB) of the Department of Defense under the Truman administration in the late 1940s and early 1950s. His access to classified programs from the immediate post-World War II era was extensive and verifiable through his RDB card.\n\nKey Statements: In 1950, Sarbacher confirmed to Canadian engineer Wilbert B. Smith — director of the Canadian government's Project Magnet — that UFOs were 'the most highly classified subject in the U.S. Government, rating even higher than the H-bomb', and that a small group led by Dr. Vannevar Bush was studying them in secret. Smith documented that conversation in his famous 'Top Secret Memorandum to the Canadian Government' (November 21, 1950) — one of the oldest documents in the modern disclosure corpus. In a signed 1983 letter to researcher William Steinman, Sarbacher confirmed that recovered materials were 'extremely light and very hard' and that recovered beings appeared 'to be constructed like insects' — with low mass to withstand the brutal accelerations of their craft.\n\nRelevance to UAP: Sarbacher is the first high-ranking witness to confirm in life and in writing the existence of a government group dedicated to the UAP phenomenon. His testimony is the documentary link connecting the Manhattan Project apparatus (Bush, Walker, Forrestal) with the subsequently described MJ-12 group.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/dr_robert_irving_sarbacher.PNG?v=85270"
+      "photo": "assets/faces/dr_robert_irving_sarbacher.PNG?v=85270",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "arthur_stansel_jr_fritz_werner",
@@ -3334,7 +3392,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Key Testimony: May 1953 (documented presence at the Kingman crash site); 1970s-1990s (gradual revelations under the pseudonym 'Fritz Werner'); before his death he signed a statement with his real name.\n\nProfessional Background: American aerospace engineer with security clearances from the Air Force Materiel Command (AMC) at Wright-Patterson AFB. He worked documentably under Dr. Eric Wang, director of the Special Studies Department repeatedly linked by witnesses to disc reverse-engineering programs. His immediate supervisor during the Kingman incident was Dr. Ed Doll, director of Project Upshot-Knothole — the series of 11 nuclear detonations in Nevada in 1953.\n\nKey Statements: In May 1953, Stansel was transported by bus with blacked-out windows along with 15 AEC specialists to the Kingman, Arizona site. There he observed an oval craft approximately 9 meters in diameter, in brushed aluminum, with no visible damage despite being 50 cm sunk in sand after impacting at approximately 1,200 mph. In a guarded tent he described a humanoid approximately 1.2 meters tall, with dark brown skin, large eyes, small mouth and a silvery metallic suit — a description consistent, according to UAP Gerb, with at least three additional independent witnesses. Stansel signed a non-disclosure agreement and did not speak of the event for decades; he revealed the details first under the pseudonym 'Fritz Werner' to researcher Raymond Fowler, and before his death signed a public statement with his real name.\n\nRelevance: Stansel's testimony is the strongest case in the corpus of 'minor Roswells' precisely because it combines verifiable identity, documented institutional context (AMC under Wang, Doll, Upshot-Knothole) and internal consistency over decades.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/arthur_stansel_jr_fritz_werner.PNG?v=1969231"
+      "photo": "assets/faces/arthur_stansel_jr_fritz_werner.PNG?v=1969231",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "coronel_philip_j_corso",
@@ -3397,7 +3456,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Key Testimony: 1961-1963 (service on the Army's Foreign Technology Desk); 1997 (publication of The Day After Roswell).\n\nProfessional Background: Lt. Colonel Philip J. Corso (1915-1998) was a U.S. Army veteran with service on General Eisenhower's Eastern Special Staff in Italy during World War II, intelligence officer in the Korean War, National Security Council member under Eisenhower, and subsequently director of the Foreign Technology Desk of the Army's Research and Development Division between 1961 and 1963 under General Arthur Trudeau. His military record is fully verifiable through Pentagon public archives.\n\nKey Statements: In his book The Day After Roswell (1997, co-written with William J. Birnes), Corso claimed to have been responsible for distributing to private contractors — Bell Labs, IBM, Hughes Aircraft, Dow Corning — artifacts recovered from the Roswell incident, presenting them as 'foreign technology' so that the results could be commercialized without revealing the true origin. He thus attributed to this controlled 'technology seeding' program the emergence of transistors, fiber optics, integrated circuits, Kevlar fibers, lasers and night vision. Corso described having personally seen the body of an extraterrestrial being — grey, thin arms, different head — which he filed as an unknown biological entity.\n\nRelevance to UAP: Corso's claims are the most controversial in the military UAP corpus. They have been challenged by Jacques Vallée (integrated circuits timeline), John B. Alexander (NVG night vision) and Stanton Friedman (methodology). No documents from Trudeau's Foreign Technology Desk confirming the program have been recovered. And some dates do not fit: the transistor was presented in December 1947, after years of known research at Bell Labs, while Corso places his distribution of technology from 1961 onwards. His military career is real, which is why many find it hard to believe he made it all up. One thing does not settle the other: a genuine record does not verify the story. His technology seeding thesis resembles what some recent whistleblowers describe, which keeps it alive, though without documentary confirmation. Corso died in 1998, the year after publishing his book.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/coronel_philip_j_corso.jpg?v=50538"
+      "photo": "assets/faces/coronel_philip_j_corso.jpg?v=50538",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "michael_herrera",
@@ -3467,7 +3527,8 @@ window.RDC_DATA = {
       "role_en": "",
       "bio_en": "Year of Key Testimony: 2009 (incident in Sumatra, Indonesia); 2023-2025 (public testimonies before Senate, House and AARO/Arrow).\n\nProfessional Background: Michael Herrera is a veteran of the U.S. Marine Corps Marine Expeditionary Unit (MEU), with operational deployment in the Pacific during Operation Sahayog Kala 2009: a humanitarian disaster response mission following the West Sumatra earthquake in Indonesia. His unit was assigned to evacuation and reconnaissance operations from the USS Denver (LPD-9). Herrera has presented verifiable military documentation of his service and presence in the operation from September 30 to October 2, 2009.\n\nKey Statements: On patrol on a hill in the interior of Sumatra, Herrera and his team of four Marines spotted a large multi-sided UAP craft, color-shifting in vegetation, while being loaded with supplies by unidentified contractor operators wearing ballistic helmets but no recognizable national uniforms. When the team was detected, the operators threatened them at gunpoint and forced them to withdraw. Herrera filed a formal complaint with Arrow/AARO under director Sean Kirkpatrick, who — according to Herrera — only asked three identical questions about the operators and never followed up. The Arrow historical report deliberately misrepresented his testimony. He was subsequently contacted by a CIA NOC (Non-Official Cover) through Dr. Steven Greer, who flew him to a secret meeting to deliver additional documentation about the identity of the operators.\n\nRelevance to UAP: Herrera's testimony is one of the most relevant for understanding the role of unbranded private contractors in UAP logistics operations outside U.S. territory. His case is also a documented example of the pattern of witness testimony manipulation by AARO under Kirkpatrick — a pattern confirmed by Matthew Brown, Dylan Borland and David Grusch.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/michael_herrera.PNG?v=1042068"
+      "photo": "assets/faces/michael_herrera.PNG?v=1042068",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "beatriz_villarroel",
@@ -3547,7 +3608,8 @@ window.RDC_DATA = {
           "titulo": "Transients in the Palomar Observatory Sky Survey (POSS-I) may be associated with nuclear testing and reports of UAP (Scientific Reports, 2025)",
           "url": "https://www.nature.com/articles/s41598-025-21620-3"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "matthew_brown",
@@ -3648,7 +3710,8 @@ window.RDC_DATA = {
       "role_en": "The Whistleblower of the Program Under the White House",
       "bio_en": "Who he is: Matthew Brown is a former U.S. national security official who served in the Office of the Secretary of Defense (OSD), the Under Secretary of Defense for Intelligence and Security, and the State Department, with TS/SCI clearances and experience in weapons of mass destruction intelligence.\n\nWhat he discovered: In 2024, while performing routine organization of mislabeled archives on a shared server across OSD offices, Brown says he accidentally discovered an unacknowledged Special Access Program (USAP) called 'Immaculate Constellation', which systematically collects and segregates UAP/NHI data from multiple intelligence platforms using AI. Brown documented the program in a seven-body-of-evidence report and escalated it to his superiors. The response, he says, was an order to delete the files.\n\nPublic disclosure: Brown came forward through journalist Michael Shellenberger (Public) and through extensive interviews with Jeremy Corbell and George Knapp on Weaponized. His most institutionally disturbing claim: Immaculate Constellation operates under the NSC / White House, not under the DoD, which would place it outside the Pentagon's budget jurisdiction and much of Congress's. The Pentagon replied that it has no record, present or historical, of a program by that name.\n\nEvidence level: testimony from a named person with a verifiable career, and a report entered into the Congressional record. No public document confirms the program.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/matthew_brown.PNG?v=207614"
+      "photo": "assets/faces/matthew_brown.PNG?v=207614",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "james_lacatski",
@@ -3731,7 +3794,8 @@ window.RDC_DATA = {
       "role_en": "The 'Doctor of Disclosure' Who Directed the Real UAP Program",
       "bio_en": "Who he is: Dr. James Lacatski is a former intelligence official and rocket scientist from the Defense Intelligence Agency (DIA). He is the creator and director of the Advanced Aerospace Weapon System Applications Program (AAWSAP), the largest-budgeted recognized modern government UAP program: $22 million, active between 2008 and 2012. The name 'AATIP' was actually an alias used for security reasons — AAWSAP is the real program.\n\nWhat he did: Under Lacatski's direction, the program investigated the Tic Tac incident (USS Nimitz), multiple UAP intrusions at U.S. military bases, and centralized scientific research on Skinwalker Ranch for years. In 2021 he published together with Colm Kelleher and George Knapp the book Skinwalkers at the Pentagon: An Insiders' Account of the Secret Government UFO Program, considered by investigative journalism to be the first book written from inside by a former federal UAP program director. In 2024 he published Future Visions with the same co-authors.\n\nWhy it matters: Lacatski represents the first public confirmation by a former federal UAP program director that the United States possesses craft of unknown origin — and of having personally entered one of them. His technical-scientific profile (PhD in Engineering) makes the testimony very difficult to dismiss as sensationalism.\n\nEvidence level: ✅ 5 Confirmed — book published 2021, DIA profile verifiable; claims about recovered craft: 🟢 4 Partially verifiable.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/james_lacatski.PNG?v=576813"
+      "photo": "assets/faces/james_lacatski.PNG?v=576813",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "kevin_knuth",
@@ -3777,7 +3841,8 @@ window.RDC_DATA = {
           "titulo": "Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles (Entropy, 2019)",
           "url": "https://doi.org/10.3390/e21100939"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "almirante_thomas_wilson",
@@ -3839,7 +3904,8 @@ window.RDC_DATA = {
       "role_en": "The DIA Deputy Director Who Was Denied Access",
       "bio_en": "Vice Admiral Thomas Wilson served as Director of the Defense Intelligence Agency (DIA) from 1999 to 2002. He is the subject of the 'Wilson-Davis Memo' — a set of notes attributed to physicist Eric Davis describing a meeting between the two on October 16, 2002, inside a car in Las Vegas.\n\nThe Wilson-Davis Memo: According to the notes, in 1997, when Wilson was head of intelligence (J-2) for the Joint Staff, he found a classified program on recovered craft held by a private contractor, and was denied access despite his position.\n\nAuthenticity Debate: Wilson denies the 2002 meeting and has called the notes fiction. What he does acknowledge is a different, earlier meeting: a 1997 conversation at the Pentagon with astronaut Edgar Mitchell and Steven Greer about UFOs. In 2023 he added that he would testify if Congress called him. Davis, for his part, has spoken in recent interviews of 'the circumstances' in which the admiral gave him information, and in March 2026 described the scene in more detail. The document was entered into the Congressional record on May 17, 2022, which gives it visibility but does not prove it is authentic.\n\nRelevance: If authentic, the Wilson-Davis memo is one of the most significant documents in the modern disclosure corpus: the intelligence chief of the Joint Staff discovering a UAP program that blocked even his access, describing the exact mechanisms (SAP contractor structure) by which programs could operate outside presidential and Congressional oversight.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/almirante_thomas_wilson.jpg?v=63117"
+      "photo": "assets/faces/almirante_thomas_wilson.jpg?v=63117",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "edgar_mitchell",
@@ -3871,7 +3937,8 @@ window.RDC_DATA = {
       "role_en": "The Apollo 14 Astronaut, Keeper of the Wilson-Davis Memo",
       "bio_en": "Professional Background: NASA astronaut and sixth person to walk on the Moon (Apollo 14, 1971). After his NASA career, Mitchell founded the Institute of Noetic Sciences (IONS) to study consciousness and paranormal phenomena.\n\nKey Statements: Mitchell became one of the most prominent credentialed advocates for UAP reality, stating publicly that the Roswell crash was real and that the U.S. government has been covering up extraterrestrial contact for decades. He claimed to have been briefed by former intelligence officers about ongoing UAP programs.\n\nThe Wilson connection: In 1997 Mitchell met Admiral Thomas Wilson at the Pentagon, together with Steven Greer, to talk about UFOs. In 2008 he told Larry King (CNN) that a vice admiral, whom he did not name in that clip, had looked for the program and been told he had no need to know. It was Mitchell who said this; Wilson denies it. The notes known as the Wilson-Davis Memo surfaced among Mitchell's papers after his death.\n\nRelevance: Edgar Mitchell represents the 'astronaut credibility' dimension of the disclosure movement: one of the most rigorously selected and trained individuals in human history, who used his remaining years and credibility to publicly advocate for disclosure.",
       "group_en": "Historical Figures",
-      "photo": "assets/faces/edgar_mitchell.jpg?v=75905"
+      "photo": "assets/faces/edgar_mitchell.jpg?v=75905",
+      "mediaCaption_en": "Historical Figures"
     },
     {
       "id": "john_e_mack",
@@ -3942,7 +4009,8 @@ window.RDC_DATA = {
       "role_en": "The Harvard Psychiatrist Who Paid for Taking Abductions Seriously",
       "bio_en": "Professional Background: Professor of Psychiatry at Harvard Medical School and Pulitzer Prize winner (A Prince of Our Disorder, 1977). Founded the Program for Extraordinary Experience Research (PEER) at Harvard in 1993. He died in September 2004 in London, struck by a drunk driver, while attending a conference on T. E. Lawrence.\n\nKey Publications & Statements: Mack's books Abduction: Human Encounters with Aliens (1994) and Passport to the Cosmos (1999) presented his clinical analysis of over 200 'experiencers' — individuals who reported alien abduction. Rather than dismissing these accounts as delusion or fabrication, Mack treated them as genuine experiences deserving rigorous phenomenological investigation, while carefully distinguishing between the reality of the experience and its ultimate ontological nature.\n\nHarvard Review: Mack's research triggered an unprecedented review by Harvard Medical School in May 1994, months before the Ruwa case. Among those who defended him was attorney Daniel Sheehan, who made the case public to rally support; the leak troubled Mack, who eventually let him go, although Sheehan still stands by that defence. After 14 months, the Dean of the Medical School sent him a letter reaffirming his academic freedom — the only documented case of Harvard attempting to discipline a tenured professor for the subject matter of their research. The committee also criticised aspects of his method, especially his use of hypnosis. Many saw the outcome as a vindication.\n\nRelevance: John Mack represents the entry of first-tier academic psychiatry into serious engagement with the abduction phenomenon — and the institutional resistance that serious engagement provoked. His Ruwa, Zimbabwe investigation (1994) included one-on-one interviews with several of the children and remains a key reference on a collective contact experience.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/john_e_mack.jpg?v=17637"
+      "photo": "assets/faces/john_e_mack.jpg?v=17637",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "anna_paulina_luna",
@@ -4042,7 +4110,8 @@ window.RDC_DATA = {
       "role_en": "The Congresswoman Who Coordinated the Trump Declassification",
       "bio_en": "Republican Representative for Florida's 13th district, in office since 2023. Air Force veteran and member of the House Oversight Committee. Luna has been one of the most aggressive Congressional advocates for full UAP disclosure, co-leading with Tim Burchett and Eric Burlison the effort to access classified UAP sites and documents.\n\nKey Actions: Luna was part of the delegation of Representatives who visited a classified UAP-related site in 2024 (the visit confirmed by Eric Burlison), and who Jeremy Corbell interviewed after the visit. She has been outspoken about the existence of classified programs beyond Congressional oversight, framing the issue as a matter of constitutional accountability — Congress's right to know what the executive branch is doing with taxpayer funds. In 2026 she said she had coordinated the launch of war.gov/UFO with the executive, and she chairs the House task force on declassification, which held the hearing of September 9, 2025.\n\nRelevance: As a military veteran (Air Force) and member of the oversight committee, Luna combines personal military credibility with institutional oversight authority — making her part of the most credible congressional bloc on UAP issues.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/anna_paulina_luna.jpg?v=73781"
+      "photo": "assets/faces/anna_paulina_luna.jpg?v=73781",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "eric_burlison",
@@ -4136,7 +4205,8 @@ window.RDC_DATA = {
       "role_en": "The Legislator Who Brought Grusch On as a Congressional Advisor",
       "bio_en": "Republican Representative for Missouri's 7th district, in office since 2023. Member of the House Oversight Committee and one of the most active Congressional advocates for UAP disclosure.\n\nKey Actions: Burlison confirmed in 2024 that he and other Representatives visited a classified UAP-related site, the visit subsequently detailed in interviews with Jeremy Corbell. He also brought David Grusch on as Special Advisor to the House Oversight Committee staff in 2025 — the first time a UAP whistleblower has been formally incorporated into the Congressional oversight apparatus.\n\n2026: Since autumn Jake Barber has held the adviser's post Grusch left. On his visits to military facilities Burlison asked for Salvatore Pais by name, at Naval Air Station Patuxent River. He has not claimed to have found craft on those visits.\n\nSignificance: Burlison represents the institutionalisation of disclosure advocacy within Congress: moving from hearings and statements to direct access and staff appointments that give whistleblowers formal legislative standing.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/eric_burlison.jpg?v=69408"
+      "photo": "assets/faces/eric_burlison.jpg?v=69408",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "kirsan_ilyumzhinov",
@@ -4168,7 +4238,8 @@ window.RDC_DATA = {
       "role_en": "The Sitting Leader Who Declared 'I Was Invited by Aliens'",
       "bio_en": "President of the Republic of Kalmykia (Russia, 1993–2010) and President of the World Chess Federation (FIDE, 1995–2018). In 2010, Ilyumzhinov gave an interview on Russian state television in which he described being abducted by aliens from his Moscow apartment in 1997 — a claim he maintained consistently in subsequent interviews. He described being taken aboard a craft, communicating with beings in yellow spacesuits, and being returned to his apartment.\n\nSignificance: While abduction claims from politicians are not uncommon, Ilyumzhinov's case is notable for his sustained public position, the lack of apparent commercial motivation, and the fact that he was a sitting head of government at the time of the alleged event. The Russian state media context — where such statements would normally be career-ending — adds to the peculiarity of his claim.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/kirsan_ilyumzhinov.jpg?v=62623"
+      "photo": "assets/faces/kirsan_ilyumzhinov.jpg?v=62623",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "haim_eshed",
@@ -4216,7 +4287,8 @@ window.RDC_DATA = {
       "role_en": "The Israeli General Who Spoke of the 'Galactic Federation'",
       "bio_en": "Former Israeli space security chief (2000–2011) and founder of Israel's satellite intelligence program. In December 2020, he made extraordinary statements in an interview with Yedioth Ahronoth and subsequently in his book The Universe Beyond the Horizon: that the United States and Israel have been in contact with an extraterrestrial 'Galactic Federation', that there is a secret underground base on Mars shared between U.S. astronauts and alien representatives, and that Donald Trump had been on the verge of revealing extraterrestrial contact but was asked not to by the aliens themselves.\n\nAssessment: Eshed's credentials (professor at Technion, Israel's MIT equivalent; decades of classified space security work) make him difficult to dismiss outright. However, his claims go significantly further than any other credentialed figure in the corpus. The UAP research community has treated his statements with caution, noting the age and health context of the interview, while acknowledging that his background gives them more weight than similar claims from civilian sources.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/haim_eshed.jpg?v=48109"
+      "photo": "assets/faces/haim_eshed.jpg?v=48109",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "nick_pope",
@@ -4256,7 +4328,8 @@ window.RDC_DATA = {
       "role_en": "The British MoD's 'Real X-Files Agent'",
       "bio_en": "Professional Background: Former British civil servant who worked for the UK Ministry of Defence (MoD) from 1985 to 2006. From 1991 to 1994, he ran the MoD's UFO project — the office responsible for investigating and responding to UFO reports from British military personnel and the public.\n\nKey Publications & Statements: Pope is the author of several books including Open Skies, Closed Minds (1996), which details his government UFO investigations, and The Uninvited (1997). During his tenure at the MoD, Pope investigated hundreds of UFO reports and became personally convinced that some represented genuinely unexplained phenomena that warranted serious official investigation. After leaving the MoD, he became a prominent media commentator on UFOs and UAPs.\n\nRelevance: Nick Pope is significant as the most prominent former Western government official to publicly state, while still in a credible position, that some UFO cases are genuine and unexplained. His MoD background gives him institutional credibility in the UK context equivalent to what Elizondo provides in the U.S. context. He is particularly associated with the Rendlesham Forest incident, for which he has been a consistent advocate of serious investigation.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/nick_pope.PNG?v=1047979"
+      "photo": "assets/faces/nick_pope.PNG?v=1047979",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "russell_targ",
@@ -4309,7 +4382,8 @@ window.RDC_DATA = {
           "titulo": "Information transmission under conditions of sensory shielding (Nature, 1974)",
           "url": "https://www.nature.com/articles/251602a0"
         }
-      ]
+      ],
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "roberto_pinotti",
@@ -4341,7 +4415,8 @@ window.RDC_DATA = {
       "role_en": "The Dean of Italian Ufology and the 1933 Magenta Case",
       "bio_en": "Professional Background: Italian UFO researcher and president of the Centro Ufologico Nazionale (CUN), Italy's national UFO research centre. He is considered the dean of Italian ufology, with over 60 years of investigation.\n\nKey Contribution: In 1996, Pinotti received an envelope bearing the seal of the Kingdom of Italy's Senate containing documents he claims are originals from Mussolini's fascist regime relating to the 1933 Magenta crash: three telegrams from the Stefani agency ordering total silence on a UAP crash, the RS/33 cabinet protocol, and the team organisational chart (Mussolini, Ciano, Balbo, astronomer Cecchini). Forensic analysis by the Tribunal of Como confirmed the paper, ink and handwriting as authentic to the period.\n\nSol Foundation Testimony: In 2021, at a Sol Foundation conference, Pinotti presented his analysis of the Magenta case, connecting it to Luis Elizondo's statement that he had seen authentic Mussolini-era documentation about the event through his intelligence sources.\n\nRelevance: Pinotti is the primary source for the 1933 Magenta case — the oldest documented UAP recovery in the corpus — and represents the European dimension of UAP research that the predominantly American-focused mainstream narrative tends to overlook.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/roberto_pinotti.png?v=228208"
+      "photo": "assets/faces/roberto_pinotti.png?v=228208",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "tim_phillips",
@@ -4404,7 +4479,9 @@ window.RDC_DATA = {
       "role_en": "Kirkpatrick's Successor at the Head of AARO",
       "bio_en": "Tim Phillips is a UAP researcher and investigator known for his work documenting cases in the United Kingdom and his analysis of historical British UAP incidents. He has contributed to multiple UAP documentaries and research publications, focusing particularly on military encounter cases from the UK's Cold War-era classified files.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/tim_phillips.PNG?v=642634"
+      "photo": "assets/faces/tim_phillips.PNG?v=642634",
+      "mediaCredit_en": "Tim Phillips (former Acting Director of AARO) — UAP Revelations",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "michael_shellenberger",
@@ -4451,7 +4528,8 @@ window.RDC_DATA = {
       "role_en": "The Journalist Who Revealed Immaculate Constellation",
       "bio_en": "Who he is: Michael Shellenberger is an investigative journalist and author known for his work on 'The Twitter Files' (2022-2023) and his publication Public. In 2024 he became the primary communication channel for whistleblower Matthew Brown's allegations about the 'Immaculate Constellation' program.\n\nThe role with Brown: Shellenberger received and published Brown's report, verified his credentials and DoD track record, and coordinated coverage with Jeremy Corbell and George Knapp (Weaponized). The Department of Defense confirmed in November 2024 that it was investigating Brown's allegations — in part as a result of the public pressure generated by Shellenberger's publication.\n\nEvidence level: ✅ 5 Confirmed — verifiable journalist; DoD confirmation of the investigation.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/michael_shellenberger.jpg?v=43178"
+      "photo": "assets/faces/michael_shellenberger.jpg?v=43178",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "david_icke",
@@ -4483,7 +4561,8 @@ window.RDC_DATA = {
       "role_en": "The Figure Who Points in a Direction — Between Truth and Speculation",
       "bio_en": "Who he is: David Icke (1952-) was a BBC sports commentator before beginning, from the early 1990s, an extraordinarily singular career as a researcher and communicator of theories about hidden powers, global elites and aliens in positions of power. He has written over 20 books, filled stadiums worldwide and reached audiences of tens of millions.\n\nThe grain and the chaff: Icke's work presents a fundamental tension. On one hand, he was a pioneer in pointing to the existence of financial and political elites acting outside democratic systems, the reality of mind control programs, mass surveillance and the existence of concealed phenomena — themes that have been partially verified over time. On the other hand, his more specific claims (reptilians disguised as humans, certain names of public figures) lack evidential support and have generated controversy for their possible antisemitic implications, which he denies.\n\nReDescubriendo presents David Icke as a figure who has dedicated decades to pointing out that 'there is something real behind the curtain' — an alarm that points in a valid direction even if the definition of what is behind it is highly speculative. The editorial position of ReDescubriendo does not endorse his more controversial positions.\n\nEvidence level: 🟨 3 Plausible-debatable — claims about hidden powers; 🟧 2 Speculative — claims about specific identities of public figures.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/david_icke.jpg?v=45251"
+      "photo": "assets/faces/david_icke.jpg?v=45251",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "jordan_jozak",
@@ -4505,7 +4584,8 @@ window.RDC_DATA = {
       "role_en": "The Boy from the Program",
       "bio_en": "Testimony given: 2026 (exclusive interview with American Alchemy / Jesse Michels).\n\nWho he is: A witness who claims to have been recruited as a child into a classified UAP program. He describes being pulled out of the public school system for years and placed in a 'gate classroom', subjected to experiments involving a sedative 'pink drink'.\n\nThe breaking point (January 2023): After surviving a suicide attempt, his memories began to break through as traumatic, PTSD-like flashbacks. He describes the experience as 'Jason Bourne meets Stranger Things'.\n\nThe exploited ability: shifting his consciousness into UAP craft and piloting them with thought —a mind-machine interface—; the program's goal was allegedly to digitize his brain signals to create a reproducible neural interface. He also mentions a 'reliquary': a crystal orb that seemed conscious and adapted its internal structure when observed.\n\nHow to treat it: Extraordinary and impossible-to-verify material; it connects UAP technology with consciousness. Testimony on the record.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/jordan_jozak.PNG?v=736810"
+      "photo": "assets/faces/jordan_jozak.PNG?v=736810",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "aldo_rebelo",
@@ -4544,7 +4624,8 @@ window.RDC_DATA = {
       "role_en": "Former Defense Minister of Brazil",
       "bio_en": "Position: Former Defense Minister of Brazil (2015–2016). Before that he presided over the Chamber of Deputies and held other ministries. In 2026 he sought the presidency, although he did not end up on the ballot. It matters for credibility: he is a serious political figure, with decades at the center of power.\n\nHis acknowledgment: In a conversation with American Alchemy (Jesse Michels), he said plainly that the phenomenon is real. Few former defense ministers have gone that far in public.\n\nColares and Operation Prato (1977): He accepted the accounts of the 'Chupa-Chupa' in Colares, Pará, where villagers said luminous objects fired beams of light at them, causing burns and anemia, officially investigated by the Brazilian Air Force in Operation Prato.\n\nVarginha (1996): He claimed that something landed, that creatures with oily skin and red eyes were recovered, and that at least one was treated by a neurosurgeon. That is his conviction, not an official confirmation by Brazil.\n\nCommitment: To open Brazil's archives if the U.S. opens its own.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/aldo_rebelo.jpg?v=108021"
+      "photo": "assets/faces/aldo_rebelo.jpg?v=108021",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "richard_doty",
@@ -4592,7 +4673,8 @@ window.RDC_DATA = {
       "role_en": "AFOSI Counterintelligence and Disinformation",
       "bio_en": "Year of his testimony in the corpus: 2026 (Area52 / DEBRIEFED ep.100).\n\nWho he is: A former AFOSI counterintelligence agent (U.S. Air Force Office of Special Investigations), as widely cited as he is controversial for his role in disinformation operations.\n\nThe Bennewitz case: In the early eighties, Doty took part in the operation that fed false information to Paul Bennewitz, an Albuquerque engineer who was picking up strange signals next to Kirtland Air Force Base. One of those involved, William Moore, confessed it on July 1, 1989 at a UFO conference in Las Vegas. Doty has acknowledged it and says he was following orders. Bennewitz ended up in hospital.\n\nWhat he claims: He describes a USAF sergeant allegedly abducted and surveilled in a multi-department sting operation —his most convincing witness, he says—, a DIA branch dedicated to investigating abductions, the Air Force paying informants, surveillance of UFO conventions, a recovered object that supposedly ended up in a mine shaft, and monks who would communicate with non-humans. He closes with his famous game of 'three stories, one is a lie'.\n\nNot an isolated case: In June 2025 The Wall Street Journal reported that, for decades, some officers were led to believe, as a form of hazing, in a program with extraterrestrial craft called Yankee Blue.\n\nRelevance: He embodies the central problem of the file: the blurry line between testimony, intelligence operation and deliberate disinformation.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/richard_doty.PNG?v=326568"
+      "photo": "assets/faces/richard_doty.PNG?v=326568",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "julia_mossbridge",
@@ -4624,7 +4706,8 @@ window.RDC_DATA = {
       "role_en": "Precognition and 'Inner Disclosure'",
       "bio_en": "Year of her testimony in the corpus: 2026 (Area52 / DEBRIEFED ep.99).\n\nWho she is: A PhD researcher of precognition and consciousness, author of 'Have a Nice Disclosure'.\n\nWhat she brings: She recounts fragmented childhood memories of 'tests' she was allegedly subjected to and frames it as an 'inner disclosure'. She discusses the GATE program, types of mental and informational 'time travel', predictive-physiology experiments (the body gets aroused before winning), the thesis that 'information is mind', and interpersonal synchronization (blinking, breathing).\n\nRelevance: She provides the science-of-consciousness angle: she insists the phenomenon demands studying consciousness, not just 'race cars in the sky'.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/julia_mossbridge.jpg?v=15211"
+      "photo": "assets/faces/julia_mossbridge.jpg?v=15211",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "mario_woods",
@@ -4656,7 +4739,8 @@ window.RDC_DATA = {
       "role_en": "The Encounter at November-5",
       "bio_en": "Year of the encounter: 1977, at Ellsworth Air Force Base (South Dakota). His testimony in the corpus dates from 2026 (Area52 / DEBRIEFED ep.94).\n\nWho he is: A USAF security veteran. He guarded nuclear missile silos.\n\nWhat he describes: A close encounter while on duty in November 1977 at the November-5 silo, which is the name of the place and not the date: a huge craft, beings of differing heights, 45 seconds of blinding white light inside his vehicle, missing time (he woke at 6:15 with no explanation) and a later interrogation at 'November control' where he was made to write a full report. He also recounts an intrusion into his bedroom as a child and the weight of his Christian faith.\n\nRelevance: A detailed military testimony of a close encounter with missing time and an internal silencing protocol.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/mario_woods.PNG?v=590892"
+      "photo": "assets/faces/mario_woods.PNG?v=590892",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "roy_teague",
@@ -4688,7 +4772,8 @@ window.RDC_DATA = {
       "role_en": "A Police Inspector Investigates UFOs",
       "bio_en": "Year of the key case: 1993 (object radar-tracked at ~28,800 mph).\n\nWho he is: A serving British police inspector (27 years of service, West Midlands), author of 'Close Encounters of the Police Kind'.\n\nWhat he brings: He collects testimonies from British officers about sightings. He opens with a 1993 case at a missile-detection radar station —an object that covered ~640 miles in 80 seconds, after which operators were ordered 'this didn't happen, you don't talk about it'—. He explains his methodology: 'gold standard' in-person interviews, reading non-verbal communication, cross-checking police databases and Flightradar/astronomy apps, and the stigma that stops police and military from reporting.\n\nRelevance: He brings police investigative rigor and the problem of institutional stigma in UAP reporting.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/roy_teague.PNG?v=360860"
+      "photo": "assets/faces/roy_teague.PNG?v=360860",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "jeffrey_mishlove",
@@ -4728,7 +4813,8 @@ window.RDC_DATA = {
       "role_en": "Parapsychology and Consciousness",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels / American Alchemy).\n\nWho he is: A PhD parapsychologist, host of 'New Thinking Allowed'.\n\nWhat he brings: Cases such as Ted Owens, 'the PK Man' who allegedly predicted mass sightings and supposedly 'foretold' the Challenger disaster, and Ingo Swann and remote viewing. He tells how he won Robert Bigelow's essay contest on the survival of consciousness after death, and explores synchronicity, contemplative traditions and a view of consciousness as a whole coming to know itself.\n\nRelevance: He links the phenomenon with parapsychology, remote viewing and the survival of consciousness.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/jeffrey_mishlove.jpg?v=23264"
+      "photo": "assets/faces/jeffrey_mishlove.jpg?v=23264",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "brandon_fugal",
@@ -4790,7 +4876,8 @@ window.RDC_DATA = {
       "role_en": "The Owner of Skinwalker Ranch",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels / American Alchemy).\n\nWho he is: A real-estate magnate and owner of Skinwalker Ranch; he calls himself a 'steward' rather than owner.\n\nWhat he describes: He breaks his silence about the ranch phenomenon: equipment tampering, acute medical episodes, wolf-like creatures that would survive gunshots, the Navajo 'curse' over the mesa that crosses the property, the 'cosmic zoo' hypothesis (intelligences monitoring us), an aggressive drilling operation he suspects was a cover, and spiritual experiments (a rabbi whose chants would open 'portals').\n\nRelevance: He gives a first-hand voice to the most famous paranormal/UFO epicenter in the corpus, Skinwalker Ranch.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/brandon_fugal.PNG?v=298797"
+      "photo": "assets/faces/brandon_fugal.PNG?v=298797",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "paul_smith",
@@ -4822,7 +4909,8 @@ window.RDC_DATA = {
       "role_en": "Psychic Spy of the Stargate Program",
       "bio_en": "Year of his testimony in the corpus: 2026 (Area52 / DEBRIEFED ep.106).\n\nWho he is: A retired U.S. Army Major and one of the longest-serving remote viewers of the classified Stargate program (Fort Meade, ~7 years from 1983). A PhD in consciousness and parapsychology, with over 1,000 sessions.\n\nWhat he describes: Extraordinary remote-viewing missions: the USS Nimitz (Tic Tac) encounter perceived in 2011, six years before the New York Times revealed it; the 'lunar sessions' with an apparently sentient craft that reacted to him; and the remote location of four alleged extraterrestrial military bases on Earth. He mentions Ingo Swann and his 'Penetration'.\n\nRelevance: He brings the operational angle of remote viewing as an intelligence asset (Stargate), linking psi, consciousness and the UAP file.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/paul_smith.PNG?v=622957"
+      "photo": "assets/faces/paul_smith.PNG?v=622957",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "jim_penniston",
@@ -4862,7 +4950,8 @@ window.RDC_DATA = {
       "role_en": "The Bentwaters Sergeant Who Touched the Craft",
       "bio_en": "Year of the incident: 1980 (Rendlesham/Bentwaters; testimony in 2026 for The James Fox Files).\n\nWho he is: A USAF security sergeant involved in the Rendlesham/Bentwaters incident (December 1980), NATO's largest twin base.\n\nWhat he describes: He investigated a craft that 'landed, it wasn't a crash' (~9 ft long, ~6.5 ft high), with an opaque black surface across which 'electricity' moved, engraved symbols he touched, and which remained on the ground for about 45 minutes before up to 90 witnesses. He describes the order of silence, the official 'downed aircraft' cover story and Colonel Halt's memo.\n\nRelevance: One of the best-documented military physical-contact testimonies, a cornerstone of the Rendlesham case.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/jim_penniston.PNG?v=336615"
+      "photo": "assets/faces/jim_penniston.PNG?v=336615",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "jeffrey_kripal",
@@ -4910,7 +4999,8 @@ window.RDC_DATA = {
       "role_en": "Disclosure as Apocalypse",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels and That UFO Podcast).\n\nWho he is: A professor of religious studies at Rice University and founder of the 'Archives of the Impossible' (over a million documents).\n\nWhat he brings: He recounts his own 1989 'kundalini awakening' and argues for taking paranormal/UFO experiences ontologically seriously. He holds that 'disclosure' is, literally, the apocalypse (a revelation of reality), proposes 'impossible thinking', sees religious phenomena as 'special effects', and took on completing John Mack's unfinished book.\n\nRelevance: He brings the humanities-academic framework: the phenomenon as an 'ontological other' that communicates through our cultural frames.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/jeffrey_kripal.PNG?v=481512"
+      "photo": "assets/faces/jeffrey_kripal.PNG?v=481512",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "jonathan_caplan",
@@ -4950,7 +5040,8 @@ window.RDC_DATA = {
       "role_en": "The Jurist of British Secrecy",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels and Weaponized / Corbell & Knapp).\n\nWho he is: A British barrister (King's Counsel), author of 'Not To Be Published: UFOs, the World's Best Kept Secret'.\n\nWhat he brings: He recounts delivering 'Flying Saucer Review' to Prince Philip's office 50 years ago (Philip even interviewed witnesses at the palace), traces the origin of the secrecy to the meeting with James Forrestal (Oct 1, 1947) and the Tizard committee, discusses the Majestic 12 documents and Haim Eshed's 'agreement with aliens', and, as a jurist, argues that in certain cases there could even be grounds to speak of murder.\n\nRelevance: He brings the legal and British angle (royalty, elite funding) of UAP secrecy.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/jonathan_caplan.PNG?v=261091"
+      "photo": "assets/faces/jonathan_caplan.PNG?v=261091",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "yasuhiro_hamada",
@@ -4990,7 +5081,8 @@ window.RDC_DATA = {
       "role_en": "Japan's Former Defense Minister",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jesse Michels).\n\nWho he is: Yasukazu Hamada (some videos call him 'Yasuhiro') has twice been Japan's Defense Minister, in 2008-2009 and 2022-2023. He leads the parliamentary group on UAP, founded on June 6, 2024.\n\nWhat he describes: He believes extraterrestrial visitation should be taken seriously as a hypothesis. He addresses the lights seen over the Genkai nuclear plant (Kyushu) on July 26, 2025, which police consider were probably aircraft, radar data from the Japan Airlines case (10,000 G acceleration) and the 1975 Lockheed scandal.\n\nRelevance: The highest-ranking Japanese official to publicly acknowledge the phenomenon, opening the Asian front of the file.",
       "group_en": "Political Figure",
-      "photo": "assets/faces/yasuhiro_hamada.PNG?v=554977"
+      "photo": "assets/faces/yasuhiro_hamada.PNG?v=554977",
+      "mediaCaption_en": "Political Figure"
     },
     {
       "id": "nick_cook",
@@ -5037,7 +5129,8 @@ window.RDC_DATA = {
       "role_en": "The Hunt for Zero Point",
       "bio_en": "Year of his testimony in the corpus: 2026 (Jason Samosa).\n\nWho he is: An aerospace journalist, former editor at Jane's Defence Weekly and author of 'The Hunt for Zero Point'.\n\nWhat he brings: He recounts how an old magazine page ('The G-Engines Are Coming') led him to investigate Western, Nazi and contractor advances in antigravity; he believes there has been a real breakthrough, whether through a human program or recovered technology. He discusses the 'Nazi saucers', the foo fighters, the 'Windhund' sensor and the compartmentalized SS empire.\n\nRelevance: He introduces the advanced-propulsion/antigravity hypothesis and the hidden technological legacy, in line with the MH370/ZPE cluster.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/nick_cook.PNG?v=485769"
+      "photo": "assets/faces/nick_cook.PNG?v=485769",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "dan_farah",
@@ -5076,7 +5169,8 @@ window.RDC_DATA = {
       "role_en": "The Filmmaker of 'The Age of Disclosure'",
       "bio_en": "Year of his testimony in the corpus: 2026 (Hang Out with Sean Hannity, alongside Jay Stratton).\n\nWho he is: A filmmaker and producer, director of the documentary 'The Age of Disclosure' (No. 1 on Prime Video).\n\nWhat he brings: Alongside Jay Stratton, he lays out '80 years of UFO secrets': the claim that the U.S. holds more than a dozen recovered craft of non-human origin, the handoff of classified material to contractors for reverse engineering, and the difference between a classified program and a 'black' one (an unacknowledged SAP).\n\nRelevance: He brings the file to the general public through the most far-reaching documentary of the moment.",
       "group_en": "Key Journalists",
-      "photo": "assets/faces/dan_farah.PNG?v=355337"
+      "photo": "assets/faces/dan_farah.PNG?v=355337",
+      "mediaCaption_en": "Key Journalists"
     },
     {
       "id": "paul_bennewitz",
@@ -5108,7 +5202,9 @@ window.RDC_DATA = {
       "role_en": "The Man They Helped to Lose His Way",
       "bio_en": "Who he was: An engineer from Albuquerque (New Mexico) with a small instruments company, who lived next to Kirtland Air Force Base. Around 1979 he began to see lights over the base and pick up radio signals, and became convinced they were extraterrestrial.\n\nWhat was done to him: Instead of telling him he was wrong, Air Force counterintelligence agents, among them Richard Doty, fed him false documents and leads for years. He ended up believing there was an underground base beneath Dulce where humans and extraterrestrials worked together.\n\nHow we know: On July 1, 1989, William Moore, co-author of the first book on Roswell, confessed at a UFO conference that he had collaborated in it. Doty has also acknowledged it and says he was following orders.\n\nWhat we do not know: The most common explanation is that Bennewitz was picking up something secret and very earthly from the base, and that it was more convenient for him to believe in aliens. No document settles it. Nor can it be shown that this caused his illness, although he ended up in hospital.\n\nWhy it matters: It is the clearest case of an official operation to deceive a citizen using the UFO subject. The name 'MJ Twelve' and much of the Dulce legend come from his circle. It makes you wonder how much of what circulates began that way.",
       "group_en": "Whistleblowers & Witnesses",
-      "photo": "assets/faces/paul_bennewitz.PNG?v=214698"
+      "photo": "assets/faces/paul_bennewitz.PNG?v=214698",
+      "mediaCredit_en": "Dr. Steven Greer – UFO Crashes & Experimental US Prototypes (Bennewitz context)",
+      "mediaCaption_en": "Whistleblowers and Witnesses"
     },
     {
       "id": "jesse_marcel",
@@ -5148,7 +5244,9 @@ window.RDC_DATA = {
       "role_en": "The Officer Who Collected the Roswell Debris",
       "bio_en": "Who he was: Major Jesse Marcel was the intelligence officer of the 509th group at Roswell, the only unit in the world then ready to drop atomic bombs. In July 1947 he was sent to Mac Brazel's ranch to collect some debris.\n\nTwo versions: The capture of a 'flying disc' was announced and, a few hours later, that it was a weather balloon. Marcel appears in the photos holding the debris. It was not spoken of again for thirty years.\n\nWhat he said: In 1978 researcher Stanton Friedman located him. Marcel said the balloon story had been staged, that he had been made to keep quiet, and that the material resembled nothing he knew: a very thin sheet that crumpled and returned to its shape by itself. He maintained this until his death in 1986. He never spoke of bodies.\n\nHow to weigh it: He was the right person in the right place, and his word carries weight. At the same time, these are memories told three decades later, and part of what was described fits the balloons of Project Mogul. Without Marcel, the Roswell case as we know it would probably not exist.",
       "group_en": "Military Figures",
-      "photo": "assets/faces/jesse_marcel.PNG?v=348740"
+      "photo": "assets/faces/jesse_marcel.PNG?v=348740",
+      "mediaCredit_en": "UAP Gerb – UFO Whistleblowers Vol. 1 (Marcel context)",
+      "mediaCaption_en": "Military Figures"
     },
     {
       "id": "miguel_alcubierre",
@@ -5196,7 +5294,9 @@ window.RDC_DATA = {
       "role_en": "The Bubble That Moves Space",
       "bio_en": "Who he is: Miguel Alcubierre is a Mexican physicist, a specialist in relativity and a researcher at UNAM. In 1994 he published a short paper that changed the conversation about interstellar travel.\n\nThe idea: Nothing can move through space faster than light. But what if it is not the craft that moves, but space itself? Alcubierre showed that Einstein's equations allow a bubble that contracts space in front and stretches it behind. Whoever is inside feels no acceleration.\n\nThe problem: It needs negative energy, in enormous amounts, and nobody knows how to produce or control it on that scale. Alcubierre himself is very cautious about ever building it. Later work has reduced the energy required, on paper.\n\nWhy it matters: The objects some pilots describe accelerate suddenly without anything seeming to break. Alcubierre's bubble shows that such motion does not contradict the equations. That does not prove anyone has achieved it.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/miguel_alcubierre.PNG?v=110892"
+      "photo": "assets/faces/miguel_alcubierre.PNG?v=110892",
+      "mediaCredit_en": "Ashton Forbes – Negative Mass and Warp Drive Physics",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "charles_buhler",
@@ -5228,7 +5328,8 @@ window.RDC_DATA = {
       "role_en": "The Force That Should Not Be There",
       "bio_en": "Who he is: Charles Buhler is an electrostatics specialist who worked for years at NASA. He is a co-founder of Exodus Propulsion Technologies, and makes clear that this work is done with his company, not with the agency.\n\nWhat he claims: That in some two thousand tests, many of them in vacuum, he has measured a force produced by electric fields, without expelling anything, that known physics does not explain. According to him, it has come to exceed the weight of the device itself.\n\nWhat is missing: As far as we have been able to check, no independent laboratory has repeated it. That is the step separating an interesting claim from a discovery. In this field there have been many results that vanished when measured better.\n\nWhy it matters: It takes up the question Thomas Townsend Brown left open a century ago: whether an object can be pushed with electricity alone. If another team confirmed it, space propulsion would change.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/charles_buhler.PNG?v=568343"
+      "photo": "assets/faces/charles_buhler.PNG?v=568343",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "michael_masters",
@@ -5276,7 +5377,9 @@ window.RDC_DATA = {
       "role_en": "What If They Are Us, Further On?",
       "bio_en": "Who he is: Michael Masters is a professor of biological anthropology at Montana Tech. He studies how the human body has changed over millions of years.\n\nHis hypothesis: That the beings many witnesses describe are not from another planet, but descendants of ours travelling in time. He calls them extratempestrials. His argument is their shape: large head, small face, little hair. It is the same direction our evolution has taken. He set it out in his book Identified Flying Objects (2019).\n\nThe objections: Travel to the past has not been demonstrated, and evolution does not always follow a straight line. Nor do all witnesses describe the same thing. And it is worth knowing that Masters himself says he has had contact with these beings: that neither proves nor disproves him, but he no longer looks at the subject from outside.\n\nWhy it matters: He is one of the few academics to have defended, under his own name, an alternative to the extraterrestrial idea. In 2024 he also co-signed the paper on the cryptoterrestrial hypothesis.",
       "group_en": "Scientists & Researchers",
-      "photo": "assets/faces/michael_masters.PNG?v=299359"
+      "photo": "assets/faces/michael_masters.PNG?v=299359",
+      "mediaCredit_en": "Michael Masters and David Grusch — American Alchemy (Jesse Michels)",
+      "mediaCaption_en": "Scientists and Researchers"
     },
     {
       "id": "caso_magenta_italia",
@@ -5322,7 +5425,8 @@ window.RDC_DATA = {
       "name_en": "Magenta Case, Italy",
       "role_en": "The First Documented European Crash",
       "bio_en": "Event Description: On the outskirts of Magenta, near Milan, the fall and subsequent recovery of an unidentified object was reported. According to testimonies collected decades later by researchers such as Roberto Pinotti of the Centro Ufologico Nazionale (CUN), Mussolini's fascist regime established a secret research program called RS/33, attached to the Royal Academy of Italy. This cabinet brought together senior scientists and military personnel tasked with studying the recovered remains. Physicist Galeazzo Ciano, Mussolini's son-in-law and Foreign Minister, allegedly personally oversaw the most sensitive aspects of the program.\n\nHistorical Relevance: This is considered the oldest documented case of recovery of non-human material in Europe. Although direct documentation from the regime was destroyed or remains classified, several testimonies from participants or their direct relatives were independently collected by different Italian researchers throughout the 1970s and 1990s.\n\nContext & Connections: The case occurred during the full consolidation of Italian fascism and on the threshold of World War II. Roberto Pinotti, dean of Italian ufology, received in 1996 an envelope bearing the seal of the Kingdom of Italy Senate containing what he claims are original fascist regime documents. Forensic analysis by the Tribunal of Como confirmed the authenticity of the paper, ink and handwriting as being from the period.\n\nModern Echo: In 2021, at a conference in San Marino, Luis Elizondo confirmed having seen authentic documentation from the Mussolini period about the case, according to his own intelligence sources. David Grusch has also publicly referenced it as the first known NHI recovery.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "cape_girardeau_missouri",
@@ -5343,7 +5447,8 @@ window.RDC_DATA = {
       "name_en": "Cape Girardeau, Missouri",
       "role_en": "The Crash Before Roswell",
       "bio_en": "Event Description: In the spring of 1941, an unidentified object reportedly impacted near Cape Girardeau, Missouri. The Reverend William Huffman, a local pastor, claimed to have been urgently summoned by authorities to administer last rites over the remains and occupants. According to his testimony, preserved and transmitted by his family, the scene contained three bodies of clearly non-human appearance: small in stature, disproportionately large heads and no conventional facial features. Army members cordoned the area and, according to the account, instructed civilians present to remain silent.\n\nTestimony Chain: The account was transmitted by Huffman to his wife and subsequently to his granddaughter, Charlette Mann, who made it public in the 1990s. Mann described having seen a photograph taken at the crash scene showing several military officers posing beside a partially destroyed metallic object. This photograph was never located or independently verified.\n\nRelevance & Context: If the case is truthful, it precedes Roswell by six years, placing the beginning of the recovery and cover-up program in the middle of World War II, even before the creation of the CIA (1947) or the USAF (1947) as independent entities. It is one of the cases most frequently cited by researcher Leonard Stringfield in his influential Status Reports on Crashed/Retrieved Saucers.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "roswell_nuevo_mexico",
@@ -5444,7 +5549,8 @@ window.RDC_DATA = {
       "name_en": "Roswell, New Mexico",
       "role_en": "The Foundational Case of the Modern Era",
       "bio_en": "Event Description: In July 1947, something impacted on rancher Mac Brazel's property, about 100 km northwest of Roswell, New Mexico. Brazel reported the discovery of large swaths of strange, lightweight metallic material to the local sheriff, who contacted the 509th Bomb Group at Roswell Army Air Field — the only air unit in the world at that time in possession of nuclear bombs. Intelligence officer Jesse Marcel Sr. inspected the field and transported the remains to the base. On July 8, public affairs officer Walter Haut, on the orders of base commander Colonel William Blanchard, issued an official press release confirming the recovery of a 'flying disc'. Hours later, General Roger Ramey retracted the statement and presented the remains to the press as a weather balloon.\n\nKey Witnesses: Almost everything told about Roswell today dates from 1978 onwards, when Stanton Friedman located Marcel. There are many testimonies, most of them second-hand or collected decades later. Among the most significant: Jesse Marcel Sr. himself, who until his death maintained that he had held material not of this world, and who never spoke of bodies; local funeral director Glenn Dennis, who recounted receiving calls from the base hospital asking about small hermetic coffins; and Walter Haut's statement (signed in 2002, released after his death in 2005), in which he claims to have seen the debris and bodies in a hangar. He did not draft it himself, and it contradicts what he had said for years.\n\nRelevance & Connections: Roswell is the central pivot of the entire institutional cover-up narrative. The Air Force itself admitted in 1994 that the weather balloon was a cover story. What fell, it says, was part of Project Mogul, secret balloon trains designed to detect Soviet atomic bombs. It fits part of what was described, such as the FBI telex of July 8, 1947, which speaks of a hexagonal disc suspended from a balloon. Critics reply that the flight cited does not appear as launched in the project's diary. And in 1995 the congressional watchdog (GAO) found that the base's outgoing messages from those years had been destroyed, with no record of who authorised it. There was, then, an official version that was not the truth. What is still debated is what it was covering.\n\nBattelle and memory metal: A popular hypothesis links the debris to alloy studies by the Battelle Memorial Institute for Wright-Patterson in the late forties. The 1949 report usually cited deals mainly with refining and alloying titanium. The account of engineer Elroy Center, who is said to have claimed in 1960 that he studied debris with symbols, is second-hand and no document supports it. It is an interesting thread, not proof.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "aztec_nuevo_mexico",
@@ -5465,7 +5571,8 @@ window.RDC_DATA = {
       "name_en": "Aztec, New Mexico",
       "role_en": "The Saucer and the Two Con Men",
       "bio_en": "Event Description: In March 1948, according to accounts that would not be published until 1950, a disc-shaped object approximately 30 meters in diameter reportedly crashed in Hart Canyon, near Aztec, New Mexico. Unlike Roswell, the object allegedly landed relatively intact, allowing for a more complete inspection. Sixteen small-stature bodies were reportedly recovered, and the object was supposedly transported to government facilities in heavy trucks.\n\nHistory of the Revelation: The case was brought to light by journalist Frank Scully in his book Behind the Flying Saucers (1950), the first bestseller on the topic, based on what he was told by Silas Newton and Leo GeBauer. Both were selling a supposed oil-finding device, said to be based on the saucer's technology, and were convicted of fraud in 1953. The case was discredited for decades, but researcher Scott Ramsey dedicated over 25 years to collecting local testimonies, truck driver and worker records from the era, publishing his conclusions in The Aztec UFO Incident (2016), which argues that, con men aside, something did happen there. His conclusions have not convinced most researchers.\n\nRelevance: Aztec teaches two things. First, that a fraud can leave its mark: the small bodies and the impossible metal reappear later in the Roswell legend. Second, that a case contaminated by a swindle becomes almost impossible to investigate, whether or not there was something behind it.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "kecksburg_pennsylvania",
@@ -5511,7 +5618,8 @@ window.RDC_DATA = {
       "name_en": "Kecksburg, Pennsylvania",
       "role_en": "The Acorn and the NASA Lawsuit",
       "bio_en": "Event Description: On the afternoon of December 9, 1965, thousands of people in six U.S. states and two Canadian provinces observed a luminous object crossing the sky leaving a smoke trail. Several reports described fragments of fire breaking off the object. Something impacted in a forest near Kecksburg, Pennsylvania. Several witnesses who say they arrived before the authorities described a metallic object shaped like an inverted acorn, approximately 3 meters tall, partially buried in the ground, with hieroglyphic-like inscriptions on its lower section. Minutes later, the military cordoned the area, forcing civilians to withdraw.\n\nInstitutional Evidence: What distinguishes Kecksburg from other cases is the chain of institutional evidence. In 2005, forty years later, NASA said it had examined the fragments, that they came from a Soviet satellite, and that the reports had been lost in the nineties. Journalist Leslie Kean had sued the agency for the documents. In 2007 a judge made it carry out a proper search, which ended in 2009 without anything decisive: whole boxes were missing. Losing papers does not prove that someone hid them, but it leaves the official explanation with nothing to support it.\n\nWhat is disputed: Astronomers at the time spoke of a very bright meteor. The comparison of the described object with a re-entering Soviet Kosmos capsule (the most popular skeptical explanation) has a problem: calculations place the fall of Kosmos 96 some thirteen hours earlier.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "coyame_mexico",
@@ -5542,7 +5650,8 @@ window.RDC_DATA = {
       "name_en": "Coyame, Mexico",
       "role_en": "The Crash in the Chihuahua Desert",
       "bio_en": "Event Description: In January 1974, an unidentified object reportedly collided with a Cessna light aircraft over the Chihuahua desert, Mexico, near the town of Coyame. The object, and the wreckage of the Cessna, reportedly fell in Mexican desert terrain close to the Texas border. According to the investigators' reconstruction, the Mexican army dispatched a convoy to recover the remains. Hours later, according to the same sources, U.S. Army units allegedly crossed the border, neutralized the Mexican team (possibly exposed to some biological agent or contaminant), and recovered the object, transporting it to U.S. territory.\n\nSources & Documentation: The case was investigated and published in 1992 by researcher Elaine Douglass based on documents allegedly from a U.S. intelligence apparatus source. Although the original documents have not been independently authenticated, the description of the operational protocol — military intervention crossing a sovereign border to recover sensitive material — is consistent with other documented cases of forced cooperation between U.S. agencies and foreign governments in the recovery of classified objects.\n\nRelevance: The Coyame case is especially relevant because it introduces the international dimension of the cover-up: it is not only a U.S. domestic secret, but the capacity and willingness of the American government to operate beyond its borders to maintain control over recovered material, with or without the host country's consent.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "caso_mantell",
@@ -5563,7 +5672,8 @@ window.RDC_DATA = {
       "name_en": "Mantell Case",
       "role_en": "The First Pilot Killed in Intercept",
       "bio_en": "Event Description: On January 7, 1948, the control tower at Godman Field, Kentucky, received multiple civilian reports of a large, bright object moving slowly over the Fort Knox area. The base commander dispatched four Air National Guard P-51 Mustang fighters to intercept. Captain Thomas F. Mantell Jr., a WWII combat veteran with over 3,000 flight hours, took command and continued ascending despite having no oxygen equipment for high altitudes. At 15:15, he radioed: 'The object is above me and appears to be metallic, of tremendous size.' Those were his last words. His aircraft disintegrated and its remains fell on a farm in Franklin, Kentucky.\n\nFailed Explanations: The USAF initially attempted to explain the object as the planet Venus. When this explanation was ridiculed for its improbability in broad daylight, it was replaced by the hypothesis of a high-altitude Skyhook balloon. This explanation presents problems: Skyhook balloons were not objects pilots described as 'metallic and of tremendous size', and the trajectory of the nearest balloon that day does not coincide with the reported sightings. The case was analyzed by Project Sign and later by Project Blue Book, which filed it as 'Skyhook balloon'.\n\nRelevance: The Mantell case is the first incident of the modern era in which a military pilot's death can be linked to the interception of an unidentified object. Its importance transcends the debate about the nature of the object: it establishes the pattern of institutional response that would repeat itself systematically — initial investigation, inadequate public explanation, forced case closure.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "washington_d_c_flap",
@@ -5584,7 +5694,8 @@ window.RDC_DATA = {
       "name_en": "Washington D.C. Flap",
       "role_en": "UFOs Over the White House",
       "bio_en": "Event Description: Over two consecutive weekends in July 1952, multiple unidentified objects were detected by radar over the most restricted airspace in the world. On Saturday, July 19, radar operator Edward Nugent at Washington National Airport detected seven anomalous objects on his screen. Confirmation arrived simultaneously from three independent radar sources: the national airport, Andrews AFB, and the capital's air defense system. Pilots sent to intercept reported seeing lights that actively maneuvered, accelerating and disappearing when the fighters approached, only to reappear after their withdrawal. The episode repeated on the weekend of July 26-27 with greater intensity.\n\nInstitutional Response: General John Samford, USAF Director of Intelligence, convened the largest military press conference since WWII to offer a public explanation. His hypothesis: atmospheric thermal inversion causing false radar echoes. This explanation was rejected by the radar operators themselves, who stated the objects moved consistently with physical objects, not radar artifacts. The contradiction between the official explanation and the technicians' testimony was never resolved.\n\nInstitutional Consequences: This episode forced the creation of the CIA's Robertson Panel in January 1953, whose stated goal — according to its own declassified minutes — was not to investigate UFOs but to design a 'debunking' strategy and reduce public interest. The Washington Flap is therefore the direct catalyst for the active suppression policy that would define the following decades.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "raf_bentwaters_lakenheath_uk",
@@ -5605,7 +5716,8 @@ window.RDC_DATA = {
       "name_en": "RAF Bentwaters-Lakenheath, UK",
       "role_en": "The Radar Case the Condon Report Could Not Explain",
       "bio_en": "Event Description: On the night of August 13-14, 1956, radar operators at RAF Bentwaters and RAF Lakenheath, both in Suffolk, England, detected unidentified objects moving at speeds between 4,800 and 9,600 km/h — impossible for any aircraft of the era — and executing instantaneous 90-degree directional changes without reducing speed. An RAF Venom fighter was sent to intercept and, according to the radar supervisor's testimony, picked it up on its own radar. The same testimony says that the object then moved behind the fighter and followed it.\n\nScientific Analysis: This case was one of the few analyzed favorably in the Condon Report (1968), the USAF-funded University of Colorado study that helped close Project Blue Book. Gordon Thayer, author of the case's analysis, wrote that the probability of a genuine UFO being involved seemed fairly high. It is a striking line in a report whose general conclusion pointed the other way.\n\nWhat the pilots said: Decades later the Venom crews were located. They remembered no chase: they spoke of a radar contact resembling an almost stationary object, like a balloon, and said they saw nothing with their own eyes. The case is still interesting because of the ground radars, but its most spectacular part depends on a single testimony written years later.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "tehran_iran",
@@ -5634,7 +5746,8 @@ window.RDC_DATA = {
       "name_en": "Tehran, Iran",
       "role_en": "The Intercept That Paralyzed Two F-4s",
       "bio_en": "Event Description: On the night of September 18–19, 1976, the Imperial Iranian Air Force dispatched two F-4 Phantom fighters to intercept a bright object reported over Tehran. The first F-4, upon approaching the object, lost its radio and instruments. When it banked away, the systems were immediately restored. The second F-4, piloted by Major Parviz Jafari, obtained radar contact with the object, which showed the same signature as a Boeing 707. When attempting to fire an AIM-9 missile, his weapons panel went dead and the radio failed again. The main object then ejected a bright secondary object that headed directly at the F-4. Jafari initiated evasive maneuvers. The secondary object followed the F-4 for a brief period before returning to the main object.\n\nJafari on James Fox's camera: In December 2026 filmmaker James Fox released an interview he had recorded in 2007. Jafari, by then a retired general, describes four lights, red, green, orange and blue, arranged in a diamond and so bright that they hid the body of the object; sudden jumps of ten degrees to one side; a radar lock at 27 miles; and the loss of radio and panel every time he came within four or five miles. The next day he flew by helicopter to where he had seen one of the small objects settle: there was no mark at all. His conclusion is that it was not from this Earth. The interview is on The James Fox Files channel (https://www.youtube.com/watch?v=lm2ARIC19as).\n\nInstitutional Documentation: What makes this case a mandatory reference is its first-hand government documentation. A DIA (Defense Intelligence Agency) agent present in Iran at the time wrote a detailed report that was declassified years later. The attached evaluation rates it a textbook case, for combining several witnesses, radar confirmation and effects on equipment. Iranian Major General Nader Yousefi publicly confirmed the incident decades later.\n\nRelevance: Tehran 1976 is cited in Leslie Kean's book as one of the most solidly documented cases with primary government sources. Weapons were not the only thing that failed: so did the radio and instruments. That the failures coincided with proximity to the object is what suggests something deliberate.\n\nThe sceptical explanation: Aviation journalist Philip Klass spoke to technicians who told him only one of the two aircraft had recorded faults, and that it was known for them. In his view the tired, nervous pilots chased a celestial body, probably Jupiter. Jafari answers that the tower, the city and a general saw it too, and that the radar had it locked.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "rendlesham_forest_uk",
@@ -5696,7 +5809,9 @@ window.RDC_DATA = {
       "name_en": "Rendlesham Forest, UK",
       "role_en": "The British Roswell",
       "bio_en": "Event Description: Between December 26-28, 1980, military personnel from the twin USAF bases at Bentwaters and Woodbridge, Suffolk, England, experienced a series of encounters with unidentified luminous objects in Rendlesham Forest separating both bases. On the first night, Sergeant Jim Penniston and Airman First Class John Burroughs went into the forest after some lights. Penniston describes a triangular object resting on the ground, with symbols on its surface. He says he touched it and that it was smooth. This was not made public at the time, and the other witnesses from that night do not confirm it. On the night of the 27th to 28th, Lieutenant Colonel Charles Halt, the deputy base commander, led a team that documented ground marks at the first landing site and observed luminous objects moving through the forest, including one that sent a beam of light down to the ground.\n\nOfficial Documentation: Lieutenant Colonel Halt recorded that night's sighting in real time on an audio cassette that was subsequently declassified and is publicly accessible. Halt also wrote an official memorandum to the British Ministry of Defence that was declassified in 1983 and describes events with notable sobriety. In 2010, Halt signed an affidavit stating his belief that the objects were of extraterrestrial origin and that both the U.S. and U.K. governments had covered up the incident.\n\nThe weapons storage area: Halt has often said that one of the beams fell on the storage area. His 1981 memo mentions a beam of light but not the storage area, and one of the guards on duty that night, Rick Egercic, denies it. Many who served there say it held nuclear weapons; officially, this is neither confirmed nor denied.\n\nThe sceptical explanation: Astronomer Ian Ridpath proposes a fireball seen at the same hour over southern England, the Orford Ness lighthouse, which lay in the same direction, and stars. Halt replies that he knew the lighthouse and that it was not that.\n\nRelevance: It is one of the best-documented military cases: a signed memo, a tape recorded at the time and several witnesses from the base. It also shows how accounts grow over the years, and that the witnesses themselves do not agree.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCredit_en": "NewsNation — Rendlesham: Lt. Col. Charles Halt responds",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "uss_nimitz",
@@ -5798,7 +5913,8 @@ window.RDC_DATA = {
       "name_en": "USS Nimitz",
       "role_en": "The Tic Tac and the 5 Observables",
       "bio_en": "Event Description: On November 14, 2004, during training exercises by the Carrier Strike Group 11 off the coast of San Diego, the USS Princeton cruiser's radar had been detecting objects for several days that descended from above 24,000 meters to nearly sea level in seconds, then stopped and remained stationary. Commander David Fravor and Lieutenant Alex Dietrich, in their respective F/A-18F Super Hornets, were dispatched to investigate. Fravor described a white oval object approximately 12 meters long, without control surfaces, without visible propulsion, that disturbed the water beneath it. When Fravor attempted to approach in a spiral, the object reacted and positioned itself in front of his aircraft in fractions of a second, before disappearing. Minutes later, the Princeton located the same object over 100 km away — at the prearranged rendezvous point of the naval exercises, a detail the pilots described as particularly disturbing.\n\nTechnical Evidence: The FLIR (Forward-Looking Infrared) sensor of the support aircraft captured what became known as the 'FLIR1' or 'Tic Tac' video, officially declassified by the Department of Defense in April 2020. This is the most well-known of the three DoD-declassified videos and was the trigger for the 2017 New York Times article that changed the global narrative.\n\nPhysical Calculations (Dr. Knuth, 2019): Physicist Kevin Knuth published in the journal Entropy a quantitative analysis: the Tic Tac descended from 28,000 feet to sea level in 0.78 seconds, implying a minimum acceleration of 5,400 G (a human pilot loses consciousness at 16 G; an F-35 structurally disintegrates at 13 G) and an estimated power of 1,100 gigawatts — more than 10 times the total nuclear output of the United States. The kinetic energy paradox of its deceleration without observable emission makes the case an open physics problem.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "uss_theodore_roosevelt",
@@ -5829,7 +5945,9 @@ window.RDC_DATA = {
       "name_en": "USS Theodore Roosevelt",
       "role_en": "Gimbal, GoFast and the Stigma",
       "bio_en": "Event Description: Between 2014 and 2015, pilots and radar operators aboard the USS Theodore Roosevelt, deployed on the U.S. East Coast, documented recurring and disturbing encounters with unidentified objects. Lieutenant Ryan Graves described how objects detected by the newly installed AESA radar in the F/A-18s appeared to remain stationary in airspace for hours, even against 120-knot winds that would have destroyed any known balloon or drone. Encounters were so frequent that pilots began reporting them with an unsettling sense of normalcy.\n\nDeclassified Videos: Two of the three DoD-declassified videos from 2020 originate from this period: 'Gimbal', showing an object rotating on its axis while all frame elements remain static (impossible for any conventional aircraft even accounting for infrared camera artefacts, according to physicist Massimo Teodorani's analysis); and 'GoFast', showing an object at sea level travelling at speeds a subsequent geometric analysis by SCU researchers estimated at hundreds of knots with no propulsion thermal signature. AARO reached a different conclusion: the object was at about 13,000 feet, not skimming the sea, and its apparent speed is due to parallax, that is, to the movement of the aircraft itself. 'Gimbal' still has no explanation accepted by everyone.\n\nStigma as a Control Tool: Graves testified before Congress in July 2023 that the stigma associated with reporting UAPs was so severe that pilots preferred not to log them officially to protect their careers. He described a case where two F/A-18s nearly collided with a translucent spherical object, and the only record of the incident was the informal report between the pilots themselves.\n\nThe Deleted Email: Retired Admiral Tim Gallaudet revealed before Congress in November 2024 and before the Sol Foundation that the day after sending an internal email describing near-miss collisions between fleet aircraft and unidentified UAP objects, the email had been deleted from his inbox without his authorisation.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCredit_en": "Jesse Michels — Navy pilots from the USS Roosevelt (ft. Ryan Graves)",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "green_fireballs",
@@ -5850,7 +5968,8 @@ window.RDC_DATA = {
       "name_en": "Green Fireballs",
       "role_en": "UFOs Over New Mexico's Nuclear Secrets",
       "bio_en": "Event Description: Beginning in late 1948, a series of brilliant green fireballs began appearing recurrently, above all around the corridor of nuclear installations in New Mexico: Los Alamos National Laboratory (where the atomic bomb was developed), Kirtland Base, the Sandia test range and the Trinity area. The sightings repeated with disturbing regularity, close enough to those installations to worry the people protecting them.\n\nOfficial Scientific Investigation: The phenomenon was serious enough to justify hiring Dr. Lincoln LaPaz, director of the University of New Mexico's Institute of Meteoritics and one of the great experts on meteorites, to investigate. LaPaz argued that they were not natural meteors for multiple reasons: their trajectory was horizontal (meteors have angled trajectories), their colour was uniform and identical across all sightings, their speed was below that of any documented meteor, and their repetitive geographically-specific behaviour was inexplicable for a stochastic natural phenomenon. LaPaz proposed they were 'artificial', without speculating on their origin.\n\nInstitutional Consequences: LaPaz's report motivated the creation of a special USAF conference, the Conference on Aerial Phenomena, that brought together scientists from Los Alamos, Sandia and Kirtland to analyse the phenomenon. Out of it came Project Twinkle, meant to photograph the green fireballs. It never had the resources it needed.\n\nThe official conclusion, and why it is hard to believe: In 1951 Twinkle was closed with the verdict that it was probably a natural phenomenon. Some meteors do glow green, so it is not impossible. But in this channel's reading it is not very credible, as in so many other cases: it was reached with few resources, without good images, and against the opinion of the expert they had hired.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "malmstrom_afb",
@@ -5888,7 +6007,8 @@ window.RDC_DATA = {
       "name_en": "Malmstrom AFB",
       "role_en": "Ten Nuclear Missiles Simultaneously Deactivated",
       "bio_en": "Event Description: These are two separate episodes. The first is Echo: on March 16, 1967, at 8:45 in the morning, the ten LGM-30 Minuteman missiles of Echo Flight at Malmstrom, Montana, dropped off alert almost at once. That is in the unit's official history. The second is Oscar: Lieutenant Robert Salas, on duty underground, says that on March 24 his surface guard, terrified, reported a glowing red object at the front gate, and that his missiles then went offline one after another. No document about Oscar has surfaced; his commander, Fred Meiwald, confirmed the essentials but did not recall how many missiles were lost.\n\nNational Security Impact: The Malmstrom Minuteman missiles formed part of the U.S. strategic nuclear triad at the most tense moment of the Cold War. The Echo failure was treated internally as a very serious matter: one could fail, but ten at once, in separate silos, should not. Salas claims he was ordered not to speak of the event under threat of serious legal consequences, and that technical reports of the incident were classified.\n\nDocumentation and Disclosure: Salas kept silent for almost thirty years and began to speak in the nineties; in 2010 he appeared at the National Press Club with other former officers. Researcher Robert Hastings compiled over 150 similar cases of unidentified objects over nuclear facilities in his book UFOs and Nukes (2008). What is disputed: The investigation at the time, with Boeing, pointed to an electrical noise pulse in the guidance system, without establishing where it came from. The Echo report adds that UFO rumours were disproven. In June 2025 The Wall Street Journal reported that it was all due to a secret test with an electromagnetic pulse generator; critics of that version note that the device cited dates from 1973. Salas gave his testimony to AARO in 2023. There is no record of him testifying before Congress.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "rendlesham_woodbridge",
@@ -5950,7 +6070,8 @@ window.RDC_DATA = {
       "name_en": "Rendlesham-Woodbridge",
       "role_en": "The Nuclear Storage Area and the Light Beams",
       "bio_en": "Event Description: This is the most quoted, and most disputed, part of the Rendlesham case. On the night of December 27-28, 1980, Lieutenant Colonel Charles Halt and his team saw lights in the sky sending a beam down to the ground. Halt has often said since that one of those beams fell on the base's Weapons Storage Area (WSA). On the tape he recorded that night you can hear a man watching something he does not understand.\n\nWhat the papers say: The memo Halt sent to the British Ministry of Defence in January 1981 mentions a beam of light, but not the storage area. One of the guards on duty there, Rick Egercic, denies that any beam fell. And many who served at the base say it held nuclear weapons; officially, this is neither confirmed nor denied.\n\nStrategic Context: Woodbridge was in 1980 a key U.S. Air Force base in Europe, during the heightened tension of the Second Cold War following the Soviet invasion of Afghanistan (1979). If the beam over the storage area happened as Halt tells it, it would recall what has been reported at Malmstrom and other American sites.\n\nRelevance and Connections: The pattern of interaction between unidentified objects and nuclear arsenals on both sides of the Atlantic, over decades and regardless of the political context, is one of the strongest arguments for the coherence and intelligence of the phenomenon. Those who dispute it point out that these sites are among the most closely watched places in the world: where there are more eyes, more things are seen. This was formally presented at the Citizen Hearing on Disclosure (Washington D.C., 2013) by Robert Hastings and six former military officers.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "otono_de_1975",
@@ -5971,7 +6092,8 @@ window.RDC_DATA = {
       "name_en": "Autumn of 1975",
       "role_en": "The Wave of USAF Nuclear Base Incursions",
       "bio_en": "Event Description: During October and November 1975, a systematic wave of unidentified object incursions occurred over several nuclear-armed USAF bases in the northern U.S. and Canada: Malmstrom (Montana), Minot (North Dakota), Wurtsmith (Michigan), Loring (Maine), and the Canadian bases at Falconbridge and North Bay, among others. The objects, consistently described as bright lights or solid shapes, overflew the perimeters and low-altitude warhead storage areas for periods of 30 minutes to several hours before disappearing.\n\nInstitutional Response: Strategic Air Command (SAC) raised alert levels at all affected bases. Additional helicopters and security patrols were dispatched. In several cases, objects actively evaded intercept helicopters. Internal reports, some declassified under FOIA, speak in several cases, such as Loring on October 27 and 28, of an 'unidentified helicopter' that was never found, and express concern about nuclear security perimeter vulnerability.\n\nRelevance: The 1975 wave is one of the best arguments for thinking that incidents over nuclear sites are not isolated events. The documents prove that something entered the airspace of heavily protected bases and was never identified. They do not prove it was not something conventional. But if they were helicopters, the question is just as awkward: whose, and why was none ever found? Researcher Lawrence Fawcett documented this wave in Clear Intent (1984) based on FOIA documents.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "primera_audiencia_del_congreso",
@@ -5992,7 +6114,8 @@ window.RDC_DATA = {
       "name_en": "First Congressional Hearing",
       "role_en": "Science Challenges the USAF",
       "bio_en": "Event Description: On July 29, 1968, the U.S. House Committee on Science and Astronautics held the first Congressional hearing dedicated specifically to the UFO phenomenon. Six distinguished civilian scientists testified: Dr. James McDonald (atmospheric physicist, University of Arizona), Dr. J. Allen Hynek (astronomer, Northwestern University and Project Blue Book advisor), Dr. Carl Sagan (astronomer, Cornell), Dr. Robert Baker (astronomer and dynamicist), Dr. Donald Menzel (astrophysicist, Harvard) and Dr. Robert Hall (sociologist).\n\nJames McDonald's Testimony: McDonald dominated the hearing's most significant moment by presenting a systematic analysis of 41 cases selected from Project Blue Book's archive that had been filed with what he judged scientifically inadequate explanations. He argued that a small but significant percentage of cases represented a real physical phenomenon without possible conventional explanation, and that Project Blue Book's attitude was not scientific but one of public relations.\n\nConsequences and Legacy: The hearing produced no immediate changes in official policy, but established a fundamental precedent: Congress recognised the topic as worthy of serious scientific investigation. McDonald paid a personal price for his activism and died in 1971 in circumstances that have been the subject of debate. His analysis of Blue Book cases remains considered one of the most rigorous works in scientific ufology.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "proyecto_de_revision_de_la_faa",
@@ -6013,7 +6136,8 @@ window.RDC_DATA = {
       "name_en": "FAA Review Project",
       "role_en": "Commercial Pilots Speak Out",
       "bio_en": "Event Description: Throughout 1994, researcher and journalist Leslie Kean began a systematic documentation process of commercial pilot encounters with unidentified objects, in collaboration with the French organisation COMETA (Comité d'Études Approfondies). This work would culminate in the influential French COMETA Report of 1999. In parallel, several commercial and military pilots from different countries began formally reporting encounters to organisations like NARCAP (National Aviation Reporting Center on Anomalous Phenomena), founded by Dr. Richard Haines, a former NASA researcher.\n\nThe COMETA Report (France, 1999): The COMETA report, written by a group of retired French generals, admirals and senior scientists (including former directors of CNES, the French space agency), was delivered to President Jacques Chirac and published as a supplement to the weekly VSD. Its conclusions were extraordinary for their source: it concluded that the extraterrestrial hypothesis was the most likely to explain the best-documented cases, and recommended urgent international cooperation to study the phenomenon. The fact that senior French officers and scientists reached these conclusions officially, without the American stigma, was a historic milestone.\n\nRelevance: This period establishes that the phenomenon is not exclusively an American matter — pilots of all nationalities report consistent encounters, and at least one Western government (France) produced an official report that considered the extraterrestrial hypothesis with scientific seriousness.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "new_york_times",
@@ -6083,7 +6207,8 @@ window.RDC_DATA = {
       "name_en": "New York Times",
       "role_en": "The Great AATIP Revelation",
       "bio_en": "Event Description: On December 16, 2017, the New York Times published two simultaneous investigative articles that shook the global UAP narrative. The first, titled 'Glowing Auras and Black Money: The Pentagon's Mysterious U.F.O. Program', revealed the existence of AATIP (Advanced Aerospace Threat Identification Program), a secret Pentagon program with $22 million in total funding between 2007 and 2012. The second article was accompanied by the 'Tic Tac' video, which went viral globally within hours. The authors were Leslie Kean, Ralph Blumenthal and Helene Cooper.\n\nThe Architecture of the Revelation: The publication was not spontaneous but the result of years of coordinated work. Luis Elizondo had resigned weeks earlier sending a letter to Defense Secretary James Mattis criticising internal 'bureaucracy' and 'opposition' to the research. Christopher Mellon, former Deputy Assistant Secretary of Defense for Intelligence, had acted as a bridge between Elizondo and the Times journalists. To The Stars Academy (TTSA), founded by Tom DeLonge, was the vehicle that orchestrated the leak of the declassified videos. Two Navy videos came out that day, FLIR (Tic Tac) and Gimbal; the third, GoFast, was released in March 2018.\n\nImpact and Consequences: This moment marks the turning point between the era of total stigma and the era of progressive institutional disclosure. In the six years that followed, Congress would create UAPTF (2020), mandate a public report (2021), and hold historic hearings (2023). Everything that came after has its direct genesis in that December 16, 2017 article.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "desclasificacion_parcial_del_dod",
@@ -6104,7 +6229,8 @@ window.RDC_DATA = {
       "name_en": "Partial DoD Declassification",
       "role_en": "The Navy Acknowledges the Videos",
       "bio_en": "Event Description: In April 2019, the U.S. Navy issued an official statement acknowledging that the three videos — 'FLIR1/Tic Tac', 'Gimbal' and 'GoFast' — were 'real' in the sense that they showed genuinely unidentified aerial phenomena and had been filmed by Navy pilots. This statement, though carefully worded to not confirm anything about the nature of the objects, was historically significant: it was the first time the Department of Defense officially acknowledged the existence of unidentified objects with capabilities that exceeded available technical understanding.\n\nContext of the Decision: The statement was a direct consequence of media and Congressional pressure following the December 2017 New York Times article. The Navy simultaneously updated its UAP reporting protocols, creating for the first time a formal, non-punitive process for pilots to document encounters. According to Ryan Graves, this protocol change was an implicit acknowledgment that sightings were frequent and had been systematically under-reported.\n\nRelevance: The official declassification came in April 2020 when the DoD released the three videos with a statement declaring them 'declassified to clear up any misconceptions by the public on whether the footage that has been circulating in the media is real.' The phrase 'clear up misconceptions' — rather than an explanation — was analysed extensively by Elizondo and Mellon as a veiled confirmation that more unpublished material exists.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "informe_uaptf",
@@ -6125,7 +6251,8 @@ window.RDC_DATA = {
       "name_en": "UAPTF Report",
       "role_en": "The Government Admits 143 Unexplained Cases",
       "bio_en": "Event Description: On June 25, 2021, the Pentagon's Unidentified Aerial Phenomena Task Force (UAPTF) published its preliminary report to Congress, drafted in compliance with a directive included in the 2021 National Defense Authorization Act. The report analysed 144 UAP cases between 2004 and 2021, all reported by military personnel. Of these, 143 remained without satisfactory explanation. Only one was explained (a deflated balloon). The report recognised five possible origin categories: confusion with conventional objects, atmospheric phenomena, classified own or allied programs, foreign adversary technology, and a fifth category labelled simply 'Other'.\n\nHistoric Acknowledgements: Beyond the numbers, the report contained unprecedented acknowledgements: that UAPs represented a real risk to airspace safety and national security; that the data gap was partly the result of an institutional stigma that discouraged reporting; that some UAPs showed 'advanced' manoeuvring capabilities and technology; and that analysis was limited by lack of high-quality sensor data. The 'Other' category was interpreted by researchers as the first official admission that some phenomena have no known conventional explanation.\n\nConsequences: The report triggered the creation of AARO (2021), the Congressional hearings of 2022 and 2023, and the UAP Disclosure Act of 2023.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "primera_audiencia_publica_del_congreso_sobre_uaps_",
@@ -6146,7 +6273,8 @@ window.RDC_DATA = {
       "name_en": "First Public Congressional Hearing on UAPs in 54 Years",
       "role_en": "",
       "bio_en": "Event Description: On May 17, 2022, the House Intelligence Committee's Counterintelligence Subcommittee held the first public Congressional hearing on UAPs since 1968. Deputy Defense Secretary for Intelligence Ronald Moultrie and Deputy Director of Naval Intelligence Scott Bray testified. For the first time in a public hearing, Congress was informed that the number of government-documented UAP cases had grown from 144 to over 400 in less than one year of active collection, and that some showed 'unusual flight or performance characteristics'.\n\nThe Videos: During the hearing two clips were shown: a very short one, filmed from a fighter cockpit, in which an object flashes past and which remained unexplained, and another with flashing triangular lights filmed at night through a viewer. Bray explained that the triangular shape was an effect of the night-vision device and the camera: a drone's light, seen through that equipment, looks like a triangle.\n\nRelevance: The 2022 hearing demonstrated that the process initiated in 2017 was not a media flash in the pan but a real institutional shift. The presence of senior Pentagon officials answering public questions about UAPs — unthinkable years earlier — was itself historic.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "audiencia_historica",
@@ -6167,7 +6295,8 @@ window.RDC_DATA = {
       "name_en": "The Historic Hearing",
       "role_en": "Grusch, Fravor and Graves Under Oath",
       "bio_en": "Event Description: On July 26, 2023, the House Oversight Committee's Subcommittee on National Security, the Border, and Foreign Affairs held the most impactful public hearing in modern UAP history. Three sworn witnesses testified: former intelligence officer David Grusch, retired Commander David Fravor and former Navy pilot Ryan Graves. Grusch claimed under oath that the U.S. possesses craft and remains of non-human origin, according to people with direct access who told him so, and that there exists an unauthorised special access program that has been systematically concealed from Congress for decades. He described receiving retaliation after filing his complaints through the appropriate legal channels of the Intelligence Community Inspector General.\n\nLegal Weight of the Statements: Grusch's claims, made under Congressional oath, carry direct and immediate legal implications: lying would constitute federal perjury with serious criminal consequences for a former intelligence officer. The fact that Grusch was willing to make these claims under these conditions was interpreted by multiple legal analysts and by Congress itself as an indicator of the seriousness of his convictions. His attorney, former ICIG Charles McCullough III, vouched for the credibility of the complaint process.\n\nImpact and Consequences: Bipartisan legislators expressed unprecedented frustration at the Pentagon's lack of cooperation. The hearing surpassed 10 million streaming views in 48 hours. DOPSR-cleared declarations from all three witnesses remain publicly available on oversight.house.gov — meaning the Pentagon checked that they contained no classified information, not that it confirms what they say.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "betty_y_barney_hill",
@@ -6222,7 +6351,8 @@ window.RDC_DATA = {
       "role_en": "The Case That Shaped Abduction Accounts",
       "bio_en": "Event Description: On the night of September 19–20, 1961, Betty and Barney Hill, a couple from Portsmouth, New Hampshire, observed a luminous object that seemed to follow them while driving back from Montreal. Barney stopped on the road and, with binoculars, observed the object at low altitude with figures inside looking at him. At that moment, according to their account, they suffered a temporary amnesia and arrived home two hours later than expected, with Barney's shoes inexplicably scraped and Betty's dress torn.\n\nThe Investigation and Hypnotic Regression: In 1964, more than two years later, with Barney suffering from insomnia and anxiety, both underwent hypnotic regression sessions with Dr. Benjamin Simon, a prestigious psychiatrist with no prior connection to the UFO topic. Under hypnosis, they recounted in separate sessions having been led into a craft, physically examined by small beings with large heads, and returned to the car. Simon believed they were sincere, but not that they had been abducted: he concluded it was a fantasy born of Betty's dreams, which she had written down and told, and which Barney knew. The two accounts therefore cannot be considered independent.\n\nRelevance and Legacy: The Hill case is foundational to the abduction phenomenon. Its evidential value does not depend on whether the event was physically real, paranormal, or psychological: in any of the three scenarios, it was the first to be documented in depth, with recordings and a psychiatrist involved. It is not the oldest: Brazilian farmer Antônio Vilas-Boas told his story in 1957. The star map Betty drew under hypnosis — subsequently identified as the Zeta Reticuli system by Marjorie Fish, a schoolteacher and amateur astronomer — remains the subject of debate.",
       "group_en": "Contact & Civilian Witnesses",
-      "photo": "assets/faces/betty_y_barney_hill.PNG?v=286945"
+      "photo": "assets/faces/betty_y_barney_hill.PNG?v=286945",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "travis_walton",
@@ -6269,7 +6399,8 @@ window.RDC_DATA = {
       "role_en": "The Abduction with Seven Witnesses",
       "bio_en": "Event Description: On November 5, 1975, six forestry workers on Mike Rogers's crew observed their colleague Travis Walton approach a luminous object in the Sitgreaves National Forest, Arizona, and be knocked down by a beam of light from the object. Terrified, they fled in their truck. When they returned, Walton had vanished. He remained missing for five days before reappearing at a payphone 30 km from where he was last seen, disoriented and several kilos lighter.\n\nWhat Sets This Case Apart: The most exceptional characteristic is that it has six witnesses to the moment of disappearance, all members of the same crew, which is very rare in abduction accounts. Police gave the six a polygraph test: five passed and the sixth was inconclusive. Three of the four questions were about whether they had killed Walton; only one was about the object. The examiner, Cy Gilson, worked for the Arizona police, not the FBI. Walton failed his first test: the examiner, John McCarthy, said he was trying to deceive him. The National Enquirer, which was paying, knew this and published the story without saying so. The tests he passed came later. Today the polygraph is not considered reliable evidence either way.\n\nRelevance: Immortalised in the film Fire in the Sky (1993), the Walton case demonstrates that the contact phenomenon is not exclusively an individual subjective experience: here an adult was searched for during five days, and several people witnessed the alleged 'abduction'. Walton has consistently maintained his account for 50 years.\n\nWhat casts doubt on it: Sixteen days earlier, television had aired a film about the Hills. In 2021 Mike Rogers, the crew boss, said on the phone that it had all been staged; he later retracted and apologised. He died in February 2026 and his daughter says he confessed again, although there is no recording. Another crew member, Steve Pierce, has said he no longer believes it. It has not been shown that Walton is lying, but neither is this an unassailable case.",
       "group_en": "Contact & Civilian Witnesses",
-      "photo": "assets/faces/travis_walton.jpg?v=27185"
+      "photo": "assets/faces/travis_walton.jpg?v=27185",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "bob_lazar_y_el_area_51",
@@ -6371,7 +6502,8 @@ window.RDC_DATA = {
       "name_en": "Bob Lazar and Area 51",
       "role_en": "The First Major Technical Leak",
       "bio_en": "Event Description: In 1989, self-declared physicist Bob Lazar was interviewed by journalist George Knapp of KLAS-TV in Las Vegas, initially hiding his identity. Lazar claimed to have worked at a classified facility designated S-4, located at Papoose Lake adjacent to the known Area 51 (Groom Lake), for the Department of the Navy. According to his account, his task was reverse engineering of a propulsion system based on gravitational field manipulation, using an unknown fuel element with properties matching those of Element 115 (Moscovium) — not synthesised until 2003, fourteen years after his claims.\n\nThe Element 115 Prediction: Lazar's 1989 description of Element 115 with properties including antimatter emission was made when the element was theoretical and its synthesis considered decades away. Its 2003 synthesis by Russian and Swedish researchers, though not confirming the exotic properties Lazar described, is the most frequently cited point by his defenders as evidence of genuine technical knowledge.\n\nCredibility and Controversy: Lazar's academic records (he claims degrees from MIT and Caltech) cannot be verified. However, Knapp verified he had a work contract from the Department of the Navy at Area 51, and several witnesses corroborated having seen him at the facilities. The Lazar case remains among the most polarising: either the greatest fraud in the history of ufology, or the most significant technical leak ever made. No satisfying middle ground exists.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "ruwa_zimbabwe",
@@ -6392,7 +6524,8 @@ window.RDC_DATA = {
       "name_en": "Ruwa, Zimbabwe",
       "role_en": "62 Children and the Craft in the Schoolyard",
       "bio_en": "Event Description: On September 16, 1994, during the morning recess of Ariel School in Ruwa, Zimbabwe, 62 children aged 6 to 12 reported seeing one or more objects descend in a wooded area adjacent to the school playground, and having an encounter with beings that exited the objects. The teachers were inside the building at the time. When the children were gathered, their descriptions were consistent on the main elements: a small silver craft, one or two small beings dressed in black, with large eyes. Some children thought of a tokoloshe, a being from local folklore.\n\nThe first interviews: The BBC arrived three days later, and on the fourth day local researcher Cynthia Hind asked the children to draw what they had seen. The drawings are very similar. Hind spoke to them in groups, in front of one another, which can contaminate accounts.\n\nDr. John Mack's Investigation: The most relevant researcher to document the case was Dr. John Mack, Professor of Psychiatry at Harvard Medical School and Pulitzer Prize winner. Mack arrived in November, two months later, and did interview several children one by one. He concluded they were describing an experience that had been real for them. The message about caring for the planet appears strongly in those conversations; it is absent from the first interviews.\n\nRelevance: Ruwa is the most documented case of collective childhood encounter in history. Its value lies in so many children telling something similar, and in many of them still maintaining it as adults. Several things weigh against it: it was a private school whose families had access to films and television; two nights earlier a fireball, probably a Russian rocket re-entering, had been seen across the region and the country was talking about UFOs; and in 2023 a former pupil, Dallyn, said in a Netflix documentary that it all began with a prank of his, although in 2008 he had said on camera that he saw it too. The case was documented in the film Ariel Phenomenon (2022).",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "el_caso_kaikoura_nueva_zelanda",
@@ -6413,7 +6546,8 @@ window.RDC_DATA = {
       "name_en": "The Kaikoura Case, New Zealand",
       "role_en": "Objects Filmed on TV",
       "bio_en": "Event Description: In December 1978, a crew from Australian television network Channel 0/Ten, travelling aboard a Safe Air cargo Argosy flight over New Zealand's Kaikoura region, filmed unidentified luminous objects for over 16 minutes while Wellington radar recorded anomalous echoes that same night. Christchurch radar saw nothing. The pilots, onboard journalists and radar operators experienced one of the longest and best-documented radar-visual-filming sequences in history.\n\nScientific Analysis: American physicist Dr. Bruce Maccabee, optics scientist for the U.S. Navy, conducted the most exhaustive image analysis. He concluded the objects could not be explained as Venus, ship lights, marine bioluminescence (a popular hypothesis at the time) or any other known conventional phenomenon. His analysis, published in a scientific journal, was answered years later by New Zealand scientist William Ireland, who sees in some frames rows of lamps like those of squid boats fishing at night.\n\nRelevance: Kaikoura is one of the most complete cases outside the United States: there is film, an audio tape and radar. It demonstrates the phenomenon is global, that authorities in other countries (New Zealand, Australia) also had radar data on unidentified objects, and that the institutional minimisation response is not an American monopoly.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "o_hare_international_airport",
@@ -6434,7 +6568,8 @@ window.RDC_DATA = {
       "name_en": "O'Hare International Airport",
       "role_en": "The Disc Under the Clouds",
       "bio_en": "Event Description: On November 7, 2006, at approximately 4:15 pm local time, more than a dozen United Airlines employees — including pilots, mechanics and ground staff — observed a circular metallic object approximately 6 metres in diameter hovering stationary under the clouds over Gate C17 at Chicago O'Hare International Airport. The object, described as silver and perfectly circular with no visible markings or lights, remained stationary for several minutes before accelerating vertically and punching through the cloud layer at high speed, leaving a circular hole that took several minutes to close.\n\nInstitutional Response: The FAA initially denied receiving any report. Weeks later, in response to a FOIA request by journalist Jon Hilkevitch of the Chicago Tribune, it admitted receiving a call from a United Airlines supervisor reporting the object. The FAA determined the case did not require investigation. The Chicago Tribune article was the most-read in the newspaper's history up to that point.\n\nRelevance: O'Hare 2006 is the most recent UFO case with the highest number of professional witnesses (qualified pilots and aviation personnel) on the U.S. continental mainland. The FAA's response — denying the existence of reports, being contradicted by FOIA, then attributing the event to atmospheric phenomena without investigation — is the most recent and clearest example of the systematic pattern of institutional minimisation.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "la_ola_de_1947",
@@ -6455,7 +6590,8 @@ window.RDC_DATA = {
       "name_en": "The 1947 Wave",
       "role_en": "The Year Everything Changed",
       "bio_en": "Event Description: The summer of 1947 was a historic turning point. On June 24, civilian pilot Kenneth Arnold reported observing nine objects in formation flying at speeds he estimated at over 1,700 km/h near Mount Rainier, Washington. His description of the objects' movement ('like saucers skipping on water') was misinterpreted by the press, which coined the term 'flying saucer' that would define the phenomenon forever. Arnold's report triggered an avalanche: in the summer of 1947 alone, the FBI and USAF recorded over 850 sightings across U.S. territory.\n\nImmediate Institutional Response: In September 1947, General Nathan Twining, commander of Air Materiel Command, wrote a classified memorandum stating that the 'flying discs' were 'real and not fictitious' and that their performance characteristics — speed, manoeuvrability, absence of propulsion emissions — suggested 'they may represent the technical efforts of some foreign nation'. This memorandum, declassified decades later, is the first official U.S. document treating the phenomenon with technical seriousness.\n\nRelevance: 1947 is the year in which three foundational events coexist: the Arnold report (placing the phenomenon in public consciousness), the Roswell crash (inaugurating the recovery and cover-up program), and the Twining memo (proving the government took the phenomenon seriously while publicly preparing its minimisation strategy).",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "kingman_arizona",
@@ -6486,7 +6622,8 @@ window.RDC_DATA = {
       "name_en": "Kingman, Arizona",
       "role_en": "The Desert Crash and the Engineer",
       "bio_en": "Event Description: In May 1953, according to the testimony of aerospace engineer Arthur Stansel (revealed publicly under the pseudonym 'Fritz Werner' before signing a statement with his real name before his death), he was transported in a bus with blacked-out windows together with other specialists to a desert area outside Kingman, Arizona. At the site, he found an oval-shaped object approximately 10 metres in diameter, dark copper in colour, with no signs of severe impact. He was assigned to estimate the impact speed based on ground marks, which he calculated at around 50 km/h — consistent with a controlled landing rather than a violent crash.\n\nPartial Corroboration: Researcher Raymond Fowler compiled Stansel's testimony in detail, and the description is consistent with other recovery accounts of the same era in terms of operational protocol: compartmentalised transport, specialised personnel without overall visibility, forced confidentiality.\n\nWright-Patterson Verification (UAP Gerb 2025): Stansel worked documentably at Wright-Patterson AMC under Dr. Eric Wang, director of the Special Studies Department repeatedly linked by witnesses to disc reverse-engineering programs. His immediate supervisor was Dr. Ed Doll, director of Project Upshot-Knothole — the 1953 Nevada nuclear test series. This command chain places Stansel at the exact intersection of the AEC nuclear apparatus and the AMC UAP recovery apparatus.\n\nSecond Witness — Bill Uhouse: Engineer and USMC veteran Bill Uhouse independently declared having built a flying disc flight simulator based directly on the Kingman recovered craft, operational in the EG&G/Area 51 network from 1963–64. The concordance between Stansel's testimony about the craft and Uhouse's about its replica is one of the strongest cross-referenced data points in the case.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "levelland_texas",
@@ -6507,7 +6644,8 @@ window.RDC_DATA = {
       "name_en": "Levelland, Texas",
       "role_en": "Eleven Cars Stalled by the Same Object",
       "bio_en": "Event Description: On the night of November 2–3, 1957, a wave of vehicle-stalling incidents was reported near Levelland, Texas. Over approximately four hours, at least eleven separate drivers reported their vehicles' engines dying and headlights failing as they approached a luminous egg-shaped object sitting on or near the road. When the object departed, vehicles restarted spontaneously.\n\nKey Features: The incidents were reported by independent witnesses who had no contact with each other, all describing the same sequence: engine failure on approach, object departure, spontaneous restart. The electromagnetic interference pattern was consistent across all reports.\n\nInstitutional Response: Project Blue Book investigated and attributed the incidents to ball lightning and electrical storms, despite no storm being reported that night. Sheriff Weir Clem personally witnessed an object, but his account was also minimised.\n\nRelevance: Levelland 1957 is the classic case for electromagnetic effects of UAPs on vehicle systems — a pattern that appears repeatedly in the global incident record and that constitutes one of the most physically verifiable interactions between UAPs and human technology.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "japan_air_lines_1628",
@@ -6538,7 +6676,8 @@ window.RDC_DATA = {
       "name_en": "Japan Air Lines 1628",
       "role_en": "The Cargo Pilot and the Giant Object",
       "bio_en": "Event Description: On November 17, 1986, Japan Air Lines cargo flight JAL 1628, a Boeing 747 piloted by Captain Kenjyu Terauchi, encountered two unusual objects followed by a massive unidentified craft while flying over Alaska. The initial objects were described as emitting bursts of light; the larger object was described by Terauchi as 'twice the size of an aircraft carrier', blocking out stars behind it and visible on the aircraft's weather radar.\n\nInstitutional Response: The FAA investigated and found a serious, sober crew. It then reviewed the radar and concluded that the return was probably a reflection of the aircraft itself. Terauchi was eventually grounded (reportedly due to his public discussion of the encounter) before being reinstated. Two other aircraft that approached to look saw nothing, and it emerged that Terauchi had reported other sightings, before and after. John Callahan, then at the FAA, maintains instead that there was a meeting with the CIA and that they were asked to keep silent.\n\nCapt. Terauchi's Account: Terauchi, a veteran pilot with over 10,000 flight hours, maintained his account consistently throughout his career. He described the experience as the most significant of his professional life and expressed frustration at the institutional response.\n\nRelevance: JAL 1628 is less a radar proof than an example of the stigma that leads pilots to keep quiet: a very experienced captain with little to gain, and an official file that can be read today.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "illinois_police_ufo",
@@ -6559,7 +6698,8 @@ window.RDC_DATA = {
       "name_en": "Illinois Police UFO",
       "role_en": "Five Officers, One Object",
       "bio_en": "Event Description: In the early morning hours of January 5, 2000, five separate police officers in southern Illinois independently reported a massive triangular or boomerang-shaped object flying at low altitude. The sightings occurred as the object appeared to move between towns, with each officer reporting it as it passed their jurisdiction. Radio communications between the officers were recorded and later released, providing real-time testimony.\n\nKey Features: The incident involved five independent professional witnesses (law enforcement officers) who did not know each other were reporting the same object. Their descriptions were consistent: a large craft with lights, moving silently at low altitude. No conventional aircraft matches the described appearance and flight characteristics.\n\nRelevance: The Illinois Police UFO case is significant for the quality of its witnesses (trained law enforcement observers), the independent corroboration (five separate reports), and the real-time radio recordings. It is one of the most frequently cited modern civilian UAP cases with high witness credibility.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "uss_russell_y_uss_omaha",
@@ -6580,7 +6720,8 @@ window.RDC_DATA = {
       "name_en": "USS Russell and USS Omaha",
       "role_en": "Transmedium Objects and the Navy's 2021 Footage",
       "bio_en": "Event Description: In 2021, Jeremy Corbell and George Knapp published video footage taken aboard USS Russell and USS Omaha that showed UAPs hovering over and in some cases apparently entering the ocean. The USS Omaha footage in particular showed a spherical object flying low over the ship before appearing to submerge into the Pacific Ocean without debris or impact signature.\n\nPentagon Confirmation: The Pentagon confirmed the authenticity of both sets of footage. The USS Omaha footage was taken by FLIR and shows the object's behaviour in infrared, with the ocean surface clearly visible as the object descends.\n\nTransmedium Significance: The apparent entry into the ocean without disturbance or debris represents the clearest footage evidence of 'transmedium' UAP behaviour — the ability to transition between air and water without the hydrodynamic shock that would destroy any conventional aircraft or missile. This aligns with the 'transmedium' capability described as one of Elizondo's '5 Observables'.\n\nThe official explanation: On May 17, 2022, Scott Bray, of Naval Intelligence, told Congress that the pyramid-looking objects were unmanned aerial systems, and that the triangular shape was produced by the night-vision optics. There is no settled explanation for the Omaha video.\n\nThe channel's reading: Attributing is not the same as fully explaining. Anything that flies without a visible pilot is, by definition, a drone, so the word says little. It has not been made public whose they were, where they flew from, or how they could surround warships for days.\n\nRelevance: USS Russell and USS Omaha are among the videos most cited in favour of transmedium behaviour. The Pentagon confirmed that Navy personnel recorded them, not what they show.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "el_memo_hottel",
@@ -6601,7 +6742,8 @@ window.RDC_DATA = {
       "name_en": "The Hottel Memo",
       "role_en": "The FBI's Most-Viewed Document",
       "bio_en": "Overview: The Hottel Memo is an FBI document dated March 22, 1950, from Guy Hottel, Special Agent in Charge of the Washington D.C. field office, to FBI Director J. Edgar Hoover. It is the most-viewed document in the FBI's online Vault (digital archive), with millions of accesses.\n\nContent: The memo reports, third-hand, that an informant claimed the U.S. Air Force had recovered three 'flying saucers' with 'human-shaped' occupants approximately 3 feet tall, dressed in metallic cloth, allegedly in New Mexico. The memo describes the saucers as circular, approximately 50 feet in diameter, with raised centres.\n\nLimitations: The FBI notes the memo reflects an unverified third-hand report and does not represent FBI findings or conclusions. The original source of the information was linked to a known UFO con artist of the era, reducing its evidentiary value.\n\nRelevance: Despite its dubious sourcing, the Hottel Memo is significant as documentary evidence that UFO reports were circulating at the highest levels of U.S. law enforcement in 1950 — and that the description of recovered small humanoid occupants was already present in official government files three years after Roswell.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "el_informe_condon",
@@ -6632,7 +6774,8 @@ window.RDC_DATA = {
       "name_en": "The Condon Report",
       "role_en": "The Academic Study That Closed Blue Book",
       "bio_en": "Overview: The Condon Report (formally: Scientific Study of Unidentified Flying Objects) was a $500,000 study of UFOs by the University of Colorado, funded by the U.S. Air Force, produced between 1966 and 1968 under physicist Edward Condon. Its conclusions, recommending no further scientific study of UFOs, provided the justification for closing Project Blue Book in 1969.\n\nControversy: Almost immediately upon its release, the report's methodology was challenged. Scientists including James McDonald (who analysed it most thoroughly) noted that the report's summary conclusions contradicted the findings of many individual case studies within it — specifically that Condon's dismissive summary did not accurately represent the scientific analysis conducted by his own team. Approximately 30% of the cases analysed were unexplained by Condon's own investigators. The National Academy of Sciences reviewed the report and endorsed it.\n\nThe Low Memo: A key piece of context was the 'Low Memo', written by project coordinator Robert Low before the study began, stating: 'The trick would be, I think, to describe the project so that, to the public, it would appear a totally objective study but, to the scientific community, would present the image of a group of nonbelievers.' To many, this suggested the conclusions were predetermined. The memo reached the press through Look magazine in 1968.\n\nRelevance: The Condon Report is the definitive case study of how scientific authority can be leveraged to close a line of inquiry — the institutionalisation of dismissal as scientific method.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "operacion_pradesh",
@@ -6653,7 +6796,8 @@ window.RDC_DATA = {
       "name_en": "Operation Pradesh",
       "role_en": "The Pentagon's Internal Disinformation Program",
       "bio_en": "Overview: Operation Pradesh (also referred to in various documents as a component of broader UFO counterintelligence operations) refers to alleged Pentagon and Air Force Office of Special Investigations (AFOSI) programs designed to confuse, discredit and manage the public and media narrative around UFO phenomena.\n\nThe Bennewitz Case: The best-documented instance involves physicist Paul Bennewitz, who in the early 1980s intercepted what he believed were communications between aliens and humans near Kirtland Air Force Base, New Mexico. AFOSI agent Richard Doty, acting under orders, fed Bennewitz with fabricated alien documents and films, a disinformation campaign that contributed to Bennewitz's mental breakdown. This has been partially confirmed through FOIA documents and Doty's own subsequent admissions.\n\nBroader Pattern: Researchers including Jacques Vallée have documented a broader pattern of deliberate disinformation — including the MJ-12 document forgeries — that appears designed to keep genuine UAP research off-balance, attributing specific manipulations to government-connected individuals.\n\nRelevance: Operation Pradesh and related disinformation programs demonstrate that the UAP cover-up is not merely passive (classified files, denied requests) but active: the deliberate injection of false information into the research community to prevent accurate understanding.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "david_grusch_event",
@@ -6756,7 +6900,8 @@ window.RDC_DATA = {
       "name_en": "David Grusch's Whistleblower Complaint",
       "role_en": "The Whistleblower Who Changed Everything",
       "bio_en": "What happened: In May 2022, intelligence officer David Grusch, of the NGA and former NRO representative on the UAP Task Force, filed a formal complaint with the Inspector General of the Intelligence Community. He said that several highly cleared sources had told him of special access programs holding material of non-human origin, illegally hidden from Congress. The public learned of it in June 2023, through Leslie Kean and Ralph Blumenthal's article in The Debrief.\n\nWhat was found credible: The complaint was considered 'credible and urgent' and passed on to Congress. According to the firm that represented him, that assessment referred to information having been withheld from Congress, not to the existence of craft or bodies.\n\nWhy it matters: One person's claims are one thing. The same claims, made through the highest legal channel available to an intelligence whistleblower, are another: that does not make them true, but it means they have to be taken seriously.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "uap_disclosure_act",
@@ -6795,7 +6940,8 @@ window.RDC_DATA = {
       "name_en": "UAP Disclosure Act",
       "role_en": "Modelled on the JFK Records Act",
       "bio_en": "Overview: The UAP Disclosure Act (formally the Unidentified Anomalous Phenomena Disclosure Act) was introduced in the Senate in 2023 by Senators Chuck Schumer and Mike Rounds, modelled explicitly on the 1992 JFK Records Act. It proposed the mandatory declassification and public release of all government and contractor UAP records within a defined timeframe.\n\nKey Provisions: The Act proposed a Presidential UAP Records Review Board with subpoena powers, mandatory disclosure by all government agencies and private contractors of UAP-related records, eminent domain authority over any UAP-related materials in private hands, and compensation mechanisms for contractors voluntarily surrendering materials.\n\nLegislative Fate: A version of the Act was included in the 2024 NDAA but with key provisions weakened — notably removing the mandatory 'eminent domain' clause that would have allowed the government to reclaim materials allegedly held by private contractors. The independent review board was also removed. Schumer protested on the Senate floor that the same entities that had blocked disclosure for decades would now decide what to publish. Who exactly stopped it has not been established.\n\nThe new attempts: It was reintroduced in 2024 and 2025 without success. In 2026 the roles were reversed: on July 22 the House, which had cut it down, approved it, and on December 8 it was missing from the agreed text. On December 20 the whole defense bill stalled in the Senate, because of the war with Iran and not over this issue.\n\nRelevance: The UAP Disclosure Act represents the most significant legislative attempt to force declassification in the history of the phenomenon — and its partial defeat illustrates the institutional resistance that disclosure faces even when bipartisan Congressional support exists.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "hanford_nuclear_reservation",
@@ -6816,7 +6962,8 @@ window.RDC_DATA = {
       "name_en": "Hanford Nuclear Reservation",
       "role_en": "UFOs Over the Plutonium",
       "bio_en": "Event Description: From the late 1940s, personnel at the Hanford Site in Washington State — the primary U.S. facility for plutonium production for nuclear weapons — reported multiple encounters with unidentified aerial objects. The Hanford Site contained the largest concentration of nuclear reactors and plutonium processing facilities in the Western hemisphere during the Cold War. The reports began early: pilot Bud Clem said that in early 1945 he took off at night to chase a ball of light over the plant and could not catch it.\n\nDocumented Incidents: On July 5, 1952 the press reported that four pilots had seen a saucer near Hanford. On December 10 of that year an F-94 fighter saw, and picked up on radar, a light moving strangely; the case is in the Blue Book files, and some explain it as a balloon.\n\nRelevance: Hanford incidents are part of the broader pattern of UAP activity specifically concentrated around nuclear production and storage facilities — a pattern that spans Malmstrom, Rendlesham, the 1975 USAF base wave, and Hanford itself. The consistent association of UAPs with nuclear sites, whether weapons storage or production, is one of the most discussed patterns in the subject. These were also among the most closely watched places in the country.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "zhitkur_rusia",
@@ -6837,7 +6984,8 @@ window.RDC_DATA = {
       "name_en": "Zhitkur, Russia",
       "role_en": "A Story Without a Solid Source",
       "bio_en": "What is told: Zhitkur lies in the area of Kapustin Yar, the great Soviet missile range near Astrakhan. According to researcher Anton Anfalov and other authors, remains of recovered craft are kept there, and in 1993 several objects overflew the area and affected missile systems.\n\nWhat we know: None of those claims is backed by a document or a named witness that we have been able to check. The range exists and was highly secret, which makes it the perfect candidate for a legend like that of Area 51.\n\nThe Soviet case worth looking at: It is Usovo, in Ukraine, in October 1982, told by a colonel who investigated it and with an alternative explanation published years later. It has its own entry.\n\nRelevance: If there were similar incidents on both sides of the Iron Curtain, it would be harder to explain them as one side's secret weapon. But that argument needs solid cases, and this is not one yet.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "la_ola_de_triangulos_de_belgica",
@@ -6858,7 +7006,8 @@ window.RDC_DATA = {
       "name_en": "The Belgian Triangle Wave",
       "role_en": "13,000 Witnesses and USAF Radar Lock",
       "bio_en": "Event Description: Between November 1989 and April 1990, a wave of sightings of large, silent, low-flying triangular objects swept Belgium. Thousands of people reported sightings, among them on-duty police officers. The objects were described as large equilateral triangles with white lights at each corner and a central red pulsating light, flying silently at low altitude.\n\nOfficial Investigation: The Belgian Air Force officially acknowledged the wave and conducted an investigation. On the night of March 30-31, 1990, two F-16 fighters were scrambled. Their radars locked on for a few seconds, several times, to something showing changes in speed and altitude impossible for an aircraft. The pilots saw nothing with their own eyes. The Air Force shared its data and admitted it had no explanation; the later technical analysis judged the recordings insufficient to prove there was a craft: some returns could be the fighters detecting each other, others atmospheric effects.\n\nThe Petit-Rechain photo: The most famous image, a black triangle with three lights and another in the centre, circulated for twenty years and several experts studied it without finding the trick. In July 2011 its author, Patrick Maréchal, explained on television that he had made it with a piece of polystyrene, paint and torches, as a prank on his workmates.\n\nWhat remains: A fake photo does not erase the witnesses. Wilfried De Brouwer, then chief of operations and later a general, admits that the radar does not prove it and maintains that hundreds of people, many unconnected with each other, described in good faith something that remains unidentified. He asked the United States whether it had a secret aircraft there and was told no.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "las_luces_de_phoenix",
@@ -6879,7 +7028,8 @@ window.RDC_DATA = {
       "name_en": "The Phoenix Lights",
       "role_en": "The Largest Mass Sighting in U.S. History",
       "bio_en": "Event Description: On March 13, 1997, thousands of people across Arizona, Nevada and the Sonoran desert of Mexico observed two distinct events: a V-shaped formation of lights flying over Nevada and Arizona in the evening, and a series of stationary lights appearing over Phoenix later that night. The first event involved a massive craft (or formation) flying at low altitude; the second involved lights that may have been flares.\n\nScale: The Phoenix Lights is the largest mass-witness UAP event in U.S. history, with estimates of witnesses ranging from tens of thousands to hundreds of thousands. Governor Fife Symington, who initially mocked the event by having an aide appear in an alien costume at a press conference, later acknowledged that he had personally witnessed the V-formation and believed it was a genuine UAP.\n\nInstitutional Response: The USAF attributed the stationary lights to illumination flares dropped during a training exercise at Luke Air Force Base. The V-formation — the more extraordinary of the two events — was never officially explained.\n\nRelevance: The Phoenix Lights is significant for its sheer scale (number of witnesses), the involvement of a sitting state governor as a witness, and the unresolved nature of the more dramatic V-formation event — establishing that mass UAP sightings of extraordinary craft can occur over major population centres without producing an official explanation.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "aguadilla_puerto_rico",
@@ -6900,7 +7050,8 @@ window.RDC_DATA = {
       "name_en": "Aguadilla, Puerto Rico",
       "role_en": "Transmedium UAP on FLIR",
       "bio_en": "Event Description: In April 2013, a U.S. Customs and Border Protection aircraft operating a FLIR sensor system filmed an unidentified object near Rafael Hernández Airport in Aguadilla, Puerto Rico. The object was filmed crossing the land and, according to some analyses, entering the ocean and splitting in two. The footage was leaked in 2013 and subsequently analysed by the Scientific Coalition for UAP Studies (SCU).\n\nScientific Analysis: The SCU analysis, published in 2015, estimated the object's speed at 40–120 mph while submerged, its size at approximately 1.5–2 metres, and documented the transmedium transition clearly. The analysis concluded that no known natural phenomenon or man-made aircraft could account for the object's behaviour.\n\nAARO's conclusion: In March 2025 the Pentagon's office published its own analysis. It maintains that there are two objects, not one that splits, that they move at wind speed, that they do not enter the water, and that they were probably sky lanterns. Both studies look at the same video and reach opposite conclusions.\n\nSignificance: The Aguadilla footage predates the declassified Navy Tic Tac and GOFAST videos by several years and comes from a civilian law enforcement source. It is one of the most studied cases of alleged transmedium behaviour, and its value today lies in the debate being conducted with measurements anyone can check.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "uss_kearsarge_y_la_esfera",
@@ -6921,7 +7072,8 @@ window.RDC_DATA = {
       "name_en": "USS Kearsarge and the Sphere",
       "role_en": "Large Sphere Over the Carrier Strike Group",
       "bio_en": "Event Description: Multiple incidents involving a large metallic sphere (or cube-in-sphere) were reported by personnel aboard USS Kearsarge (LHD-3) and accompanying vessels in 2021. Jeremy Corbell reported and published video footage from these incidents, showing a spherical metallic object flying around and over the carrier group.\n\nPentagon Response: The Pentagon confirmed the authenticity of UAP footage from the general time period, though without specific confirmation of the Kearsarge incidents specifically.\n\nPattern: The USS Kearsarge sphere incidents are part of a broader pattern of 'cube-in-sphere' UAP sightings reported by Navy personnel around carrier groups between 2014 and 2021 — the same type described by Ryan Graves from the USS Theodore Roosevelt incidents. The consistency of the 'sphere' description across multiple independent reports from different vessels and years suggests a recurring, distinct UAP type.\n\nRelevance: USS Kearsarge adds to the body of recent Naval UAP incidents that collectively establish the phenomenon as persistent, geographically widespread, and associated specifically with carrier strike groups — raising national security questions about whether the phenomenon is specifically monitoring or probing U.S. Naval power projection assets.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "frederick_valentich",
@@ -6942,7 +7094,8 @@ window.RDC_DATA = {
       "name_en": "Frederick Valentich",
       "role_en": "The Pilot Who Vanished",
       "bio_en": "Event Description: On October 21, 1978, 20-year-old Australian pilot Frederick Valentich disappeared over Bass Strait while flying a Cessna 182 from Melbourne to King Island. During the flight, Valentich radioed Melbourne air traffic control to report a large unidentified object with 'four bright lights' flying above and circling his aircraft. His final transmission was: 'That strange aircraft is hovering on top of me again — it is hovering and it's not an aircraft.' The transmission then ended with a metallic scraping sound. Valentich, his aircraft and any wreckage were never found.\n\nATC Recording: The complete radio transmission between Valentich and Melbourne ATC was recorded and subsequently released. Valentich describes the object circling him repeatedly, at one point stating 'it seems to be playing some sort of game with me' — phrases difficult to attribute to misidentification of a conventional aircraft.\n\nInvestigation: Despite an extensive search, no trace of the aircraft or pilot was found. The Australian Department of Transport conducted an investigation that classified the incident as 'the reason for the disappearance of the aircraft has not been determined'.\n\nRelevance: Valentich is the most clearly documented case in the UAP corpus of a pilot disappearing mid-flight following real-time radio contact reporting a UAP encounter. The recording exists, the witness (ATC) exists, and the pilot and aircraft definitively vanished — making it impossible to attribute to post-hoc fabrication.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "varginha_brasil",
@@ -6995,7 +7148,8 @@ window.RDC_DATA = {
       "name_en": "Varginha, Brazil",
       "role_en": "Brazil's Roswell",
       "bio_en": "Event Description: In January 1996, a series of events in Varginha, Brazil, led to what several witnesses described as the recovery of non-human beings by the military and local authorities. On January 20, three girls, sisters Liliane and Valquíria Silva and their friend Kátia Xavier, encountered a being described as brownish-skinned, with large red eyes, an oily body and a strong ammonia-like smell, crouching in an alley. Police and military personnel subsequently reportedly captured and transported multiple such beings, with at least one allegedly dying in captivity at a local hospital.\n\nThe official version: The military inquiry, closed in 1997, concluded that what the girls saw was a local man with a disability, known as 'Mudinho', wet and crouching in the rain, and that the lorry movements were routine. They have always denied it.\n\nThe doctors: The work of documentary-maker James Fox has led people who had kept silent to speak. Neurosurgeon Ítalo Venturelli says he saw the creature at the Regional Hospital, and several colleagues who have known him for decades vouch for him. Military policeman Marco Eli Cherese, 23, who according to witnesses held one of the beings with his hands, died weeks later of a fulminant infection. Dr Cesário, who treated him, says they tried every antibiotic and none worked. The doctors consulted by Fox explain that the bacterium was rare but known; what they do not understand is that it behaved that way in someone so young.\n\nFrom Varginha to Washington: In January 2026, thirty years on, Fox took the case to Washington, with an event at the National Press Club and meetings with members of Congress. Among them was Eric Burlison, who listened to Venturelli and asked which other medical staff could back him up. Several witnesses were denied visas.\n\nThe city: Varginha now has an ET memorial, and the case is part of its cultural heritage. The previous mayor and the current one have both helped Fox. They do not claim it was extraterrestrial; they maintain that something happened there. There is no public physical evidence, but it is one of the cases with the most named witnesses outside the United States. Fox tells the story in Moment of Contact (2022) and its later extended version.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "el_memorandum_twining",
@@ -7042,7 +7196,8 @@ window.RDC_DATA = {
       "name_en": "The Twining Memorandum",
       "role_en": "First Official Document Taking UFOs Seriously",
       "bio_en": "Overview: On September 23, 1947, General Nathan F. Twining, Commander of Air Materiel Command (AMC) at Wright-Patterson AFB, sent a classified memorandum titled 'AMC Opinion Concerning Flying Discs' to General George Schulgen, of the Army Air Forces' intelligence staff. This document is one of the most significant in the UAP corpus.\n\nContent: Twining's memo stated that 'the phenomenon is something real and not visionary or fictitious', that reported objects 'approximate the shape of a disc', and that their performance 'lends credibility to the possibility that some of the sightings may represent genuine objects.' He recommended the immediate creation of a permanent, classified investigation program — which became Project Sign. He also wrote something that is rarely quoted: that the definitive proof was missing, namely wreckage recovered from a crash.\n\nSignificance: The Twining Memorandum establishes that, at the highest levels of the U.S. military in 1947, senior commanders took the UAP phenomenon seriously as a potential real phenomenon with national security implications. Written three months after Roswell and Kenneth Arnold's sighting, it shows how far the later public posture of dismissal was from what was being written internally. If there was Roswell debris at his own base, why does Twining write that there was none? Some answer that the letter had a lower classification; others, that it simply did not exist.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "informe_cometa_francia",
@@ -7073,7 +7228,8 @@ window.RDC_DATA = {
       "name_en": "COMETA Report, France",
       "role_en": "French Generals Consider the Extraterrestrial Hypothesis",
       "bio_en": "Overview: The COMETA Report (Committee for In-Depth Studies) was a 90-page report published in 1999 by a private association: a group of retired senior French military officers and scientists — including former heads of CNES (France's space agency) and senior intelligence officials — under the direction of General Denis Letty.\n\nConclusions: The report concluded that approximately 5% of UAP cases were 'inexplicable' by conventional means, and that the extraterrestrial hypothesis 'deserves to be considered seriously' — a remarkable conclusion from a body of senior military and scientific officials. It called for international cooperation on UAP research and for France to lead a European UAP investigation framework.\n\nSignificance: COMETA is not an official French government document, although it is often presented as one. It was handed to Prime Minister Lionel Jospin and President Jacques Chirac before publication. Coming from retired French generals, admirals and senior scientists rather than civilian researchers or politicians, it carries unusual weight for a private report.\n\nRelevance: The COMETA report suggests that the stigma around the subject does not weigh equally in every country, and provides a template for what a serious official government investigation might conclude.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "el_indio_guerrero_mexico",
@@ -7094,7 +7250,8 @@ window.RDC_DATA = {
       "name_en": "El Indio / Guerrero, Mexico",
       "role_en": "The Cross-Border Recovery",
       "bio_en": "See Coyame, Mexico node for the broader context of cross-border UAP recovery operations. El Indio/Guerrero refers to a 1974 incident in the Mexican state of Tamaulipas, near the Texas border, where a UAP reportedly collided with a small aircraft before crashing in the desert — an incident reconstructed by Elaine Douglass based on intelligence community sources. The incident illustrates the broader pattern of U.S. military cross-border operations to recover UAP materials, documented across multiple Latin American cases.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "caso_manises",
@@ -7125,7 +7282,9 @@ window.RDC_DATA = {
       "name_en": "Manises Case",
       "role_en": "An Airliner Diverted by Lights",
       "bio_en": "Event Description: On November 11, 1979, TAE flight JK-297, a Super Caravelle with 109 passengers coming from Salzburg via Palma de Mallorca, was flying to the Canary Islands when its captain saw two powerful red lights nearby and decided to divert to Manises Airport, near Valencia. A Spanish Air Force Mirage F-1 was later scrambled.\n\nMilitary Intercept: Captain Fernando Cámara chased one light, then another and another, for about an hour and a half. He said that whenever he got close, the alarm warning that a radar was locking on to his aircraft went off, while his own radar showed nothing: he could only see it with his eyes.\n\nOfficial Investigation: The Spanish Air Ministry conducted an investigation. Cámara has maintained his account in many later interviews. The case was documented in official Spanish military records.\n\nThe explanations: Researcher Juan Antonio Fernández Peris devoted a book to the case and concludes that several different things were stitched together: the flares of the Escombreras refinery stacks (Cartagena) on a very clear night, stars and planets and, for the fighter's alarm, perhaps electronic warfare from the U.S. Sixth Fleet. Cámara disagrees: he says he had seen those flares from the air hundreds of times. The fleet denied being in the area.\n\nRelevance: Manises is the best-known Spanish UAP case, with an identified military pilot, a civilian crew, a declassified file and a parliamentary question in 1980. Its open point is the fighter's radar warning, precisely where records are most needed.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCredit_en": "UAP Gerb – The First Commercial Flight Grounded Due to UFOs (Manises 1979)",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "uss_franklin_d_roosevelt",
@@ -7163,7 +7322,9 @@ window.RDC_DATA = {
       "name_en": "USS Franklin D. Roosevelt",
       "role_en": "Early Navy UAP Encounters",
       "bio_en": "Overview: The USS Franklin D. Roosevelt (CV-42) is associated with multiple early UAP reports from the late 1950s, when crew members on the carrier reported observing objects with extraordinary characteristics. These reports, filed through military channels, are among the earliest documented Navy UAP encounters and were known to investigators including the Condon Committee.\n\nSignificance: Early carrier-based UAP reports establish that the pattern of naval encounters — multiple observers, radar confirmation, objects with extraordinary performance — predates the modern era of UAP discussion and was known to the military and intelligence community from the beginning of the nuclear age.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCredit_en": "Richard Dolan – 5 Concealed Navy UFO Encounters (USS Franklin D. Roosevelt)",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "filer_s_files",
@@ -7201,7 +7362,9 @@ window.RDC_DATA = {
       "name_en": "Filer's Files",
       "role_en": "Weekly UAP Intelligence Brief",
       "bio_en": "Overview: Filer's Files is a weekly UFO/UAP intelligence brief produced by George Filer, a retired U.S. Air Force Major who served as an Intelligence Officer and flew B-52s. Filer has produced this weekly report since the late 1990s, compiling and analysing UAP sightings reports from military and civilian sources worldwide.\n\nSignificance: Filer's intelligence background and access to both official and unofficial sources has given his reports a distinctive character — combining the systematic structure of intelligence analysis with the breadth of civilian UAP research. His reports have been cited by researchers including the late Budd Hopkins and represent one of the oldest continuous documented UAP surveillance efforts.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCredit_en": "Richard Dolan – Three Forgotten US Navy UFO Encounters (Filer's Files)",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "la_primera_desclasificacion_trump_de_uap",
@@ -7222,7 +7385,8 @@ window.RDC_DATA = {
       "name_en": "Trump's First UAP Declassification",
       "role_en": "The First Official UAP Release",
       "bio_en": "Event Description: On May 8, 2026, by order of President Trump, the Department of War published on war.gov/UFO the first batch of declassified UAP files: 162 records from the DoD, the FBI, NASA and the State Department, plus 28 unresolved UAP videos. The Pentagon spoke of some 340 million hits in the first twelve hours; those are server requests, not people.\n\nContent and limits: The first package includes thermal video from MQ-9 Reaper drones and cases dating from 1944 to 2026. Journalists such as Ross Coulthart, and voices such as Luis Elizondo and David Grusch, maintain that the best material is being withheld. Congresswoman Anna Paulina Luna, who says she coordinated the release with the executive, has formally requested 46 more videos.\n\nRelevance: It is the first mass release of UAP files by the U.S. government itself. It does not replace the UAP Disclosure Act: here the government decides what to show, with no independent board to review it. By December 2026 there had been nine releases, with 602 files.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "la_audiencia_2025",
@@ -7243,7 +7407,8 @@ window.RDC_DATA = {
       "name_en": "The 2025 Hearing",
       "role_en": "Borland, Nuccetelli, Wiggins and Knapp before Congress",
       "bio_en": "Overview: On September 9, 2025, the House task force on declassification, chaired by Anna Paulina Luna, held the year's official UAP hearing, devoted to transparency and whistleblower protection. Testifying under oath were three current or former service members, Jeffrey Nuccetelli and Dylan Borland (Air Force) and Alexandro Wiggins (Navy), and journalist George Knapp, together with Joe Spielberger, a whistleblower-protection specialist.\n\nKey Testimony: Nuccetelli spoke of five incidents at Vandenberg between 2003 and 2005, the best known being the red square of October 14, 2003. Borland said that in the summer of 2012 a triangle some thirty metres across stopped almost above him at Langley, in silence. Wiggins described an object that rose from the sea and joined three others near the USS Jackson in 2023. Rep. Eric Burlison showed footage of a Hellfire missile hitting an orb off Yemen, apparently without destroying it.\n\nAn event often confused with it: On May 1, 2025, in a room in the Capitol complex, the UAP Disclosure Fund organised a briefing with Christopher Mellon, Kirk McConnell, Tim Gallaudet and Eric Davis, among others. Davis spoke there of craft recovered by the United States, Russia and China. Members of Congress attended, but it was not an official hearing and nobody was under oath.\n\nRelevance: It is the first hearing in which several service members described under oath what they say they saw themselves, not what others told them.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "westall_australia",
@@ -7274,7 +7439,8 @@ window.RDC_DATA = {
       "name_en": "Westall, Australia",
       "role_en": "200 Students and Teachers See a Landing",
       "bio_en": "Event Description: On April 6, 1966, approximately 200 students and teachers at Westall High School and State School in Clayton South, Victoria, Australia, observed an unidentified flying object land in a nearby paddock before rising and departing at high speed. The event occurred during the school day, giving it an unusually high number of immediate witnesses.\n\nWitness Accounts: The object was described as a grey or silver disc approximately the size of two family cars. Multiple witnesses saw it land in a depression in the ground and observed rings of flattened grass where it had rested. Several students who ran toward it reported being intercepted by men in dark suits and cars who arrived quickly after the landing.\n\nInstitutional Response: Teachers at both schools were reportedly instructed not to discuss the event, and some students claimed their accounts were dismissed or suppressed. Australian authorities conducted no official investigation. Researcher Keith Basterfield proposes a balloon from HIBAL, a program that measured atmospheric radioactivity: one may have drifted off course, which would explain the aircraft, the hurry and the silence. No document confirming it has surfaced, and several witnesses reject the balloon explanation.\n\nRelevance: Westall 1966 is the most significant mass-witness UAP landing event in Australian history, and the Southern Hemisphere's equivalent of the major U.S. mass-sighting cases. Its occurrence in a school setting, with hundreds of simultaneous witnesses of varying ages, makes it very hard to dismiss as an individual misperception. That they saw something is beyond doubt; what it was is not settled.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "trinity_1945",
@@ -7305,7 +7471,8 @@ window.RDC_DATA = {
       "name_en": "Trinity 1945",
       "role_en": "The First Recovery — Before Roswell",
       "bio_en": "Event Description: In August 1945, according to witnesses interviewed by Jacques Vallée and Peter Levenda for their book Trinity: The Best-Kept Secret (2021), an object crashed near the Trinity nuclear test site in New Mexico — approximately two years before Roswell. The primary witnesses were Reme Baca and Jose Padilla, then children, who discovered a crash site on the Padilla family ranch and found a damaged object with beings near it.\n\nKey Evidence: Vallée and Levenda spent years locating and interviewing surviving witnesses and their family members. Physical evidence described included unusual metal fragments from the site, some of which were later analysed. The timing — immediately following the first atomic bomb test in history — and location have led researchers to suggest a connection between the nuclear detonation and the crash.\n\nSignificance: If the Trinity case is authentic, it precedes Roswell as the first documented crash recovery in U.S. history, and its proximity to the Trinity test site adds a dimension of potential cause-and-effect between nuclear activity and UAP behaviour that recurs throughout the corpus.\n\nRelevance: The Trinity case, presented by two of the most methodologically rigorous researchers in the field (Vallée's scientific credibility, Levenda's historical research skills), represents the most serious attempt to document a pre-Roswell crash with named witnesses and physical evidence.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "la_anomalia_del_mar_baltico",
@@ -7313,10 +7480,10 @@ window.RDC_DATA = {
       "role": "60 Metros de Estructura a 90m de Profundidad",
       "type": "event",
       "group": "Contacto y Testigos Civiles",
-      "bio": "El descubrimiento: El 19 de junio de 2011, el equipo de búsqueda de tesoros Ocean X, liderado por el sueco Dennis Asberg, localizó con sonar de barrido lateral a 90 metros de profundidad en el Mar Báltico (entre Suecia y Finlandia) una estructura circular de aproximadamente 60 metros de diámetro con una pista de aterrizaje de 300 metros y una rampa ascendente. La forma y las marcas de arrastre en el sedimento sugieren que el objeto \"aterrizó\" hace miles de años.\n\nAnálisis e hipótesis: Inmersiones posteriores revelaron material que parecía quemado u oxidado. Equipos electrónicos fallaron sistemáticamente cerca del objeto (cámaras, teléfonos satelitales). Un análisis de las muestras recogidas encontró presencia de metales y minerales inusuales. La astrofísica Beatriz Villarroel ha referenciado la anomalía en sus análisis de transitorios históricos en el área nórdica.\n\nControversia: Geólogos propusieron que podría ser una formación natural de roca volcánica glacial. Asberg y Ocean X mantienen que las características son inconsistentes con procesos geológicos conocidos. El objeto no ha sido objeto de investigación oficial.\n\nNivel de evidencia: 🟨 3 Plausible-debatible — estructura documentada en sonar (verificable), naturaleza desconocida en disputa activa.",
+      "bio": "El descubrimiento: El 19 de junio de 2011, el equipo de búsqueda de tesoros Ocean X, liderado por el sueco Dennis Asberg, localizó con sonar de barrido lateral a 90 metros de profundidad en el Mar Báltico (entre Suecia y Finlandia) una estructura circular de aproximadamente 60 metros de diámetro con una pista de aterrizaje de 300 metros y una rampa ascendente. La forma y las marcas de arrastre en el sedimento sugieren que el objeto \"aterrizó\" hace miles de años.\n\nAnálisis e hipótesis: Inmersiones posteriores revelaron material que parecía quemado u oxidado. Equipos electrónicos fallaron sistemáticamente cerca del objeto (cámaras, teléfonos satelitales). Un análisis de las muestras recogidas encontró presencia de metales y minerales inusuales.\n\nControversia: Geólogos propusieron que podría ser una formación natural de roca volcánica glacial. Asberg y Ocean X mantienen que las características son inconsistentes con procesos geológicos conocidos. El objeto no ha sido objeto de investigación oficial.\n\nNivel de evidencia: 🟨 3 Plausible-debatible — estructura documentada en sonar (verificable), naturaleza desconocida en disputa activa.",
       "year": 2011,
-      "media": "https://www.youtube.com/watch?v=U6NuZxKCh9c",
-      "mediaCredit": "The Sol Foundation — Beatriz Villarroel: la Anomalía del Mar Báltico",
+      "media": "https://www.youtube.com/watch?v=aGqFOxuYRT0",
+      "mediaCredit": "Dennis Asberg, descubridor de la anomalía — American Alchemy (Jesse Michels)",
       "mediaCaption": "Contacto y Testigos Civiles",
       "blocs": [
         6
@@ -7349,8 +7516,10 @@ window.RDC_DATA = {
       "degree": 2,
       "name_en": "The Baltic Sea Anomaly",
       "role_en": "The Sunken Structure That Defies Explanation",
-      "bio_en": "Event Description: In 2011, Ocean X Team, a Swedish diving group led by Peter Lindberg and Dennis Åsberg, discovered an anomalous sonar reading at the bottom of the Baltic Sea (between Sweden and Finland) at a depth of approximately 85 metres. The object appeared on sonar as a circular disc-shaped structure approximately 60 metres in diameter with what appeared to be a raised circular feature in the centre, accompanied by a 300-metre track or 'runway' leading to it.\n\nInvestigation and Controversy: Subsequent diving expeditions reached the object and found it to be composed of unusual materials — described as volcanic rock by some geologists but with features inconsistent with natural geological formation according to others. The structure showed what appeared to be angular features, staircase-like formations and what the divers described as a possible entryway.\n\nScientific Assessment: Mainstream geologists generally attributed the structure to a natural glacially-formed geological formation. However, the anomaly attracted Beatriz Villarroel's attention as a potential candidate for study under the VASCO project, given its unusual characteristics.\n\nRelevance: The Baltic Sea Anomaly represents one of the few potential UAP-related artefacts accessible for direct scientific investigation rather than dependent on testimony. Its controversial interpretation makes it either an interesting natural geological feature or the most significant physical artefact in the UAP corpus.",
-      "group_en": "Contact & Civilian Witnesses"
+      "bio_en": "Event Description: In 2011, Ocean X Team, a Swedish diving group led by Peter Lindberg and Dennis Åsberg, discovered an anomalous sonar reading at the bottom of the Baltic Sea (between Sweden and Finland) at a depth of approximately 85 metres. The object appeared on sonar as a circular disc-shaped structure approximately 60 metres in diameter with what appeared to be a raised circular feature in the centre, accompanied by a 300-metre track or 'runway' leading to it.\n\nInvestigation and Controversy: Subsequent diving expeditions reached the object and found it to be composed of unusual materials — described as volcanic rock by some geologists but with features inconsistent with natural geological formation according to others. The structure showed what appeared to be angular features, staircase-like formations and what the divers described as a possible entryway.\n\nScientific Assessment: Mainstream geologists generally attributed the structure to a natural glacially-formed geological formation.\n\nRelevance: The Baltic Sea Anomaly represents one of the few potential UAP-related artefacts accessible for direct scientific investigation rather than dependent on testimony. Its controversial interpretation makes it either an interesting natural geological feature or the most significant physical artefact in the UAP corpus.",
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCredit_en": "Dennis Asberg, who found the anomaly — American Alchemy (Jesse Michels)",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "pucallpa_peru_1997",
@@ -7371,7 +7540,8 @@ window.RDC_DATA = {
       "name_en": "Pucallpa, Peru 1997",
       "role_en": "UAP Over the Amazon",
       "bio_en": "Event Description: Multiple UAP incidents reported in the Pucallpa region of Peru's Amazon basin in 1997, documented by Peruvian military and civilian observers. Peru has an unusually long history of government-acknowledged UAP incidents; the Peruvian Air Force has maintained an official UAP investigation office (DIFAA) since 2001.\n\nContext: The Pucallpa incidents are part of a broader pattern of South American UAP activity documented through official military channels that rarely receives attention in the U.S.-centric UAP discussion. The existence of DIFAA — Peru's official military UAP research unit — demonstrates that other governments have institutionalised UAP research in ways that parallel but predate the U.S. AARO framework.\n\nRelevance: Latin American UAP cases, particularly those documented by military institutions like DIFAA, provide comparative evidence for the global nature of the phenomenon and the existence of institutional investigation frameworks outside the U.S. context.",
-      "group_en": "Crashes & Recoveries"
+      "group_en": "Crashes & Recoveries",
+      "mediaCaption_en": "Crashes and Recoveries"
     },
     {
       "id": "sumatra_2009",
@@ -7402,7 +7572,8 @@ window.RDC_DATA = {
       "name_en": "Sumatra 2009",
       "role_en": "Marines, Contractors and the Jungle Craft",
       "bio_en": "See Michael Herrera node for full account. The Sumatra 2009 event refers to the incident witnessed by USMC veteran Michael Herrera during humanitarian operations following the West Sumatra earthquake, in which his fire team observed a large multi-sided UAP being loaded with supplies by unidentified contractors and were threatened at gunpoint.\n\nKey Significance: The Sumatra incident introduces the concept of active logistical operations involving UAPs — not passive observation but a witnessed loading operation suggesting ongoing human interaction with UAP craft. The involvement of unidentified contractors (not wearing national military insignia) is consistent with the broader pattern of private-sector UAP program management described by multiple other whistleblowers.\n\nInstitutional Response: Herrera's formal AARO complaint was misrepresented in the agency's subsequent historical report — documented evidence of the systematic pattern of whistleblower testimony manipulation described by multiple other witnesses.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "vandenberg",
@@ -7457,7 +7628,8 @@ window.RDC_DATA = {
       "name_en": "Vandenberg",
       "role_en": "The Red Square over the Missiles",
       "bio_en": "The testimony: In September 2025, Jeffrey Nuccetelli, a former Air Force military policeman, testified under oath before the House task force about five incidents between 2003 and 2005 at Vandenberg (California), near areas where the national missile defense project was under way.\n\nThe red square: The first was on October 14, 2003. Boeing contractors saw a large, glowing red square object over two missile sites. It stayed there in silence and then moved off to the east. The other cases involve triangular and rectangular aircraft and a bluish-white orb.\n\nWhat is on record: Nuccetelli maintains that official records were made and that both the FBI and AARO hold information about what happened. Those documents have not been made public, so today we have sworn testimony, with dates and places, but not the papers.\n\nWhy it matters: Vandenberg is the base from which the United States tests its intercontinental missiles. It joins the list of places linked to the nuclear arsenal where personnel say they saw something.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "las_17_noches_de_langley",
@@ -7478,7 +7650,8 @@ window.RDC_DATA = {
       "name_en": "The 17 Nights of Langley",
       "role_en": "The UAP Swarm Over the F-22 Base",
       "bio_en": "Event Description: In late 2023, unidentified aerial objects — initially described as 'drone swarms' — were observed and tracked over Langley Air Force Base in Virginia for approximately 17 consecutive nights. Despite the deployment of F-22 fighters and other air defences, the objects were not intercepted and their operators were not identified.\n\nInstitutional Response: The U.S. government initially attributed the incursions to 'hobby drones' or 'commercial drones', despite Langley's status as one of the most restricted air spaces in the country and the extended duration and apparent coordination of the incursions. No operator was ever identified or prosecuted.\n\nContext: The Langley incursions occurred simultaneously with similar incidents at other military bases and in conjunction with the broader drone swarm phenomena being investigated by multiple Congressional committees. Ross Coulthart and others noted that the characteristics of some Langley objects — particularly their endurance and apparent counter-evasion capabilities — exceeded the documented performance parameters of any known commercial drone.\n\nRelevance: The Langley incursions are significant both for their location (the F-22's home base in Hampton, Virginia, not to be confused with CIA headquarters, more than 200 km away in another place called Langley) and for the inadequacy of the conventional drone explanation — adding a new category of recent domestic UAP incidents to the corpus.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "big_sur_1964",
@@ -7499,7 +7672,8 @@ window.RDC_DATA = {
       "name_en": "Big Sur 1964",
       "role_en": "UFO Filmed by USAF Camera Crew",
       "bio_en": "See Vandenberg node — the Big Sur incident (also 1964) refers to a related event at Big Sur, California, where military tracking cameras filmed a disc-shaped object interacting with a test missile. The Jacobs and Mansmann accounts cover both incidents as part of the broader pattern of UAP-missile interactions filmed by USAF camera crews in the 1960s.\n\nSignificance: The Big Sur footage, if it still exists in classified archives, would constitute some of the earliest filmed military evidence of UAP-nuclear weapon interaction — predating the Navy's Tic Tac footage by 40 years and representing the kind of physical evidence that multiple whistleblowers claim is held in classified storage.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "caso_venia",
@@ -7537,7 +7711,8 @@ window.RDC_DATA = {
       "name_en": "\"Case Venia\"",
       "role_en": "The Italian UAP Investigation",
       "bio_en": "Case Venia refers to an Italian government investigation into UAP phenomena, connected to the broader Italian UAP research tradition represented by Roberto Pinotti and the Centro Ufologico Nazionale. Italy has a significant documented UAP history from the 1933 Magenta case through multiple post-war incidents, and Case Venia represents one of the documented formal investigation efforts within that tradition.\n\nRelevance: The Italian UAP investigation record is significant for establishing the global scope of both the phenomenon and of official government interest in it — evidence that UAP phenomena are not a uniquely American concern and that multiple governments independently arrived at the conclusion that the phenomenon required serious investigation.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "desclasificacion_pursue_war_gov_ufo",
@@ -7558,7 +7733,8 @@ window.RDC_DATA = {
       "name_en": "PURSUE Declassification (war.gov/UFO)",
       "role_en": "The U.S. Officially Opens Its UAP Archives (2026)",
       "bio_en": "Event Description: On May 8, 2026, by direct order of President Donald Trump, the U.S. Department of War (the former Department of Defense, renamed by the executive) launched war.gov/UFO, the official portal of the PURSUE program (Presidential Unsealing and Reporting System for UAP Encounters). It is a multi-agency effort to locate, review, identify, declassify and progressively release the historical records and documents on Unidentified Anomalous Phenomena (UAP) held by the federal government.\n\nWhat was released: The first batch included reports, photographs, videos, witness accounts, military files, astronaut transcripts and other historical materials linked to unresolved sightings and investigations, with dates ranging from 1944–1945 to recent years. There have been nine releases since: as of December 11, 2026, they totalled 602 files, with more than a hundred videos.\n\nThe most striking case: An AARO report dated June 5, 2026 covers what six federal agents saw in October 2023: orange lights releasing smaller red ones. About 60% is explained by flares from military aircraft. The other 40% remains unexplained, and the report leaves open, provisionally and on testimony alone, the possibility of unrecognised technology.\n\nSignificance and relevance: For the first time a government like the U.S. gives the phenomenon an official, permanent channel. Publishing a file is not the same as confirming that what it shows is of non-human origin. It marks a structural shift after decades of denial and disinformation: it institutionalizes disclosure and moves the pressure from individual testimony (Grusch, the Congressional hearings) to the documentary transparency of the State itself. Even so, the research community keeps an open debate —'data alone is not disclosure'— about whether this is a real opening or a partial, controlled release.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "disclosure_forum_2026",
@@ -7619,7 +7795,8 @@ window.RDC_DATA = {
       "name_en": "Disclosure Forum 2026",
       "role_en": "Humanity at the Edge of Discovery",
       "bio_en": "The Event: On June 25, 2026, the Disclosure Foundation gathered physicists, historians, economists, intelligence professionals, legislators, educators and journalists for more than seven hours in the historic Kennedy Caucus Room of the U.S. Senate.\n\nWhat was revealed: There was no dramatic Grusch-style revelation nor official admission of recovered non-human technology. But speakers insisted that important UAP data is still withheld by the USAF, the CIA and the DOE. That includes the satellite data mentioned in 2021 by John Ratcliffe, former Director of National Intelligence and now CIA director. Neither the data on underwater UAP nor the analyses of the hundreds of annual military sightings received by AARO have been made public.\n\nThe scientific debate: Physicists discussed wormholes, extra dimensions and faster-than-light propulsion as explanatory frameworks for the phenomenon.\n\nThe real headline (according to Richard Dolan): The forum offered no new evidence, but it showed a cultural shift: disclosure has become institutionalized, moving from a researchers' gathering to a policy conference in Washington, with the phenomenon almost taken for granted — the field's deepest turn in a decade.\n\nRelevance: Alongside the launch of war.gov/UFO, it is one of the two faces of the 2026 institutional awakening.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "colares_para_1977",
@@ -7650,7 +7827,8 @@ window.RDC_DATA = {
       "name_en": "Colares, Pará 1977",
       "role_en": "The 'Chupa-Chupa' and Operation Prato",
       "bio_en": "Event Description: Between 1977 and 1978, the island of Colares and the Pará region (northern Brazil) experienced a wave of encounters known as the 'Chupa-Chupa': luminous objects that descended at night and projected beams of light onto the inhabitants, causing burns, marks and, according to their accounts, drawing blood; the local doctor, Wellaide Cecim, said she treated many people with burns, dizziness and anemia. Estimates speak of dozens or hundreds of people affected.\n\nThe official investigation: Amid the alarm, the Brazilian Air Force opened Operation Prato (Operação Prato), led by Captain Uyrangê Hollanda, which collected photographs, reports and testimonies; much of the material remained classified for decades. The reports record lights the military could not explain, but the official conclusion was that there was nothing out of the ordinary, and the military medical team attributed it to fear. In 1997 Hollanda said publicly that he had seen things he could not explain.\n\nRelevance: That those people suffered something is what they, and those who treated them, say. What is missing is proof that the lights caused it. Former Defense Minister Aldo Rebelo vindicated the case in 2026, and Colares keeps it as part of its history: decades later, people there still maintain that something happened.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "pascagoula_1973",
@@ -7671,7 +7849,9 @@ window.RDC_DATA = {
       "name_en": "Pascagoula, Mississippi",
       "role_en": "Two Fishermen and a Hidden Recorder",
       "bio_en": "Event Description: On October 11, 1973, at around eleven at night, Charles Hickson and nineteen-year-old Calvin Parker walked into the sheriff's office in Pascagoula. They had been fishing, they said, when a craft came down beside the pier and beings with a kind of pincers instead of hands took them inside.\n\nThe tape: The sheriff left them alone in a room with a hidden recorder, convinced they would give themselves away. They did not. They went on talking, frightened, and Parker can be heard praying. That recording exists and can be listened to.\n\nWhat is disputed: Hickson smelled of alcohol, although he said he had drunk afterwards, out of nerves. Parker first said he had fainted, and his account grew over the years. Hickson gave interviews straight away; Parker almost disappeared, and took forty-five years to publish his version.\n\nRelevance: The tape does not prove they were taken aboard a craft. It does make it very hard to believe they were joking. It is one of the few contact cases in which we have the witnesses talking when they thought no one was listening.",
-      "group_en": "Contact & Civilian Witnesses"
+      "group_en": "Contact & Civilian Witnesses",
+      "mediaCredit_en": "Richard Dolan: They're Watching Us — That UFO Podcast (mentions Pascagoula)",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "antonio_vilas_boas",
@@ -7693,7 +7873,8 @@ window.RDC_DATA = {
       "role_en": "The Abduction Before the Hills",
       "bio_en": "Event Description: In October 1957, in the Brazilian state of Minas Gerais, farmer Antônio Vilas-Boas, twenty-three, was ploughing at night to avoid the heat. He said he saw a light come down, that the tractor stopped, and that helmeted beings took him into a craft. Inside, he said, he had a sexual encounter with a woman who did not seem fully human.\n\nThe investigation: A few months later he was examined in Rio de Janeiro by Dr Olavo Fontes, who recorded his account and some marks on his skin. The case took years to be published, precisely because it seemed too strange.\n\nWhat is disputed: There is no physical evidence confirming what happened, and some believe he made it up. In his favour it is usually noted that he did not seek fame, became a lawyer, led a normal life and maintained the story until his death.\n\nRelevance: It happened four years before the case of Betty and Barney Hill, usually presented as the first of modern times. And it already contains almost everything that would come later: the light, the vehicle that stops, the beings and the examination of the body.",
       "group_en": "Contact & Civilian Witnesses",
-      "photo": "assets/faces/antonio_vilas_boas.PNG?v=191881"
+      "photo": "assets/faces/antonio_vilas_boas.PNG?v=191881",
+      "mediaCaption_en": "Contact and Civilian Witnesses"
     },
     {
       "id": "noche_oficial_ovnis_brasil_1986",
@@ -7714,7 +7895,9 @@ window.RDC_DATA = {
       "name_en": "The Official Night of the UFOs (Brazil)",
       "role_en": "The Minister Who Faced the Press",
       "bio_en": "Event Description: On the night of May 19, 1986, Brazilian radars began to fill with returns. There was talk of some twenty objects over four states. The Air Force scrambled five fighters. One pilot saw a light that changed colour and followed it out to sea until he lost it. Another came within two kilometres of his target, according to the radar, and saw nothing.\n\nThe official response: Four days later the Minister of Aeronautics, Octávio Moreira Lima, sat before the press with the pilots and said, more or less, that it had happened and that they did not know what it was.\n\nThe report: It was published in 2009. The Air Force concludes that the phenomena were 'solid' and reflected 'in a way intelligence', because they kept their distance and flew in formation, and adds that they were not necessarily crewed.\n\nHow to weigh it: It is a military opinion, not a scientific analysis, and several pilots saw nothing with their own eyes. Even so, it is a State saying, over its signature, that it does not know what was in its sky.",
-      "group_en": "Military Sightings"
+      "group_en": "Military Sightings",
+      "mediaCredit_en": "Aldo Rebelo — American Alchemy (Brazil 1986 context)",
+      "mediaCaption_en": "Military Sightings"
     },
     {
       "id": "usovo_1982",
@@ -7735,7 +7918,9 @@ window.RDC_DATA = {
       "name_en": "Usovo, Ukraine",
       "role_en": "The Soviet Malmstrom",
       "bio_en": "Event Description: On October 4, 1982, for a couple of hours, many witnesses, several of them military, saw strange lights near a Soviet missile base in Ukraine, by the village of Usovo. In the bunker, for a few seconds, the panels lit up by themselves, as if someone had given the order to prepare for launch.\n\nWho told it: Colonel Boris Sokolov, one of those sent by Moscow to investigate, described it on television in the nineties. Journalist George Knapp brought part of those files back from Russia.\n\nThe other explanation: In 2000 Sokolov himself signed, with scientist Yuli Platov, an article attributing the lights to illumination flares from manoeuvres in Belarus. The panel fault would have been a coincidence.\n\nRelevance: It is the best-known Soviet case involving nuclear weapons, and is often compared with Malmstrom, with one difference: there the missiles shut down, and here the system switched on. It should be told in full, with its explanation alongside.",
-      "group_en": "Nuclear Incidents"
+      "group_en": "Nuclear Incidents",
+      "mediaCredit_en": "NewsNation – Full House UAP Hearing (the October 1982 case is described)",
+      "mediaCaption_en": "Nuclear Incidents"
     },
     {
       "id": "hipotesis_criptoterrestre",
@@ -7756,7 +7941,9 @@ window.RDC_DATA = {
       "name_en": "The Cryptoterrestrial Hypothesis",
       "role_en": "What If They Do Not Come From Elsewhere?",
       "bio_en": "What it proposes: In 2024 three researchers, Tim Lomas, Brendan Case and Michael Masters, published an academic paper asking us to take one possibility seriously: that another intelligence is hidden on Earth or near it. Underground, under the sea, on the Moon, or even among us.\n\nThe variants: It could be an ancient human civilisation that survived, a different intelligent species, visitors who stayed, or something closer to what traditions have called beings of another order.\n\nWhat its authors say: They themselves consider it unlikely and give it around a ten per cent chance. They do not present it as proven, but as an idea that should not be dismissed for seeming strange.\n\nHow to weigh it: It explains why sightings recur near water and why the stories go back so far. In exchange, it has to explain why we have not found a single clear trace. Before them, writer Mac Tonnies had already defended a similar idea.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCredit_en": "Michael Masters, co-author of the paper — Area52 (DEBRIEFED ep.47)",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "nota_odni_acuerdos_silencio_2026",
@@ -7777,7 +7964,8 @@ window.RDC_DATA = {
       "name_en": "The ODNI Memo on Non-Disclosure Agreements",
       "role_en": "Permission to Speak, but Only Inwards",
       "bio_en": "Event Description: On July 31, 2026, the office that coordinates the eighteen U.S. intelligence agencies (ODNI) signed a two-page memo. It tells the agencies to let current and former employees report on UAP even if they had signed non-disclosure agreements.\n\nWho can be told: Only the designated channels, that is, AARO or the PURSUE program team. Not a journalist and not the public. The memo covers those agreements, not every rule and law on secrecy.\n\nThe Pentagon's version: In September the Department announced its own for its staff and contractors. It lifts civil and administrative penalties; it says nothing about criminal ones.\n\nHow to read it: To lift a silence you first have to admit it existed, and that is already a step. But whistleblowers such as Matthew Brown warn that a channel like this is also a way of finding out who knows. Being allowed to speak is not the same as being listened to.",
-      "group_en": "Hearings & Disclosure"
+      "group_en": "Hearings & Disclosure",
+      "mediaCaption_en": "Hearings and Disclosure"
     },
     {
       "id": "project_sign_grudge_y_blue_book",
@@ -7876,7 +8064,8 @@ window.RDC_DATA = {
       "name_en": "Project Sign, Grudge and Blue Book",
       "role_en": "The Official Cover-up Trilogy",
       "bio_en": "Overview: The three successive U.S. Air Force programs to officially investigate UFO sightings, spanning 1947–1969.\n\nProject Sign (1947–1949): The first formal USAF investigation. According to Captain Edward Ruppelt, who later ran Blue Book, its 1948 'Estimate of the Situation' favoured the extraterrestrial hypothesis; General Hoyt Vandenberg rejected it for lack of evidence and the copies were burned. None has ever surfaced, so we only have Ruppelt's word, given in 1956.\n\nProject Grudge (1949–1951): Sign's successor, with an explicit 'debunking' mandate. Its final report concluded that all UFO sightings could be explained as conventional phenomena. The scientific conclusion was predetermined.\n\nProject Blue Book (1952–1969): The longest-running official program. Led most famously by J. Allen Hynek (initially as a skeptic, later a critic), it catalogued over 12,000 cases, leaving 701 as officially 'unidentified'. Its closure was announced on December 17, 1969, following the Condon Report. The Bolender memo of October 1969 stated that reports affecting national security were not part of the Blue Book system and would follow their own channels.\n\nRelevance: The trilogy is the institutional foundation of the stigma: programs that, except for Sign at the start, ended up managing public perception more than investigating, as Hynek himself denounced.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "panel_robertson_cia",
@@ -7907,7 +8096,8 @@ window.RDC_DATA = {
       "name_en": "Robertson Panel (CIA)",
       "role_en": "The Debunking Mandate",
       "bio_en": "Overview: In January 1953, following the alarming Washington D.C. radar flap of July 1952, the CIA convened a panel of five scientists — chaired by physicist H.P. Robertson — to evaluate the UFO situation. The panel met over four days and reviewed selected cases.\n\nKey Finding: Rather than investigating the phenomenon, the panel's primary recommendation was to strip UFOs of their 'special status' and 'aura of mystery' through a public 'debunking' campaign that would reduce public interest and the number of sightings reports — explicitly to unclog military communication channels. The CIA was concerned that UFO reports could be exploited by hostile powers to saturate military radar and communication systems.\n\nLong-term Impact: The Robertson Panel's recommendations shaped U.S. government UFO policy for the next two decades. It encouraged the debunking of credible witnesses, the monitoring of civilian UFO groups (it named CSI and APRO), and the systematic downgrading of reported cases. Its declassified minutes (obtained under FOIA) remain one of the most cited documents in the disclosure movement as evidence of a deliberate policy of playing the subject down.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "mj_12_majestic_12",
@@ -8004,7 +8194,8 @@ window.RDC_DATA = {
       "name_en": "MJ-12 / Majestic 12",
       "role_en": "The Alleged Secret Committee",
       "bio_en": "Overview: MJ-12 (also known as Majestic 12, MAJIC, or Majority 12) refers to an alleged secret committee supposedly established by President Truman after the Roswell crash in 1947 to manage recovered UAP materials and technology. The committee allegedly consisted of 12 senior government officials, military officers and scientists including Vannevar Bush, James Forrestal, Roscoe Hillenkoetter and Nathan Twining.\n\nThe Documents: In 1984, researcher Jaime Shandera received a roll of undeveloped film containing what purported to be classified documents describing MJ-12's creation and operations. These 'MJ-12 documents' have been the subject of intense debate: some researchers (Stanton Friedman) argued they were authentic; others (Philip Klass, Joe Nickell) argued they were fabrications. The FBI investigated and concluded the documents were 'bogus'. The name was already circulating: 'MJ Twelve' appears in 1981 papers passed to Paul Bennewitz, the engineer who was fed false information from the circle around Kirtland Air Force Base. It is one reason to suspect that the documents came out of a disinformation operation.\n\nRelevance: Regardless of the documents' authenticity, the MJ-12 concept has proven influential. Several people with relevant careers, such as Eric Davis and Karl Nell, have spoken of compartmentalised UAP programs outside normal oversight, so the core idea is still debated even if these documents are forgeries.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "aatip",
@@ -8104,7 +8295,8 @@ window.RDC_DATA = {
       "name_en": "AATIP",
       "role_en": "Advanced Aerospace Threat Identification Program",
       "bio_en": "Overview: AATIP (Advanced Aerospace Threat Identification Program) was a classified U.S. Department of Defense program, running from 2007 to 2012 and linked to a total of $22 million in funding. The original contract was called AAWSAP; AATIP was used as an alias and for the work that followed. AAWSAP was run at the DIA by James Lacatski and contracted to Robert Bigelow's company BAASS (Bigelow Aerospace Advanced Space Studies).\n\nKey Activities: AATIP investigated UAP encounters reported by military personnel, analysed sensor data from events like the USS Nimitz Tic Tac, and produced a series of scientific studies (the DIRDs — Defense Intelligence Reference Documents) on advanced propulsion concepts. These studies, written by leading physicists including Hal Puthoff, Eric Davis and others, explored theoretical bases for UAP capabilities.\n\nLuis Elizondo's Role: Elizondo says he led AATIP within the Pentagon; the Department of Defense says he had no assigned responsibilities in it, while Senator Reid backed him in writing. Physicist Hal Puthoff contributed as a scientific adviser, not as director. His 2017 resignation letter to Secretary Mattis, criticising bureaucratic obstruction of UAP research, was the catalyst for the New York Times exposé. The revelation of AATIP's existence in December 2017 permanently shifted the public and institutional conversation about UAPs.\n\nRelevance: AATIP is the bridge between decades of informal UFO investigation and the modern era of formal Congressional oversight.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "uaptf_y_aaro",
@@ -8206,7 +8398,9 @@ window.RDC_DATA = {
       "name_en": "UAPTF and AARO",
       "role_en": "From Task Force to All-domain Office",
       "bio_en": "Overview: Two successive official U.S. government bodies created to investigate UAPs.\n\nUAPTF (UAP Task Force, 2020–2022): Established by Congress through the 2020 NDAA, the UAPTF was a Department of Defense body tasked with detecting, identifying and attributing UAPs. Its June 2021 preliminary report to Congress — documenting 144 cases with 143 unexplained — was the first official public acknowledgement that UAPs represented a genuine national security concern.\n\nAARO (All-domain Anomaly Resolution Office, 2022–present): Created by the 2022 NDAA on the initiative of Senator Kirsten Gillibrand, AARO replaced UAPTF with a broader mandate covering all domains (air, sea, space, subsurface). Its first director was Sean Kirkpatrick; Tim Phillips followed as acting director, and Jon Kosloski has led it since August 2024. AARO's 2024 historical report concluded there was no verifiable evidence of UAP recovery programs — a conclusion that placed it in direct conflict with multiple whistleblower testimonies. Multiple whistleblowers accused AARO of misrepresenting their testimonies.\n\nKona Blue: In 2024 AARO released the papers of a program proposed within Homeland Security to study and recover non-human technology. It was rejected in 2012, with no funds or material. The documents mention craft and biological remains because that is what the people proposing it claimed, not because the government acknowledged it.\n\nRelevance: UAPTF/AARO represents the institutionalisation of UAP investigation — but also, according to its critics, the institutionalisation of plausible deniability.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCredit_en": "Admiral Tim Gallaudet: AARO Has No Access to the Real Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "proyecto_stargate_cia_dia",
@@ -8306,7 +8500,9 @@ window.RDC_DATA = {
       "name_en": "Project Stargate (CIA/DIA)",
       "role_en": "Psychic Spying as Intelligence Asset",
       "bio_en": "Overview: Project Stargate was a classified U.S. government program that investigated remote viewing (extrasensory perception) as a potential intelligence-gathering tool. Active from approximately 1972 to 1995, it was funded by the CIA from 1972 to 1975 and then by the Army and the DIA (Defense Intelligence Agency), and conducted at first at Stanford Research Institute (SRI International) under physicists Hal Puthoff and Russell Targ.\n\nKey Activities: Remote viewers — including Joe McMoneagle (Remote Viewer #001), Ingo Swann, Pat Price and others — were trained and used for operational intelligence tasks: locating hostages, identifying foreign military installations, and investigating anomalous phenomena including UFOs. The program's existence was publicly acknowledged when it was declassified in 1995.\n\nScientific Evidence: A 1995 review by the American Institutes for Research found a statistical effect in laboratory experiments, although its two experts disagreed on whether it showed anything paranormal, and concluded that the information had never guided an intelligence operation. Proponents argued the review's criteria were biased against positive results.\n\nHits and misses: Among the most cited hits is the Semipalatinsk crane drawn by Pat Price in 1974, recorded in Kenneth Kress's internal CIA report (1977), which also lists the errors made in that same session. Something similar happens with Ingo Swann and Jupiter's rings: they were discovered by Voyager 1 in 1979, not Pioneer 10, and he placed them inside the atmosphere and also described a mountain range that cannot exist there.\n\nRelevance: Stargate shows that the U.S. national security apparatus took seriously phenomena — extrasensory perception, consciousness beyond the brain — that mainstream science dismissed. For UAP researchers, this willingness to invest sustained resources in 'impossible' capabilities is evidence of a broader pattern of studying phenomena that officially 'don't exist'.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCredit_en": "Joe McMoneagle: Project Stargate's Best Remote Viewer",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "la_nsa_y_los_uaps",
@@ -8327,7 +8523,8 @@ window.RDC_DATA = {
       "name_en": "The NSA and UAPs",
       "role_en": "SIGINT and Anomalous Signals",
       "bio_en": "Overview: The National Security Agency (NSA), the world's largest signals intelligence organisation, has been linked to UAP phenomena through multiple indirect routes: intercepted communications referring to UAP incidents, monitoring of civilian UFO researchers' communications, and the collection of electromagnetic data from anomalous aerial objects.\n\nFOIA Disclosures: In 1980, the NSA released 239 documents under FOIA related to UFOs, but with extensive redactions. A subsequent 1980 court case (Denton v. NSA) confirmed the agency held UFO-related documents it was unwilling to release. In 1997, a partially declassified document titled 'UFO Hypothesis and Survival Questions' was released, which analysts interpreted as an assessment of UAP implications for national security.\n\nRelevance: The NSA's role in the UAP phenomenon represents the electronic intelligence dimension: the capacity to track and monitor anomalous aerial objects through signals intercepts and electronic emissions, providing a layer of data that exists entirely outside the optical and radar channels that dominate public discussion.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "la_cia_y_el_fenomeno_ovni",
@@ -8428,7 +8625,9 @@ window.RDC_DATA = {
       "name_en": "The CIA and the UFO Phenomenon",
       "role_en": "70 Years of Parallel Investigation",
       "bio_en": "Overview: The CIA's involvement in UFO/UAP investigation spans the agency's entire history, from its founding in 1947 (the same year as Roswell and the Kenneth Arnold sighting) to its covert role in Project Stargate, the Robertson Panel, and multiple whistleblower testimonies.\n\nKey Involvements: The CIA convened and directed the 1953 Robertson Panel, which recommended debunking UFOs as a public policy. The agency funded and monitored Stargate's remote viewing research for decades. Multiple CIA officers — including Jim Semivan, John Ramirez and anonymous sources cited by Ross Coulthart — have stated the agency has been actively investigating UAPs as a genuine intelligence priority.\n\nThe Pandolfi Connection: Ron Pandolfi, a senior CIA analyst, was identified by researcher Jacques Vallée as a key figure who simultaneously studied UAP phenomena seriously within the intelligence community while publicly maintaining positions of skepticism — a pattern Vallée called 'the control system'.\n\nRelevance: The CIA's role exemplifies the core tension in the UAP field: an agency that simultaneously investigates the phenomenon seriously, manages public perception of it, and compartmentalises information so thoroughly that even its own personnel disagree about what is known.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCredit_en": "Jacques Vallée: The CIA, Consciousness and the Phenomenon — JRE #2288",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "lockheed_martin_skunk_works",
@@ -8530,7 +8729,9 @@ window.RDC_DATA = {
       "name_en": "Lockheed Martin / Skunk Works",
       "role_en": "The World's Most Advanced Classified Programs",
       "bio_en": "Overview: Lockheed Martin's Advanced Development Programs (ADP), known as Skunk Works, is the legendary classified aircraft development division responsible for the U-2, SR-71 Blackbird and F-117 Nighthawk. Multiple whistleblowers have alleged that Skunk Works has also been involved in the reverse engineering of recovered UAP technology.\n\nBen Rich's remarks: Ben Rich, the second director of Skunk Works (1975–1991), used to close his talks in later years with a slide and a line: that they already had the technology to take E.T. home. It was a passing remark, made with a smile, and no recording is known; what we have is what attendees reported. Rich died of cancer in 1995.\n\nFor what it is worth: It is not a confession, and presenting it as one would be misleading. Nor does it seem an empty phrase. It came, near the end of his life, from the man who had run the world's most important secret aircraft factory, and there may be some truth behind the joke: at the very least, that they worked with technology far more advanced than we imagine. Everyone can draw their own conclusion.\n\nDavid Grusch's Allegations: In his 2023 Congressional testimony, Grusch spoke of private contractors to which UAP programs and materials had allegedly been transferred, beyond Congressional oversight. Many researchers put Lockheed Martin first on that list; no public evidence confirms it.\n\nRelevance: Skunk Works represents the intersection of legitimate advanced aviation research and alleged UAP reverse engineering — the plausible institutional framework within which non-human technology could have been studied in strict secrecy for decades.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "Eric Davis: Contractors and Reverse Engineering — Jesse Michels",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "northrop_grumman_y_el_rancho_tejon",
@@ -8613,7 +8814,9 @@ window.RDC_DATA = {
       "name_en": "Northrop Grumman and Tejon Ranch",
       "role_en": "The Hidden Programs in the Desert",
       "bio_en": "Overview: Northrop Grumman (previously Northrop Corporation) is one of the largest U.S. defense contractors and developer of advanced stealth and aerospace systems including the B-2 Spirit and B-21 Raider. It has been linked to UAP programs through multiple independent channels.\n\nTejon Ranch Connection: Multiple sources — including UAP researcher UAP Gerb and testimony compiled by investigative journalists — have alleged that Northrop Grumman's Tejon Ranch facility in California's Tehachapi Mountains houses classified programs involving recovered UAP technology, accessed through underground facilities. The area is known locally for unusual aerial sightings.\n\nWhistleblower Allegations: In Grusch's Congressional testimony, Northrop Grumman was among the contractors specifically named as allegedly holding recovered UAP materials. Former military personnel who worked near Tejon have described unusual aircraft and technology that does not correspond to any publicly acknowledged program.\n\nRelevance: The Northrop-Tejon connection represents the 'legacy programs' concept: ongoing classified research into recovered UAP technology that has been transferred to the private sector and is therefore beyond normal Congressional budget oversight.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "Eric Davis: The Contractor Programs — Jesse Michels American Alchemy",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "raytheon_bbn_technologies",
@@ -8651,7 +8854,9 @@ window.RDC_DATA = {
       "name_en": "Raytheon (BBN Technologies)",
       "role_en": "Sensors, Weapons and Black Programs",
       "bio_en": "Overview: Raytheon Technologies (now RTX) is one of the largest U.S. defence contractors, specialising in missiles, radar systems and electronic warfare. BBN Technologies, acquired by Raytheon in 2004, was formerly Bolt Beranek and Newman, the company that created the ARPANET (precursor to the internet) and has been a key research partner for DARPA on multiple classified projects.\n\nUAP Connection: Raytheon has been mentioned in the context of UAP programs primarily through its development of advanced sensor systems — AESA radar, infrared sensors — that are capable of detecting UAPs, and through allegations that some sensor data collected by Raytheon systems has been classified and directed to UAP-related programs.\n\nRelevance: Raytheon represents the sensor and weapons side of the UAP ecosystem: the companies that build the detection and engagement systems that interact with UAPs, and that therefore possess data that may be among the most direct evidence of the phenomenon's physical reality.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "Christopher Mellon: Contractors and the Control of Secrecy — Earthfiles",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "boeing_y_el_fantasma_de_la_propulsion_avanzada",
@@ -8749,7 +8954,9 @@ window.RDC_DATA = {
       "name_en": "Boeing and the Ghost of Advanced Propulsion",
       "role_en": "Gravity Research and the Janes Report",
       "bio_en": "Overview: Boeing, the world's largest aerospace manufacturer, has been linked to advanced propulsion research — potentially connected to UAP-derived technology — through several documented pathways.\n\nThe GRASP Program: Boeing's Gravity Research for Advanced Space Propulsion (GRASP) program, reportedly active in the early 2000s, investigated anti-gravity concepts. A 2002 report by aviation journalist Nick Cook for Jane's Defence Weekly (titled 'Boeing Tries to Defy Gravity') described the program and suggested Boeing was pursuing electrogravitics research inspired by Thomas Townsend Brown's work and classified U.S. Air Force research.\n\nThe Aerospace Future Concepts Group: Multiple sources have alleged that Boeing's Phantom Works division (its advanced research unit, equivalent to Lockheed's Skunk Works) has been involved in reverse engineering programs. Former Boeing engineer Robert Kobres was among those who publicly raised questions about advanced Boeing research that seemed to go beyond publicly acknowledged science.\n\nRelevance: Boeing's scale — as the manufacturer of most commercial and military transport aircraft — means that any advanced propulsion research it conducts would have enormous civilian applications, which is precisely why allegations of suppressed technology generate such controversy.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "Salvatore Pais: Advanced Propulsion and the Navy Patents",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "bigelow_aerospace_baass",
@@ -8848,7 +9055,9 @@ window.RDC_DATA = {
       "name_en": "Bigelow Aerospace / BAASS",
       "role_en": "The Billionaire's UAP Laboratory",
       "bio_en": "Overview: Bigelow Aerospace, founded by real estate billionaire Robert Bigelow, was the primary contractor for the Pentagon's AAWSAP UAP research program (2008–2012). Its subsidiary BAASS (Bigelow Aerospace Advanced Space Studies) received $22 million in government contracts to conduct UAP investigation, including the study of Skinwalker Ranch.\n\nBigelow's Public Statements: In a 2017 CBS 60 Minutes interview, Bigelow stated he was 'absolutely convinced' that extraterrestrials exist and have visited Earth, and that there is an 'invisible' reality alongside ours. He stated money he spent on UAP research was 'an enormous amount' beyond the government contracts.\n\nThe BAASS Work: Under the AAWSAP contract, BAASS produced over 100 technical reports, employed physicists, biologists and psychologists, and investigated Skinwalker Ranch as a 'living laboratory' of anomalous phenomena. The full scope of the BAASS reports remains classified.\n\nRelevance: Bigelow/BAASS represents the privatisation of UAP research — a billionaire funding serious scientific investigation of phenomena the mainstream scientific establishment refused to study, through a classified government contract that kept the work outside academic scrutiny.",
-      "group_en": "Private UAP Companies"
+      "group_en": "Private UAP Companies",
+      "mediaCredit_en": "Hal Puthoff: BAASS, AATIP and the Science of the Phenomenon — Third Eye Drops",
+      "mediaCaption_en": "Private UAP Companies"
     },
     {
       "id": "to_the_stars_academy_ttsa",
@@ -8939,7 +9148,9 @@ window.RDC_DATA = {
       "name_en": "To The Stars Academy (TTSA)",
       "role_en": "The Trojan Horse of Disclosure",
       "bio_en": "Origins and Structure: To The Stars Academy of Arts and Science (TTSA) was founded in October 2017 by musician Tom DeLonge (Blink-182), together with a board of former officials including Luis Elizondo (ex-AATIP), Christopher Mellon (ex-DoD), Hal Puthoff (physicist, ex-SRI), Jim Semivan (ex-CIA) and others. It was structured as a publicly traded company (OTC: TTSA), combining an entertainment division (films, books, music) with an 'aerospace science and technology' division.\n\nOperational Role in the 2017 Revelation: TTSA was the vehicle that orchestrated the coordinated leak of the Tic Tac, Gimbal and GoFast videos to the New York Times in December 2017. Elizondo acted as the primary source, Mellon as the bridge to the defence establishment, and DeLonge as the public face capable of speaking to media without the stigma of a former official. The corporate structure allowed its members to operate in the grey zone between classified (where they maintained connections) and public (where they could speak freely). It also signed a real research contract with the U.S. Army for advanced materials research.\n\nLegacy and Transformation: TTSA effectively dissolved as an operational entity in 2021, when several of its founding members went their separate ways. Its legacy is demonstrating that disclosure did not have to come from the government: it could be forced from outside, with the right people, at the right moment, through the right media. It is the operational manual that defines the current era.\n\nThe WikiLeaks 2016 Factor: TTSA's public founding in October 2017 was preceded by the WikiLeaks release (October 7, 2016) of Hillary Clinton campaign chairman John Podesta's emails, which documented Tom DeLonge's prior contacts with senior military and intelligence officials. Jacques Vallée documented his meetings with several of those advisors in Forbidden Science 6: Scattered Castles (2021), and expressed deep distrust about the project's actual intentions.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "Jim Semivan (ex-CIA / TTSA): The Phenomenon from the Inside — Interview",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "sol_foundation",
@@ -9035,7 +9246,9 @@ window.RDC_DATA = {
       "name_en": "The Sol Foundation",
       "role_en": "Academic Think Tank for UAP Disclosure",
       "bio_en": "Overview: The Sol Foundation is an independent nonprofit research organisation founded in 2022, based at Stanford University, dedicated to the scientific and policy study of UAPs (Unidentified Aerial Phenomena) and their implications. Its advisory and research boards include senior scientists, intelligence professionals and policy experts.\n\nKey Figures: The Sol Foundation brings together figures including immunologist and Stanford professor Garry Nolan, physicist Hal Puthoff, former intelligence officer Karl Nell, anthropologist Diana Walsh Pasulka, astrophysicist Beatriz Villarroel, and policy experts Christopher Mellon and Leslie Kean — creating a uniquely credentialed interdisciplinary hub for UAP research.\n\nActivities: Sol Foundation organises private academic symposia (Sol Forums), produces policy reports and position papers, and provides a credentialing framework that allows scientists to engage with UAP research without professional stigma. Its 2023 and 2024 symposia produced significant public statements from participants on the reality of the phenomenon.\n\nRelevance: The Sol Foundation represents the institutionalisation of UAP research within mainstream academic culture — the creation of a legitimate scientific venue where the phenomenon can be studied without career risk.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "Garry Nolan: The Science Behind the UAP Phenomenon — Interview",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "americans_for_safe_aerospace_asa",
@@ -9066,7 +9279,8 @@ window.RDC_DATA = {
       "name_en": "Americans for Safe Aerospace (ASA)",
       "role_en": "The Pilots Who Broke the Silence",
       "bio_en": "Origins: Americans for Safe Aerospace (ASA) was founded by retired Lieutenant Commander Ryan Graves after his Congressional testimony in July 2023, as a direct response to the institutional void he had personally experienced: as an active pilot with documented UAP encounters, he had no safe, stigma-free channel for reporting them. The non-profit operates as a repository of pilot testimonies and an advocacy group for changing FAA and DoD reporting protocols.\n\nThe Scale of the Problem It Documents: ASA has collected testimonies from dozens of commercial and military pilots who claim to have had UAP encounters but have not formally reported them for fear of professional consequences. Graves estimates that, given the existing stigma, official reports represent a minimal fraction of actual encounters. This systematic under-reporting has direct aviation safety consequences: an unidentified object sharing airspace with commercial aircraft without any authority's knowledge is a risk regardless of its origin.\n\nRelevance: ASA is institutional proof that the stigma is not a perception but an operational reality with measurable consequences. The decision to create the organisation after testifying, rather than simply giving interviews, reflects a strategic understanding of how institutional change works: it needs a permanent entity, not just media moments. ASA has presented its work to the FAA, Congress and the ICAO, beginning to integrate the UAP problem into the conventional aviation safety system.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "nicap_y_mufon",
@@ -9087,7 +9301,9 @@ window.RDC_DATA = {
       "name_en": "NICAP and MUFON",
       "role_en": "The Civilian Research Organisations",
       "bio_en": "NICAP (1956–1980): The National Investigations Committee on Aerial Phenomena (NICAP) was founded in 1956 by physicist T. Townsend Brown, pioneer in electrogravitics research. Under the subsequent direction of Major Donald Keyhoe, a former Navy pilot and writer, NICAP became the largest UFO research organisation in the world, with tens of thousands of members and chapters across the U.S. Keyhoe launched a persistent, documented campaign to force Congressional hearings and the opening of Blue Book files.\n\nThe CIA Infiltration of NICAP: Subsequent FOIA documents revealed that NICAP was infiltrated by the CIA almost from its inception. Several of its directors had documented ties to the agency, including executive director Jack Acuff. The Robertson Panel had explicitly recommended monitoring civilian UFO research organisations. This infiltration is the clearest example of the Robertson Panel's practical policy implementation: not only minimising the phenomenon in the media but also controlling the groups attempting to investigate it.\n\nMUFON and the Current Era: The Mutual UFO Network (MUFON), founded in 1969, is the largest active civilian UAP research organisation, with investigators in over 40 countries. Its report database is one of the world's largest. However, its quality has been criticised by serious researchers for lack of methodological rigour and episodes of problematic management. The tension between coverage breadth and scientific rigour is the endemic problem of civilian research organisations.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "Thomas Townsend Brown: The Founder of NICAP and Electrogravitic Propulsion",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "earthtech_international_y_el_institute_for_advance",
@@ -9108,7 +9324,9 @@ window.RDC_DATA = {
       "name_en": "EarthTech International and the Institute for Advanced Studies",
       "role_en": "Frontier Physics",
       "bio_en": "Overview: EarthTech International, Inc. is a private research company based in Austin, Texas, co-founded by physicist Dr. Hal Puthoff and associated with the Institute for Advanced Studies at Austin (IASA). Its mandate is frontier physics research: advanced propulsion, zero-point energy, spacetime metrics, and other topics at or beyond the boundary of accepted conventional physics.\n\nScientific Output: Puthoff and his collaborators at EarthTech/IASA have published scientific papers in peer-reviewed journals on topics such as zero-point energy extraction from the quantum vacuum, traversable wormholes and warp propulsion. These papers are not science fiction: they are serious theoretical physics exploring whether known physics permits technologies that would be indistinguishable from the behaviours observed in the best UAP cases. EarthTech was also a subcontractor for AATIP through BAASS, producing several of the program's technical reports.\n\nRelevance: EarthTech/IASA is the bridge between conventional academic physics and UAP research. The fact that a physicist of Puthoff's calibre — with a Stanford doctorate and career at SRI and the CIA — devotes his professional life to studying whether known physics can explain UAP capabilities is itself a signal that the phenomenon deserves serious scientific attention. His most recent conclusions, shared at public conferences, suggest that some capabilities observed in the best cases are theoretically possible within known physics but require levels of energy or spacetime control that are far ahead of current human technology.",
-      "group_en": "Private UAP Companies"
+      "group_en": "Private UAP Companies",
+      "mediaCredit_en": "Hal Puthoff: EarthTech and the Physics Behind the UAP Phenomenon",
+      "mediaCaption_en": "Private UAP Companies"
     },
     {
       "id": "el_uap_caucus_del_congreso",
@@ -9129,7 +9347,9 @@ window.RDC_DATA = {
       "name_en": "The Congressional UAP Caucus",
       "role_en": "Bipartisan Legislative Pressure",
       "bio_en": "Overview: The Congressional UAP Caucus is an informal bipartisan group of U.S. Representatives and Senators dedicated to advancing legislation and oversight related to Unidentified Aerial Phenomena. Founded around 2022–2023 in the wake of the UAPTF report and growing whistleblower activity, it has been instrumental in driving the legislative agenda that produced the UAP Disclosure Act and multiple NDAA UAP provisions.\n\nKey Members: The caucus includes Representatives Anna Paulina Luna (R-FL), Tim Burchett (R-TN), Eric Burlison (R-MO), Jared Moskowitz (D-FL), and Senators Marco Rubio (R-FL), Mike Rounds (R-SD) and Kirsten Gillibrand (D-NY). This bipartisan composition has been essential for passing legislation that might otherwise be dismissed as partisan.\n\nLegislative Achievements: The caucus has driven the inclusion of UAP provisions in multiple consecutive NDAAs, the creation of AARO, the drafting of the UAP Disclosure Act (modelled on the JFK Records Act), and oversight hearings in 2022, 2023, 2024 and 2025.\n\nRelevance: The Congressional UAP Caucus represents the political institutionalisation of disclosure pressure — the conversion of public interest in the phenomenon into concrete legislative action with real oversight authority.",
-      "group_en": "Legislative Framework"
+      "group_en": "Legislative Framework",
+      "mediaCredit_en": "Rep. Tim Burchett: The UAP Cover-Up in Congress",
+      "mediaCaption_en": "Legislative Framework"
     },
     {
       "id": "la_ndaa_y_la_obligacion_legislativa_de_investigar_",
@@ -9225,7 +9445,9 @@ window.RDC_DATA = {
       "name_en": "The NDAA and the Legislative Mandate to Investigate UAPs",
       "role_en": "",
       "bio_en": "Overview: The National Defense Authorization Act (NDAA) is the annual law that authorises the U.S. defence budget. Starting in 2021, Congress began including specific UAP-related provisions in the NDAA, converting the topic into a legal obligation for the DoD rather than a voluntary initiative. The 2021 NDAA mandated the UAPTF report. The 2022 NDAA created AARO. The 2023 NDAA included formal protections for UAP whistleblowers.\n\nThe Significance of the Legal Change: Using the NDAA as the legislative vehicle for UAP investigation is strategically important for several reasons. First, the NDAA is legislation with virtually guaranteed passage — Congress cannot afford not to pass the defence budget. Second, including UAP provisions in the NDAA makes them part of current law, not mere recommendations. Third, it links the UAP topic to national security, which is the only framework in which the defence establishment takes things seriously.\n\nThe UAP Disclosure Act of 2023: Senators Chuck Schumer and Mike Rounds introduced the UAP Disclosure Act, included in the Senate version of the 2024 NDAA. Modelled on the JFK Records Act, it would have required the transfer of all UAP records to the National Archives. It was significantly weakened in its passage through the House. Schumer attributed the obstruction to 'people in the dark'. The weakened version that was signed by the president includes a records review mandate that may be the starting point for more ambitious future legislative attempts.",
-      "group_en": "Legislative Framework"
+      "group_en": "Legislative Framework",
+      "mediaCredit_en": "Sen. Kirsten Gillibrand: The UAP Laws and Congressional Oversight",
+      "mediaCaption_en": "Legislative Framework"
     },
     {
       "id": "las_protecciones_para_whistleblowers_uap",
@@ -9246,7 +9468,9 @@ window.RDC_DATA = {
       "name_en": "UAP Whistleblower Protections",
       "role_en": "The Most Important Change",
       "bio_en": "Overview: One of the most significant provisions introduced in the 2023 NDAA, thanks to the work of Senator Kirsten Gillibrand (D-NY), was the establishment of formal protections for whistleblowers reporting to AARO information about illegal or unauthorised UAP programs. The law guaranteed immunity from prosecution for individuals who revealed to AARO their participation in non-human technology recovery programs that had been concealed from Congress.\n\nThe Whistleblower Paradox: The existence of these protections is, in itself, an implicit acknowledgement that there are people with information who fear legal repercussions for sharing it. If no one were in that situation, the protections would be unnecessary. The fact that Congress considered it necessary to pass specific protections for this type of information suggests that legislators had received indications that illegal programs existed whose participants wanted to speak but were afraid.\n\nThe Grusch Case as Test: The David Grusch case was the practical test of these protections. Grusch used the Intelligence Community Inspector General channel, not the AARO channel, for his initial complaint. His attorney, former ICIG Charles McCullough, chose that channel precisely because it offered the most robust protections. The question that remains open is whether the AARO-to-Congress channel that Gillibrand created will be sufficiently robust to protect future whistleblowers who decide to speak through it.",
-      "group_en": "Legislative Framework"
+      "group_en": "Legislative Framework",
+      "mediaCredit_en": "Sen. Mike Rounds: Protections for UAP Whistleblowers — Interview",
+      "mediaCaption_en": "Legislative Framework"
     },
     {
       "id": "el_geipan_frances",
@@ -9267,7 +9491,9 @@ window.RDC_DATA = {
       "name_en": "The French GEIPAN",
       "role_en": "When a Government Decides to Be Transparent",
       "bio_en": "Overview: GEIPAN (Groupement d'Études et d'Informations sur les Phénomènes Aérospatiaux Non-identifiés) is the French government's official office for UAP investigation, attached to CNES (Centre National d'Études Spatiales), the French space agency. Originally created in 1977 as GEPAN, reorganised in 1988 as SEPRA, and in its current form since 2005. Unlike its equivalents in the U.S. or UK, GEIPAN operates with an active transparency mandate: it publishes its case analyses in a public database accessible on its website.\n\nThe Results: GEIPAN classifies cases in four categories: A (explained), B (probably explained), C (insufficient information), and D (unexplained). According to its own statistics, approximately 3% of investigated cases are classified as Category D: objects with verified physical behaviours that have no possible conventional explanation. For a country the size of France, that 3% across thousands of cases represents a significant evidence corpus.\n\nComparative Relevance: GEIPAN is the most powerful counterpoint to the narrative that the UAP phenomenon cannot be seriously investigated. France has demonstrated it is possible: a government agency, with public funding, qualified technical personnel and a transparency policy, can produce serious research on the phenomenon and publish it. The question this existence raises is simple: if France can do it, why can't the U.S.? The answer to that question is precisely what the channel attempts to address.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "GEIPAN and the French Case: How to Investigate UAPs Seriously — Dylan Borland",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "skinwalker_ranch",
@@ -9368,7 +9594,9 @@ window.RDC_DATA = {
       "name_en": "Skinwalker Ranch",
       "role_en": "The Living Laboratory of the Phenomenon",
       "bio_en": "Overview: Skinwalker Ranch (also known as Sherman Ranch) is a 512-acre property in the Uinta Basin, Utah, famous for an extraordinary concentration of reported anomalous phenomena: UFO sightings, cattle mutilations, poltergeist activity, unusual animal behaviour and apparent interdimensional entities. It was purchased by Robert Bigelow in 1996 specifically to study these phenomena.\n\nScientific Investigation: The National Institute for Discovery Science (NIDS), Bigelow's private research organisation, stationed scientists at the ranch from 1996 to 2004. Their findings, later published in the book Hunt for the Skinwalker (2005) by Colm Kelleher and George Knapp, documented hundreds of anomalous events witnessed by trained observers — but the phenomena seemed to 'respond' to surveillance, becoming less active when heavily monitored.\n\nAAWSAP and the DIA: Under the AAWSAP contract (2008–2012), Skinwalker Ranch became the 'field laboratory' for government-funded UAP research. DIA personnel visited the ranch and multiple AAWSAP reports were based on observations there. Dr. James Lacatski, AAWSAP's director, has stated he personally witnessed an anomalous object at the ranch.\n\nRelevance: Skinwalker Ranch is significant because it presents the UAP phenomenon in a concentrated, seemingly permanent location — suggesting the phenomenon is not random but geographically anchored in ways that could allow controlled scientific study.",
-      "group_en": "Private UAP Companies"
+      "group_en": "Private UAP Companies",
+      "mediaCredit_en": "George Knapp: Skinwalker Ranch and the Phenomenon — KLAS-TV Archive",
+      "mediaCaption_en": "Private UAP Companies"
     },
     {
       "id": "scu_scientific_coalition_for_uap_studies",
@@ -9389,7 +9617,9 @@ window.RDC_DATA = {
       "name_en": "SCU (Scientific Coalition for UAP Studies)",
       "role_en": "The Missing Rigour",
       "bio_en": "Overview: The Scientific Coalition for UAP Studies (SCU) is an organisation of scientists, engineers and technical analysts dedicated to applying rigorous scientific methodology to the analysis of UAP data. Its members include physicists, aerospace engineers, image analysis experts and radar specialists. Its best-known work is the 161-page analysis of the 2013 Aguadilla, Puerto Rico case, which concluded that the object filmed by the Coast Guard showed capabilities that 'challenge known technology'.\n\nMethodology: What distinguishes the SCU from other UAP research organisations is its strictly technical methodology. Its analyses begin with first-hand data (government videos, radar data), apply physics and geometry to extract objective parameters (speed, altitude, thermal profile), and only then draw conclusions. This process eliminates speculation and produces reproducible, criticisable results. Its publications have appeared in peer-reviewed scientific journals — exceptional in the field.\n\nRelevance: The SCU represents the model for what conventional UAP research should be: credentialed scientists, reproducible methodology, open publication. Its existence demonstrates that serious science about the phenomenon is possible. The problem is not that the phenomenon is impossible to study scientifically, but that the institutions that should be doing it — universities, government agencies — have been blocked for decades by institutional stigma. The SCU has been filling that void from outside the system.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "Garry Nolan and the Scientific Analysis of the UAP Phenomenon",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "proyecto_galileo_avi_loeb",
@@ -9490,7 +9720,9 @@ window.RDC_DATA = {
       "name_en": "The Galileo Project (Avi Loeb)",
       "role_en": "The Official Scientific Search",
       "bio_en": "Overview: The Galileo Project was founded in 2021 by Harvard astrophysicist Dr. Avi Loeb following his proposal that the interstellar object 'Oumuamua might be artificial technology. The initiative is the first systematic search for evidence of extraterrestrial technological civilisations (ETCs) funded with private donations and operated with open scientific methodology. It has raised over $1.7 million in private donations and has collaborators at several universities.\n\nOperational Approach: The Galileo Project operates on three fronts: developing a network of telescopes with high-resolution cameras to monitor the sky and detect objects with unusual signatures; analysing satellite data to identify non-human objects in near-Earth space; and recovering and analysing materials of interstellar origin. On this third front, Loeb led a 2023 underwater expedition in the Pacific to recover metallic spherules from the ocean linked to the interstellar meteorite IM1, finding materials with unusual isotopic compositions.\n\nRelevance: The Galileo Project is the scientific response to the field's credibility dilemma: instead of depending on testimonies or leaked documents, it produces its own data with public, reproducible methodology. Loeb has been criticised by the scientific establishment for 'contaminating' serious astrophysics with speculation. His response is that the bias against non-human technology research is exactly the same bias the Robertson Panel planted in 1953, and that the only way to overcome it is to produce data that cannot be ignored.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "Avi Loeb: The Galileo Project and the Search for Extraterrestrial Intelligence — SRS #137",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "el_programa_sap_no_autorizado",
@@ -9511,7 +9743,9 @@ window.RDC_DATA = {
       "name_en": "The Unauthorised SAP Program",
       "role_en": "The Structure of Maximum Secrecy",
       "bio_en": "Special Access Programs: Special Access Programs (SAPs) are not a level of secrecy above Top Secret, although it is often told that way. They are an added restriction: on top of the classification the information already has, there is a closed list of people allowed to know about it. It is not that the secret is 'higher', but that it can be discussed with far fewer people, only those who need it for their work. Someone with the highest clearance may not be on the list, and may not even know the program exists. They are divided into two categories: Acknowledged SAPs (publicly recognised in general terms) and Unacknowledged SAPs (USAPs), whose very existence is classified. They are paid for through the so-called 'black budget'. Among them are the waived programs: the Secretary of Defense can exempt them from normal reporting to Congress, in which case only a handful of legislators, the leaders of the defense and appropriations committees, are told.\n\nGrusch's Allegation: David Grusch claimed under oath in July 2023 that USAPs existed related to the recovery and study of non-human technology that had been concealed from Congress for decades. More specifically, he stated that the financial mechanism used for these programs involved contracts with private defence companies, where program costs were hidden within other conventional R&D contracts. This practice, if true, would be illegal under Congressional oversight laws.\n\nThe Manhattan Project Precedent: This is not the first time the U.S. has maintained a scientific-military program of the greatest importance entirely outside public and Congressional knowledge. The Manhattan Project was funded with hidden funds within the Army Corps of Engineers budget and its existence was unknown to most of Congress until the bombs were dropped in 1945. It is a good argument that something similar would be possible today. That it is possible does not prove that it exists.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCredit_en": "David Grusch: The Unauthorized SAP Programs — Testimony before Congress",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "el_memo_wilson_davis",
@@ -9564,7 +9798,9 @@ window.RDC_DATA = {
       "name_en": "The Wilson-Davis Memo",
       "role_en": "The Admiral Who Was Denied Access",
       "bio_en": "The Document: In 2019, a 15-page document was leaked purporting to transcribe a private 2002 meeting between retired Admiral Thomas R. Wilson, former DIA director, and physicist and defence contractor Dr. Eric Davis. According to the document, Wilson had attempted in 1997, as head of intelligence for the Joint Staff, to access a special access program related to recovered non-human material and had been refused by the private contractor managing it — who told him he lacked authorisation despite his rank.\n\nImplications: If authentic, its implications are extraordinary: the intelligence chief of the Joint Staff, who later ran the DIA, would have been blocked from accessing a program managed by a private contractor. This would fit the structure described by Grusch in 2023: the most sensitive programs are controlled by private contractors and are effectively beyond the reach of conventional government oversight, including the intelligence services themselves.\n\nAuthenticity Debate: Wilson denies the 2002 meeting and has called the notes fiction. He does acknowledge an earlier conversation: the 1997 one with Edgar Mitchell and Steven Greer at the Pentagon. Eric Davis avoided the question for years; in later interviews he has spoken of 'the circumstances' in which Wilson gave him information and, in March 2026, he told his version of the scene. However, the Las Vegas letterhead paper, the consistency of details with known movements of Wilson at the time, and the general context are considered by researchers such as Richard Dolan and Ross Coulthart as indicators of authenticity.\n\nDetailed Structure (UAP Gerb 2025): The document was discovered in the estate of Apollo 14 astronaut Edgar Mitchell after his death and leaked publicly in 2018. According to the notes, the oversight group is composed of exactly three persons: a security director typically from the NSA, an internal program director from the contractor, and a corporate lawyer. Many researchers point to Lockheed Martin as the contractor, although the memo does not name it; the notes speak of 400–800 workers. In May 2022 the memo was entered into the Congressional record at the request of Rep. Mike Gallagher, who did not vouch for it. Being on the record does not authenticate it. It is often claimed that Wilson confirmed the Davis meeting in 2008: he did not. The one who spoke in 2008 was Edgar Mitchell, on Larry King's CNN show.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCredit_en": "Ross Coulthart: The Wilson-Davis Memo and the Secret Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "wright_patterson_afb",
@@ -9655,7 +9891,9 @@ window.RDC_DATA = {
       "name_en": "Wright-Patterson AFB",
       "role_en": "The Warehouse of Secrets",
       "bio_en": "History: Wright-Patterson Air Force Base in Dayton, Ohio, is the largest and most important U.S. Air Force base in terms of aeronautical research and development. It is home to the Air Force Research Laboratory (AFRL), the National Air and Space Intelligence Center (NASIC), and was historically headquarters to Project Blue Book. Its Hangar 18 — more precisely the complex known as the Foreign Technology Division (FTD) — has been consistently identified by multiple witnesses since the 1950s as the storage location for recovered non-human-origin material.\n\nTestimonies: Senator Barry Goldwater, former presidential candidate and USAF veteran with high-level access, publicly stated on multiple occasions that he had attempted to access the 'blue room' at Wright-Patterson to see the stored material, and had been refused by General Curtis LeMay with a response that Goldwater described as 'the worst language I have ever been subjected to in my life'. This testimony from a U.S. Senator is difficult to dismiss on grounds of credibility.\n\nCurrent Relevance: Wright-Patterson remains the neurological centre of USAF aerospace intelligence. The NASIC is the agency responsible for analysing foreign aerial technology — the institutional equivalent of what a non-human recovered technology analysis programme would be. The institutional continuity between the historical Foreign Technology Division and the current NASIC is noted by researchers as one of the threads connecting historical recoveries to current programs.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCredit_en": "Richard Dolan: Wright-Patterson and Hangar 18 — The Full History",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "general_dynamics_y_el_complejo_industrial_militar_",
@@ -9676,7 +9914,9 @@ window.RDC_DATA = {
       "name_en": "General Dynamics and the Military-Industrial Complex",
       "role_en": "",
       "bio_en": "The Complex Concept: President Dwight Eisenhower, in his famous farewell address of January 17, 1961, warned the country about the danger of the 'military-industrial complex': the combination of interests between the armed forces, Congress and the defence industry that could acquire disproportionate political influence and operate outside democratic control. This warning, made by a five-star general and eight-year president, is the most important conceptual framework for understanding the structure of UAP concealment.\n\nGeneral Dynamics in the UAP Context: General Dynamics, one of the five large defence contractors, manufactures Navy nuclear submarines, Army armoured vehicles and classified communications systems. Its specific relevance in the UAP context is its role in the classified communication and transport infrastructure that would be needed to manage material and personnel of special access programs. General Dynamics's logistical and security capabilities are precisely those that would allow material to be moved and stored without leaving an institutional paper trail.\n\nEisenhower's Warning as Interpretive Key: Eisenhower's 1961 warning takes on an additional dimension when the context is known: it was Eisenhower who, as president, attempted to be briefed on the most classified programs and encountered resistance. According to researcher Grant Cameron, Eisenhower went so far as to threaten to invade Area 51 with troops if he did not receive information. If the president who created the CIA and NASA found closed doors, his warning was not abstract but based on direct personal experience of the problem.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "Danny Sheehan: The Military-Industrial Complex and UAPs",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "los_metamateriales",
@@ -9697,7 +9937,9 @@ window.RDC_DATA = {
       "name_en": "The Metamaterials",
       "role_en": "The Most Controversial Physical Evidence",
       "bio_en": "Overview: Metamaterials are engineered materials with properties that do not exist in nature: nanoscale structures that produce electromagnetic responses impossible for natural materials, such as negative refractive indices or invisibility at certain frequencies. Their relevance in the UAP context arises because multiple testimonies — including those of Hal Puthoff, Linda Moulton Howe and Tom DeLonge — claim that the government or its contractors possess metamaterials of non-human origin with properties that exceed known human manufacturing capability.\n\nThe best-known case: In the nineties, journalist Linda Moulton Howe received some fragments sent anonymously, with a letter linking them to Roswell. They have very thin layers of bismuth and magnesium. To The Stars Academy, Tom DeLonge's company, acquired them years later and made them available to the Army for study.\n\nWhat the laboratory said: In 2024 the Pentagon's office (AARO) published the analysis by Oak Ridge National Laboratory. The isotopic composition is terrestrial, the structure does not work as a waveguide, which was the extraordinary property attributed to it, and its origin cannot be verified. What they could not establish is who made it and what for.\n\nRelevance: Metamaterials are the point of contact between the reverse engineering claim and the possibility of scientific verification. If materials of non-human origin with verifiable laboratory properties existed, they would constitute the most direct physical evidence available. The problem is that the public samples analysed so far do not show it, and the ones that would be decisive, according to whistleblowers, are not shown. However, the fact that Puthoff, a physicist and adviser to the Pentagon program, took them seriously explains why the subject is still alive.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "Linda Moulton Howe: Metamaterials and the Physical Evidence of the Phenomenon",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "las_patentes_de_la_marina",
@@ -9728,7 +9970,9 @@ window.RDC_DATA = {
       "name_en": "The Navy Patents",
       "role_en": "Future Propulsion in the Public Record",
       "bio_en": "Overview: Between 2016 and 2020, inventor Dr. Salvatore Pais, working for the Naval Air Warfare Center Aircraft Division (NAWCAD), filed and obtained a series of extraordinary patents: a 'Hybrid Aerospace-Underwater Craft' capable of operating in air, water and space without transition; a high-energy electromagnetic field generator; and a gravitational wave generator. These patents, which are public documents accessible in the USPTO database, describe capabilities that closely resemble those attributed to the best UAP cases.\n\nThe Navy's Defence: What makes these patents extraordinarily significant is not only their content but the way the Navy defended them. When the examiner rejected the craft patent, because it would require magnetic fields far beyond those of a neutron star, the chief technology officer of naval aviation, James Sheehy, wrote to the office. He admitted it was beyond what is possible today, said it would become a reality, and warned that China was investing in the same thing. He later signed a declaration that the physics described enables it. The patent was granted in December 2018. Such backing from a senior official is striking, but it does not prove the device exists.\n\nThe tests: The Navy tested the 'Pais effect' between 2016 and 2019, at a cost of $508,000. The official result is that it was neither observed nor disproved in the configuration tested, which used some 34 million times less electric charge than the inventor required. The patents have since expired or been abandoned.\n\nThe UAP Connection: Dr. Pais described his concept as based on the 'Pais Effect' principle: the generation of high-frequency rotating electromagnetic fields. Researchers who have analysed the patents are divided: some consider them physically possible but far ahead of current technology; others dismiss them as pseudoscience. Journalist Tim McMillan of The War Zone has extensively documented this case, noting that the coherence between capabilities described in the patents and those observed in the Tic Tac, Gimbal and GoFast videos deserves an explanation.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "Salvatore Pais: The Navy Patents and Impossible Propulsion",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "la_dia_y_la_inteligencia_sobre_tecnologia_no_human",
@@ -9749,7 +9993,9 @@ window.RDC_DATA = {
       "name_en": "The DIA and Intelligence on Non-Human Technology",
       "role_en": "",
       "bio_en": "Overview: The Defense Intelligence Agency (DIA) is the U.S.'s primary military intelligence organisation, responsible for analysing the military capabilities and threats of foreign actors. Its relevance in the UAP context is multiple: it was one of the funders of Project Stargate; it was the organisation that produced the report on the 1976 Tehran incident (one of the most institutionally documented cases); and it was the organisation under whose supervision the UAPTF operated.\n\nFOIA Documents: FOIA requests to the DIA on UAPs have produced some of the most revealing documents available. The Tehran report, the analysis of Malmstrom incidents, and several internal advanced propulsion studies have been partially declassified. A 1988 DIA study titled 'Unidentified Aerial Vehicles' analyses the capabilities of several unexplained cases with technical seriousness that contrasts with the public posture of minimisation.\n\nThe DIA's Role in AATIP: Although AATIP was nominally a DoD program under the Undersecretary of Defense for Intelligence, the DIA played a central role. DIA physicist James T. Lacatski conceived the original program and presented the proposal to Harry Reid. Lacatski published in 2023 the book Inside the Government's Investigation of the UAP Phenomenon, which offers the most internally available public perspective on the real functioning of AATIP, confirming that the program studied phenomena that went far beyond simple aerial sightings.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCredit_en": "Jay Stratton (former UAPTF Director): The Role of the DIA — Interview",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "el_nro_y_los_satelites_que_lo_vieron_todo",
@@ -9770,7 +10016,9 @@ window.RDC_DATA = {
       "name_en": "The NRO and the Satellites That Saw Everything",
       "role_en": "",
       "bio_en": "Overview: The National Reconnaissance Office (NRO) is the agency responsible for the design, construction and operation of U.S. spy satellites. Its existence was classified until 1992. Its satellites have resolution capability allowing objects smaller than 30 centimetres to be distinguished from orbit, and continuously monitor virtually the entire Earth's surface. Its relevance in the UAP context is straightforward: if there are unidentified objects operating at altitudes within the range of reconnaissance satellites, the NRO would have detected them.\n\nThe Resolution Argument: Researcher Christopher Mellon has repeatedly noted that the claim of 'insufficient data' on UAPs conflicts with the fact that the NRO operates the most sophisticated optical and radar sensor network in human history. If the objects observed by military pilots and detected by naval radars are real, the NRO should have high-resolution images of them. The absence of those images from the public debate is itself significant: either they are not being shared, or they reveal something that is not meant to be shown.\n\nThe Black Budget: The NRO's budget is one of the largest in the intelligence community, estimated at over $10 billion annually. A fraction of that budget, funded in discrete lines, could fund programmes analysing anomalous phenomena completely outside public knowledge.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCredit_en": "Christopher Mellon: The Satellites Know — The Data That Is Not Shared",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "el_fbi_y_el_fenomeno",
@@ -9791,7 +10039,9 @@ window.RDC_DATA = {
       "name_en": "The FBI and the Phenomenon",
       "role_en": "From Hoover to Digital Documents",
       "bio_en": "History of Involvement: FBI involvement in the UFO phenomenon begins almost simultaneously with the start of the modern phenomenon in 1947. Director J. Edgar Hoover showed a documented personal interest in flying disc reports, instructing his field agents to collect information. However, his relations with the USAF on the topic were conflictive: FOIA documents show that Hoover was frustrated at being excluded from the most sensitive information circuit, and that on several occasions he expressed distrust that the USAF was telling him everything.\n\nThe FBI's Digital Vault: In 2011, the FBI launched its declassified digital document archive, the 'Vault', and the first document to go viral was the 1950 Hottel memo, which surpassed one million accesses in its first weeks. The FBI currently has publicly available hundreds of UFO-related documents spanning 1947 to the 1970s. Reading them reveals an agency that took reports seriously enough to investigate them, but that never had complete access to USAF or CIA information.\n\nCurrent Relevance: The FBI has federal jurisdiction over any threat to national airspace that may involve a federal crime. In theory, the unauthorised special access programmes Grusch described to Congress would constitute federal crimes under several laws, including obstruction of Congressional oversight. Whether the FBI is investigating these allegations, or is also being excluded from the information circuit, is one of the most significant outstanding questions in the current legislative debate.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCredit_en": "Richard Dolan: The FBI and UFOs — What the Documents Reveal",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "uap_media_uk_y_el_periodismo_de_investigacion_inte",
@@ -9812,7 +10062,9 @@ window.RDC_DATA = {
       "name_en": "UAP Media UK and International Investigative Journalism",
       "role_en": "",
       "bio_en": "Overview: UAP Media UK is a journalistic organisation founded by researcher Gary Heseltine, a former National Police detective specialising in witness testimony analysis, and researcher Mark Mahoney. Their focus is investigative journalism applied to the UAP phenomenon from a British and international perspective. They have organised conferences with first-tier witnesses and produced documentaries on key cases.\n\nThe UK Disclosure Movement: The disclosure phenomenon is not exclusively American. In the UK, the Ministry of Defence operated its own UAP investigation unit, known as DI55, until its official dissolution in 2009. Researcher Nick Pope, who worked for that unit between 1991 and 1994, is the British equivalent of Luis Elizondo: a former official who has spoken publicly about the seriousness with which the government treated the topic internally while publicly minimising it.\n\nRelevance: The international perspective on the phenomenon is essential for the channel because it dismantles the narrative that UAP is an American cultural obsession. The Rendlesham Forest case occurred on British territory and involved USAF personnel. The Belgian triangles were documented by the Belgian Air Force. The COMETA Report was produced by French generals. This global dimension points to the fact that any institutional response to the phenomenon will necessarily have to be international — adding another layer of complexity to the disclosure debate.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "Ross Coulthart: The International Disclosure Movement",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "the_phenomenon_y_el_documental_como_herramienta_de",
@@ -9833,7 +10085,8 @@ window.RDC_DATA = {
       "name_en": "The Phenomenon and the Documentary as a Disclosure Tool",
       "role_en": "",
       "bio_en": "The Documentary Format: The documentary The Phenomenon (2020), directed by James Fox and narrated by actor Peter Coyote, is considered the best UAP documentary ever produced. It features statements from senior former officials (including former acting Secretary of Defense Christopher Mellon and physicist Jacques Vallée), documents historical cases with archival footage, and culminates with the testimonies of the children of Ruwa school, Zimbabwe. It was nominated for the Critics Choice Documentary Award.\n\nThe Media Ecosystem of Disclosure: The Phenomenon does not operate alone but as part of a media ecosystem that includes TV series (Elizondo's Unidentified: Inside America's UFO Investigation on History Channel), podcasts (Need to Know with Richard Dolan and Bryce Zabel, Weaponized with George Knapp and Jeremy Corbell), YouTube channels (Jeremy Corbell, Danny Sheehan), and books (Elizondo's Impossible, Lacatski's Skinwalkers at the Pentagon). This ecosystem is the communication infrastructure of the disclosure movement.\n\nRelevance for the Channel: The existence of this media ecosystem is both an opportunity and a challenge for ReDescubriendo. The opportunity: there is proven demand for serious content on the topic. The challenge: there is also a growing volume of low-quality, speculative and sensationalist content that damages the field's credibility. The channel positions itself explicitly at the rigour pole, using the timelines and documentation as a factual anchor, to differentiate itself from the media noise.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "cufos_y_el_legado_cientifico_de_hynek",
@@ -9864,7 +10117,9 @@ window.RDC_DATA = {
       "name_en": "CUFOS and Hynek's Scientific Legacy",
       "role_en": "",
       "bio_en": "Overview: The Center for UFO Studies (CUFOS) was founded in 1973 by Dr. J. Allen Hynek as a response to the frustration he felt with Project Blue Book's approach and its closure in 1969. Hynek wanted an organisation that would apply genuine scientific rigour to the study of the phenomenon, rather than the public relations that had characterised Blue Book. CUFOS published the Journal of UFO Studies, a peer-reviewed publication that was the first scientific journal dedicated exclusively to the topic.\n\nThe Hynek Method: Hynek's scientific legacy is the most important in academic ufology. His Close Encounter classification system (CE1, CE2, CE3, now extended to CE4 and CE5) remains the standard used by all research organisations. His insistence that the 5% of Blue Book cases remaining unexplained deserved serious study — when that 5% represented over 700 cases — is the central statistical argument of scientific ufology: if a small but consistent fraction of cases is genuinely inexplicable, that is more significant than the 95% that can be explained.\n\nRelevance: CUFOS continues to operate as an archive and research centre. Its historical database is the most complete of any civilian organisation. For the channel, CUFOS and Hynek's legacy represent the scientific reference standard: any claim about the phenomenon must be measured against the methodological rigour Hynek attempted to establish. His figure connects the historical Blue Book period with the modern era of disclosure, being the scientific thread that runs throughout the channel's narrative.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "J. Allen Hynek: The Astronomer Who Switched Sides — Documentary (in Spanish)",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "the_black_vault",
@@ -9885,7 +10140,9 @@ window.RDC_DATA = {
       "name_en": "The Black Vault",
       "role_en": "The World's Largest FOIA Archive",
       "bio_en": "Overview: The Black Vault is the world's largest non-governmental online repository of government documents declassified under the Freedom of Information Act (FOIA), founded and managed by researcher John Greenewald Jr. since 1996, when he was a teenager. It contains over 2.5 million pages of CIA, FBI, DIA, NSA, USAF and other agency documents on a wide range of classified topics, including the world's largest private collection of declassified UAP documents.\n\nThe FOIA Method as Research Tool: Greenewald has filed over 10,000 FOIA requests throughout his career, developing encyclopaedic knowledge of classification and declassification procedures across different agencies. His analyses of the redaction patterns in delivered documents — what is blacked out, what is left visible, what classification methodology is used — are themselves revealing about what the government considers most sensitive. The Black Vault has been a source for multiple New York Times, Washington Post and other media reports on UAP documents.\n\nRelevance: The Black Vault democratises access to the documentary evidence of the phenomenon. Before its existence, accessing FOIA documents required legal knowledge, time and resources. Greenewald has made it possible for anyone in the world to access the same documents as professional researchers — essential infrastructure for the channel's approach of channelling important information that deserves to be amplified.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCredit_en": "Ralph Blumenthal: Investigative Journalism and the FOIA Files",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "el_inspector_general_de_la_comunidad_de_inteligenc",
@@ -9953,7 +10210,9 @@ window.RDC_DATA = {
       "name_en": "The Intelligence Community Inspector General",
       "role_en": "The Legal Channel for Whistleblowers",
       "bio_en": "Overview: The Intelligence Community Inspector General (ICIG) is the independent oversight body responsible for investigating fraud, waste, abuse and misconduct within the 17 agencies of the U.S. intelligence community. Its importance in the UAP context is that it was the channel David Grusch used to file his complaint, and it was the ICIG that classified that complaint as 'credible and urgent', which obliged it to be communicated to Congress.\n\nGrusch's Legal Process: Grusch's complaint followed the process established by the Intelligence Community Whistleblower Protection Act: submission to the ICIG, assessment of credibility and urgency by the ICIG, mandatory communication to Congress if the assessment is positive. This process is specifically designed to protect whistleblowers revealing information about illegal programs within the intelligence community. According to the firm that represented Grusch, that assessment referred to information having been withheld from Congress. It does not mean the Inspector General confirmed the existence of craft.\n\nLimitations of the System: However, the system has significant limitations. The ICIG can investigate and communicate, but has no enforcement power. If the programs described by Grusch are protected by classifications that exceed the ICIG's own access level, the investigation can be blocked. This is precisely the situation that the legislative movement is trying to resolve: creating a mechanism with sufficient legal authority to overcome the classifications that currently protect the most sensitive programs from scrutiny, even from the Inspector General.",
-      "group_en": "Legislative Framework"
+      "group_en": "Legislative Framework",
+      "mediaCredit_en": "David Grusch: The Legal Process of the Complaint — Testimony before Congress 2023",
+      "mediaCaption_en": "Legislative Framework"
     },
     {
       "id": "la_ley_de_registros_de_jfk",
@@ -9974,7 +10233,9 @@ window.RDC_DATA = {
       "name_en": "The JFK Records Act",
       "role_en": "The Model for UAP Disclosure",
       "bio_en": "Overview: The President John F. Kennedy Assassination Records Collection Act of 1992 is the law that mandated the collection and declassification of all government documents related to the Kennedy assassination, establishing mandatory publication deadlines. This law is the explicit model Senator Schumer used to draft the 2023 UAP Disclosure Act: if Congress could force the declassification of documents about an assassination, it can force the declassification of documents about UAPs with the same legal mechanism.\n\nLessons from the JFK Process: The JFK Records Act experience offers important lessons for the UAP disclosure process. Thirty years after its passage, a significant fraction of the documents remains classified, with deadlines indefinitely extended by successive presidents citing national security reasons. This experience suggests that even a well-drafted UAP disclosure law might face decades-long declassification processes subject to the same delaying manoeuvres.\n\nRelevance: The parallel between the JFK and UAP cases is deeper than the legal. In both cases, there are government documents that multiple institutional actors have an interest in keeping classified. In both cases, the 'national security' justification can be used indefinitely to block transparency. And in both cases, the public and independent researchers have to build their analyses on partial, fragmentary evidence inevitably filtered by the interests of those who control the archives.",
-      "group_en": "Legislative Framework"
+      "group_en": "Legislative Framework",
+      "mediaCredit_en": "Danny Sheehan: The Legal Framework of Disclosure — The JFK Act as a Model",
+      "mediaCaption_en": "Legislative Framework"
     },
     {
       "id": "las_audiencias_clasificadas",
@@ -9995,7 +10256,9 @@ window.RDC_DATA = {
       "name_en": "The Classified Briefings",
       "role_en": "What Congress Knows and Cannot Say",
       "bio_en": "Overview: Parallel to the public hearings of 2022 and 2023, Congress has held multiple classified UAP briefing sessions. Representatives Tim Burchett, Mike Quigley and Senator Marco Rubio, among others, have publicly stated having received classified briefings whose content they cannot reveal, and having been disturbed by what they heard.\n\nThe Classification Paradox: The situation creates a communicative paradox: legislators know more than they can say, and what they do say — that the topic is 'serious', that they are 'disturbed', that there is a 'massive cover-up' — is explicit enough to signal that what they cannot say is even more significant. Rubio has stated that he has received testimony from persons with credentials at 'high access levels' who affirm the existence of non-human technology recovery programs. This statement, in the context of his classified access as former Chairman of the Senate Intelligence Committee, is not an opinion but a reflection of what he was briefed.\n\nThe Oversight Problem: Legislators have also stated having been blocked in accessing information that they have a constitutional right to oversee. AARO and the DoD have been accused of not fully cooperating with Congressional requests. This situation — programs operating outside the reach of the legislative branch — is precisely what the U.S. Constitution prohibits, and is the central legal and political knot of the ongoing debate.",
-      "group_en": "Legislative Framework"
+      "group_en": "Legislative Framework",
+      "mediaCredit_en": "Rep. Tim Burchett: The Classified Briefings and the Cover-Up",
+      "mediaCaption_en": "Legislative Framework"
     },
     {
       "id": "the_black_money",
@@ -10016,7 +10279,9 @@ window.RDC_DATA = {
       "name_en": "The Black Money",
       "role_en": "The Black Budget and the Financing of Secrecy",
       "bio_en": "The Black Budget System: The U.S. 'black budget' is the set of classified budget items from the Defence and Intelligence departments whose specific contents are not public. According to documents published by Edward Snowden in 2013, the intelligence budget for fiscal year 2013 was approximately $52.6 billion. The DoD's classified R&D budget adds over $20 billion. The total combined federal classified spending exceeds $80 billion annually.\n\nThe Mechanics of Financial Concealment: The mechanism Grusch described for funding UAP recovery programs is consistent with known black budget practices. Funds are allocated to R&D contracts with vague descriptions ('Advanced Research Project X'), which are in turn subcontracted in successive layers until the final destination of the funds is practically impossible to trace from outside. This system is not specific to UAPs: it is the same mechanism used to fund classified weapons programs, intelligence technology and covert operations.\n\nRelevance: Understanding the black budget is essential to understanding why 'lack of documentation' on UAP programs is not proof of their non-existence. In a system where tens of billions of dollars are spent each year on projects whose descriptions are deliberately opaque, the absence of a budget line labelled 'non-human technology recovery' proves nothing. What the black budget does prove is that the government has the technical and legal capacity to fund large-scale secret programs without Congress or the public knowing.",
-      "group_en": "Private UAP Companies"
+      "group_en": "Private UAP Companies",
+      "mediaCredit_en": "Harald Malmgren: Black Budgets and the Architecture of Secrecy",
+      "mediaCaption_en": "Private UAP Companies"
     },
     {
       "id": "immaculate_constellation",
@@ -10115,7 +10380,9 @@ window.RDC_DATA = {
       "name_en": "Immaculate Constellation",
       "role_en": "The Most Secret UAP Collection Programme",
       "bio_en": "Overview: Immaculate Constellation is the name of an alleged special access program said to gather imagery and intelligence on UAPs from satellites and military sensors, hidden from both UAPTF and AARO. Journalist Michael Shellenberger brought it to light in October 2024, and a report on it was presented at the Congressional hearing of November 13, 2024.\n\nWho tells it: Shellenberger cited an anonymous source. In 2025 the author of the report came forward: Matthew Brown, a former State Department contractor. The Pentagon maintains it has no record of any program by that name, past or present.\n\nImplication: If Immaculate Constellation exists as Brown describes, its most important implication is that the U.S. government possesses high-quality UAP imagery that has not been shared with the official investigation offices (UAPTF, AARO) or with Congress. That would mean the public debate about 'lack of evidence' is shaped by the retention of the most significant evidence.\n\nMatthew Brown Update (2025): Brown — former State Department contractor and author of the IC report entered into the Congressional record — describes Immaculate Constellation as an unacknowledged SAP operation supervised by the NSC/White House, not the DoD, placing it outside the audit perimeter of AARO or the armed committees of Congress. According to him, the programme collects UAP/NHI intelligence from multiple platforms (NRO, NGA, military sensors, IC) and segregates it via AI algorithms to a reduced subset of authorised recipients. He says he discovered it accidentally during a voluntary cleanup of a TS/SCI server in OSD Policy. He and Dylan Borland have launched a UAP lawfare NGO to pursue disclosure through the judicial system given the blocking of executive and legislative channels.",
-      "group_en": "Private UAP Companies"
+      "group_en": "Private UAP Companies",
+      "mediaCredit_en": "Peter Levenda: Secret Programs and the Architecture of Concealment",
+      "mediaCaption_en": "Private UAP Companies"
     },
     {
       "id": "el_area_51_groom_lake",
@@ -10214,7 +10481,9 @@ window.RDC_DATA = {
       "name_en": "Area 51 (Groom Lake)",
       "role_en": "The Secret Within the Secret",
       "bio_en": "History: Area 51, officially known as Groom Lake or the USAF Nevada Test and Training Range, is the world's most famous secret aircraft test facility. It was used to develop the U-2 (from 1955), the SR-71 (from 1962) and the F-117 (from 1977), among others. Its existence was officially denied by the U.S. government until 2013, when it was acknowledged in declassified CIA documents.\n\nArea 51 and UFOs: The historical irony of Area 51 is that the secrecy required to protect the development of radically advanced conventional aircraft (U-2, SR-71) contributed to fuelling the UFO narrative in the 1950s and 60s: commercial pilots saw aircraft with performance impossible for the era and reported them as UFOs. A CIA historical study published in 1997, signed by Gerald Haines, states that more than half of the sightings of the late fifties and the sixties were due to U-2 and SR-71 flights. It is an estimate made afterwards by program staff, and it is disputed both by ufologists (Bruce Maccabee) and by sceptics (Robert Sheaffer), because it does not fit Blue Book's figures. In this channel's reading, it is quite possible that the real share was over 50%, but it is not a proven figure. What is clear is that people were seeing secret aircraft and could not be told.\n\nThe Secret Within the Secret: The most significant aspect of Area 51 for the channel is that it shows that the U.S. can maintain radically advanced aerospace programmes in complete secrecy for decades. If they could keep aircraft like that secret, the question is what else they could keep. And if the secrecy of conventional projects contributed to the UFO narrative, the natural question is whether there is something more at Groom Lake that is still as secret as the U-2 was in 1955.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCredit_en": "Bob Lazar: Area 51 and Papoose Lake — Joe Rogan Experience #1315",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "ttsa_y_el_contrato_con_el_ejercito",
@@ -10297,7 +10566,9 @@ window.RDC_DATA = {
       "name_en": "TTSA and the Army Contract",
       "role_en": "To the Stars Academy",
       "bio_en": "Overview: To The Stars Academy of Arts & Science (TTSA) was founded in 2017 by musician Tom DeLonge, bringing together former senior intelligence and defense officials including Luis Elizondo, Christopher Mellon, Hal Puthoff and Jim Semivan. Its stated mission was to advance research on UAPs and related technologies through a combination of public engagement and private research.\n\nThe Navy Videos and Disclosure: TTSA was the vehicle through which the Tic Tac, Gimbal and GoFast videos were made public, coordinating their release with the December 2017 New York Times articles. This coordinated release — timed and structured to maximise impact — was subsequently described by participants as a deliberate 'disclosure operation'.\n\nArmy CRADA Contract: In 2019, TTSA announced a Cooperative Research and Development Agreement (CRADA) with the U.S. Army to research 'materials' provided by TTSA — a contract that suggested the company possessed actual physical materials of interest to the military, though details remain undisclosed.\n\nRelevance: TTSA's significance lies in its hybrid nature: a public company staffed by intelligence insiders, acting as a bridge between the classified world and the public sphere, and apparently possessing physical materials that warranted an official Army research contract.",
-      "group_en": "Private UAP Companies"
+      "group_en": "Private UAP Companies",
+      "mediaCredit_en": "Luis Elizondo: TTSA, the Army and Advanced Technology — Shawn Ryan Show",
+      "mediaCaption_en": "Private UAP Companies"
     },
     {
       "id": "fenix_space_y_la_nueva_generacion_de_empresas_aero",
@@ -10318,7 +10589,9 @@ window.RDC_DATA = {
       "name_en": "Fenix Space and the New Generation of Private Aerospace Companies",
       "role_en": "",
       "bio_en": "Overview: The proliferation of private aerospace companies — SpaceX, Blue Origin, Virgin Galactic, and hundreds of smaller startups — has created a new category of space actors operating with far less oversight than traditional defence contractors and with access to cutting-edge space technology. In the UAP context, these companies are relevant because they have the technical capacity to deploy sensors in space that could detect and characterise unidentified objects, and do so without the obligation to classify their data.\n\nThe Elon Musk Factor: The case of Elon Musk and SpaceX is particularly significant. SpaceX has deployed the Starlink constellation of over 4,000 satellites with optical sensors covering virtually the entire Earth's surface. If those satellites have detected anomalous objects, SpaceX would have images of them. The absence of any public statement from Musk on the topic — despite his track record of public statements on virtually every other topic — has been noted by several researchers as potentially significant.\n\nFuture Relevance: The new generation of private aerospace companies represents both an opportunity and a risk for the disclosure movement. The opportunity: government-independent sensor data that cannot be classified. The risk: that these companies, by obtaining defence government contracts, are incorporated into the same special access and secrecy system that characterises traditional contractors. The dynamic between the private aerospace sector and the national security state is one of the most important elements to watch in the coming years.",
-      "group_en": "Private UAP Companies"
+      "group_en": "Private UAP Companies",
+      "mediaCredit_en": "Richard Dolan: The Private Aerospace Sector and the Future of Secrecy",
+      "mediaCaption_en": "Private UAP Companies"
     },
     {
       "id": "el_complejo_de_inteligencia_y_la_comunidad_de_los_",
@@ -10339,7 +10612,9 @@ window.RDC_DATA = {
       "name_en": "The Intelligence Complex and the Community of 17",
       "role_en": "The Total Network",
       "bio_en": "Overview: The U.S. Intelligence Community consists of 17 independent agencies, including the CIA, NSA, DIA, NRO, FBI, Army Intelligence, Navy and USAF, among others. Each has its own classified budget, its own protocols and, crucially, its own data collection programmes. The fragmentation of this community, with multiple parallel channels and little horizontal sharing, is precisely what allows unauthorised special access programmes to exist for decades without any individual agency having the complete picture.\n\nCompartmentalisation as a Tool: The information compartmentalisation system — where each person or unit knows exactly what they need for their specific task — was designed to protect sensitive programs from enemy infiltration. But it has a side effect: it makes it practically impossible for any individual, including senior intelligence community officials, to have a complete view of what the system as a whole is doing in a given area. David Grusch described exactly this problem: people with high-level access in one agency who could not access programs in another agency because compartmentalisation was horizontal, not just vertical.\n\nRelevance: The structure of 17 means that the UAP phenomenon, if it has been the subject of serious and sustained government investigation, may have been studied by multiple agencies independently and without coordination. This would imply that existing data are fragmentary, dispersed across multiple classified silos, and that no entity currently has the complete picture — which is why legislators who have received classified briefings say they are 'disturbed' but cannot give a definitive answer: they have probably only seen fragments of the puzzle.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Intelligence Agencies",
+      "mediaCredit_en": "Christopher Mellon: The Intelligence Community and the UAP Programs",
+      "mediaCaption_en": "Intelligence Agencies"
     },
     {
       "id": "la_era_post_grusch",
@@ -10360,7 +10635,9 @@ window.RDC_DATA = {
       "name_en": "The Post-Grusch Era",
       "role_en": "The Current State of Disclosure",
       "bio_en": "The Present Moment: In early 2026, the UAP disclosure phenomenon is at a historically unprecedented turning point. The 2023 Congressional hearings, Grusch's complaint, the partially blocked UAP Disclosure Act, the publication of the AARO report that contradicts Grusch, and the continued activity of the UAP Caucus have created a state of active institutional contradiction: part of the government acknowledges the problem, part denies it, and whistleblowers keep appearing.\n\nMost Recent Developments: In 2024, several new whistleblowers presented before Congress in classified sessions, according to statements from UAP Caucus members. Former intelligence officer Karl Nell publicly declared that the presence of non-human intelligence on Earth is a fact, not a hypothesis. Researcher Jake Barber, with verifiable military credentials, claimed to have participated in non-human material recovery operations. Ross Coulthart published new research pointing to specific facilities linked to the programs.\n\nRelevance for the Channel: The current state of disclosure is exactly the kind of historical moment ReDescubriendo is designed for. There is too much information, too much noise, too many contradictory claims. The value of the channel's timelines is precisely contextualising them: showing that what is happening today is the result of a decades-long process, with identifiable actors, verifiable documentation and coherent patterns. The current information chaos is not accidental: it is the predictable consequence of the narrative control system, designed in 1953, beginning to fail.",
-      "group_en": "Legislative Framework"
+      "group_en": "Legislative Framework",
+      "mediaCredit_en": "Karl Nell: The Non-Human Presence Is a Fact — Public Statement",
+      "mediaCaption_en": "Legislative Framework"
     },
     {
       "id": "doe_nest",
@@ -10575,7 +10852,8 @@ window.RDC_DATA = {
       "name_en": "SAIC (Science Applications International Corporation)",
       "role_en": "The Largest Defence Intelligence Contractor",
       "bio_en": "Overview: Science Applications International Corporation (SAIC) is one of the largest U.S. defence and intelligence contractors, with decades of classified research contracts spanning intelligence analysis, advanced technology development and special programs. With tens of thousands of employees holding security clearances, SAIC has been identified by multiple UAP researchers as a key node in the legacy programs network.\n\nThe UAP Connection: UAP researcher UAP Gerb produced an extensive documentary on SAIC's role in UAP programs. According to his research, SAIC served as a primary analytical and engineering contractor for several classified UAP-related programs, providing scientific expertise for the analysis of recovered materials and the evaluation of UAP performance data. SAIC's intelligence division, in particular, would have had access to the most sensitive collection data.\n\nThe AARO Connection: Former AARO director Sean Kirkpatrick's trajectory — from AARO to a senior position at Oak Ridge National Laboratory — mirrors patterns seen with other officials who moved between official UAP investigation offices and DOE laboratory/contractor positions, suggesting an ongoing institutional relationship between these entities.\n\nRelevance: SAIC represents the intelligence contractor dimension of the UAP corporate landscape: a company so deeply embedded in classified government work, with such broad clearances across so many agencies, that it functions as a connective tissue between separate classified programs.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCredit_en": "UAP Gerb – SAIC & UFO Legacy Programs: The NSA of the Private Sector"
     },
     {
       "id": "lockheed_martin_skunk_works_org",
@@ -10700,7 +10978,7 @@ window.RDC_DATA = {
       "name_en": "U.S. Navy — The UAP Programs",
       "role_en": "The Service That Started Modern Disclosure",
       "bio_en": "Overview: The U.S. Navy has been the primary source of credible modern UAP testimony and documentation: the Tic Tac (2004), Gimbal and GoFast (2014–2015) videos were all captured by Navy platforms; Ryan Graves and David Fravor are Navy pilots; Jay Stratton was a Navy intelligence official; the UAPTF was a Navy-initiated body. The Navy's central role in modern UAP disclosure is not accidental — its operational domain (ocean, air, space) overlaps most directly with UAP activity areas.\n\nThe Reporting System Reform: In 2019, following media pressure after the New York Times revelations, the Navy issued new instructions creating a formal, non-punitive reporting protocol for UAP encounters by pilots and other personnel. This was the first institutional acknowledgement that UAP encounters were occurring regularly enough to require systematic reporting infrastructure.\n\nClassified Navy Research: Beyond the public UAPTF, there is evidence of classified Navy research into UAP propulsion and technology. Salvatore Pais's extraordinary patents were filed through NAWCAD (Naval Air Warfare Center Aircraft Division), and the Navy's active defence of those patents as 'operable' technology suggests ongoing classified research into the principles they describe.\n\nRelevance: The Navy's disproportionate representation in the modern UAP disclosure record — relative to Air Force, Army or other services — may reflect either the Navy's greater exposure to UAP activity in the maritime domain, or a greater willingness within Navy culture to acknowledge and report these encounters.",
-      "group_en": "Intelligence Agencies"
+      "group_en": "Government Programs"
     },
     {
       "id": "operacion_laser_strike",
@@ -10804,7 +11082,8 @@ window.RDC_DATA = {
       "name_en": "RS/33 (Gabinetto RS/33)",
       "role_en": "Mussolini's Secret UAP Cabinet",
       "bio_en": "Overview: RS/33 (Regia Società 33, or more likely Raccolta Straordinaria 33) was an alleged secret research cabinet established by Mussolini's fascist Italian government following the reported 1933 Magenta crash. According to documents received by researcher Roberto Pinotti in 1996, this cabinet was attached to the Royal Academy of Italy and tasked with studying the recovered craft and biological material.\n\nDocumentation: The RS/33 documentation consists of a nine-point protocol, an organisational chart (listing Mussolini, Foreign Minister Ciano, Air Marshal Balbo, astronomer Cecchini and possibly Marconi), and a series of telegrams from the Stefani news agency classifying information about the crash with highest priority. Forensic analysis by the Tribunal of Como confirmed the documents' paper, ink and handwriting as authentic to the period.\n\nContext: RS/33 would represent the first documented government UAP research program in history — predating the U.S. programs (Sign, Grudge, Blue Book) by over a decade and establishing the foundational pattern: immediate military response, scientific analysis, total secrecy, and inter-agency compartmentalisation. Luis Elizondo confirmed in 2021 that he had seen authentic Mussolini-era documentation about the Magenta event through his intelligence sources.",
-      "group_en": "Government Programs"
+      "group_en": "Historical Precedents",
+      "mediaCaption_en": "Historical Precedents"
     },
     {
       "id": "eg_g_special_projects",
@@ -10857,7 +11136,8 @@ window.RDC_DATA = {
       "name_en": "EG&G Special Projects",
       "role_en": "The Contractor That Managed Area 51",
       "bio_en": "Overview: EG&G (Edgerton, Germeshausen and Grier) was one of the most secretive U.S. government contractors of the Cold War era, managing the most classified aspects of nuclear testing and special access programs. The company operated the Janet Airlines fleet (unmarked aircraft that transport workers to Area 51 and other classified sites) and managed the Tonopah Test Range and Nevada Test Site operations. It was acquired by URS Corporation in 1999 and subsequently by AECOM.\n\nThe UAP Connection: Multiple researchers have identified EG&G as one of the key nodes in the UAP legacy programs structure — specifically for its role in providing logistics, security and transportation for classified materials and personnel. Bob Lazar claimed that his transport to Site S-4 used aircraft operated by EG&G. The 'Wilson-Davis Memo' places the alleged meeting, which Admiral Wilson denies, in the car park of EG&G's offices in Las Vegas. It is a striking detail, but it does not prove the company took part in UAP programs.\n\nRelevance: EG&G represents the 'invisible contractor' dimension of the UAP infrastructure: a company so deeply embedded in the most secret government operations that its very name rarely appeared in public records, yet which managed the physical infrastructure through which classified programs actually operated.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "galileo_sidekick_y_looking_glass",
@@ -10904,7 +11184,8 @@ window.RDC_DATA = {
       "name_en": "Galileo, Sidekick and Looking Glass",
       "role_en": "The Alleged Inner Programs",
       "bio_en": "Overview: 'Galileo', 'Sidekick' and 'Looking Glass' are names that have appeared in various whistleblower testimonies as alleged program names within the broader UAP recovery and study enterprise. 'Galileo' was the name Bob Lazar attributed to the project under which he claimed to have studied recovered craft propulsion at Site S-4. 'Looking Glass' has appeared in multiple testimonies as a programme potentially related to the study of non-linear time or dimensional technology. 'Sidekick' has appeared in fewer testimonies but is associated with similar themes.\n\nStatus: None of these programme names has been officially confirmed or denied. The FOIA requests for documents referencing these names have either produced no results or heavily redacted documents. Their persistence across multiple independent testimonies — from different whistleblowers who claim not to have been in contact with each other — gives them slightly more evidentiary weight than a single-source claim.\n\nRelevance: These programme names illustrate the broader challenge of evaluating UAP whistleblower testimony: enough independent sources use similar names and describe similar structures to suggest a shared reality, but the evidence falls short of the documentary verification needed to confirm the details.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "el_comite_vigilante",
@@ -10935,7 +11216,8 @@ window.RDC_DATA = {
       "name_en": "The Oversight Committee",
       "role_en": "The Hidden Controllers of the Programme",
       "bio_en": "Overview: The 'Oversight Committee' (Comité Vigilante in Spanish UAP discourse) refers to the three-person supervisory structure described in the Wilson-Davis Memo as controlling access to and knowledge of the most sensitive UAP recovery and reverse engineering programmes held within private contractor facilities.\n\nStructure: According to the memo, the committee consists of: (1) a security director typically drawn from the NSA; (2) an internal programme director from the contractor; and (3) a corporate lawyer. This structure gives legal authority to deny access even to the most senior government officials — as demonstrated by Wilson's failed attempt to access the programme despite his DIA director rank.\n\nSignificance: If the Oversight Committee structure is real, it represents the core mechanism through which the most sensitive UAP programmes have been kept secret for decades. It is not a conspiracy in the conventional sense — it is a formalised bureaucratic structure with legal authority, operating within recognised frameworks of classified programme management, but doing so in a way that effectively removes these programmes from any meaningful democratic oversight.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "edwards_afb",
@@ -11002,7 +11284,8 @@ window.RDC_DATA = {
       "name_en": "Edwards AFB",
       "role_en": "The Test Facility Where UFOs Were Also Tested",
       "bio_en": "Overview: Edwards Air Force Base in California is the primary advanced aircraft flight testing facility in the U.S., home to the Air Force Test Center (AFTC) and NASA's Armstrong Flight Research Center. It is where virtually every advanced American military aircraft has been tested, from the X-series experimental aircraft to the B-2 and F-22.\n\nThe UAP Connection: Multiple UAP researchers, particularly UAP Gerb, have documented alleged connections between Edwards and UAP reverse engineering programmes. President Eisenhower's alleged meeting with extraterrestrials at Edwards in 1954 is one of the most frequently cited stories in disclosure circles, though evidence for it consists entirely of third-hand accounts. More substantively, the presence of advanced aircraft testing infrastructure and the precedent of developing technologies with no acknowledged aeronautical lineage makes Edwards a plausible location for testing UAP-derived propulsion concepts.\n\nThe Test Pilot Testimony: Former USAF test pilot Captain Robert Collins and others have described classified research at Edwards into unconventional propulsion systems that seemed inconsistent with conventional aeronautical R&D. While these testimonies are not definitively verifiable, they are consistent with the broader pattern of classified advanced propulsion research described by multiple independent sources.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "sarbacher_y_el_grupo_secreto_de_recuperacion",
@@ -11023,7 +11306,8 @@ window.RDC_DATA = {
       "name_en": "Sarbacher and the Secret Recovery Group",
       "role_en": "The First Insider Confirmation",
       "bio_en": "See the Dr. Robert Irving Sarbacher person node for full biography. This programme node represents the secret recovery group that Sarbacher confirmed existed — the small team led by Dr. Vannevar Bush that studied recovered UAP materials in the late 1940s and early 1950s.\n\nStructure: Based on Sarbacher's testimony and subsequent research, this group appears to have operated within the Research and Development Board (RDB) of the Department of Defense, with Vannevar Bush as the senior scientific authority. Other possible members included James Forrestal (Secretary of Defense, 1947–1949) and General Nathan Twining.\n\nSignificance: The Sarbacher-confirmed recovery group is the documented origin point of the institutional UAP secrecy structure that subsequent researchers have traced through to the present day. If a recovery group existed under Bush's direction in 1947–1952, its institutional descendants — whatever form they took — would be the direct precursors of the programs described by Grusch, Wilson and others.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "philip_corso_y_el_ejercito_como_canal_de_transfere",
@@ -11044,7 +11328,8 @@ window.RDC_DATA = {
       "name_en": "Philip Corso and the Army as Technology Transfer Channel",
       "role_en": "",
       "bio_en": "See the Colonel Philip J. Corso person node for full biography. This concept node represents the 'technology seeding' mechanism Corso described — the use of the Army's Foreign Technology Desk as a conduit for transferring alleged UAP-derived materials to private contractors (Bell Labs, IBM, Hughes Aircraft, Dow Corning) as 'foreign technology' to be reverse engineered and commercialised.\n\nThe Technology Seeding Thesis: If Corso's account is accurate, it would explain several otherwise puzzling accelerations in 20th-century technology: the rapid commercialisation of transistors (Bell Labs, 1947–1952), integrated circuits, fiber optics and night vision, all of which underwent unusually rapid development in the years immediately following Roswell. Critics note that the timelines for these developments don't perfectly align with a Roswell-origin thesis, but Corso's defenders argue that analysis of the recovered materials preceded practical implementation by years.\n\nRelevance: The Army-as-transfer-channel concept is important because it suggests a different model for UAP programme structure than the SAP contractor model: instead of classified continuous research, materials were distributed for independent commercial development, maintaining secrecy through the dispersal of fragments rather than centralisation.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "el_nodo_manhattan_uap",
@@ -11065,7 +11350,8 @@ window.RDC_DATA = {
       "name_en": "The Manhattan UAP Node",
       "role_en": "The Nuclear-UAP Interface",
       "bio_en": "Overview: The 'Manhattan UAP Node' concept refers to the documented pattern of correlation between nuclear programme activities (the Manhattan Project sites, nuclear tests, weapons storage facilities) and UAP incidents — a connection so consistent across decades and geographies that many researchers consider it one of the most significant patterns in the entire UAP corpus.\n\nKey Connections: Trinity 1945 (alleged UAP crash near the first atomic test site), Roswell 1947 (near Alamogordo and RAAF nuclear base), Green Fireballs (over Los Alamos and Sandia), Malmstrom 1967 (ICBM deactivation), Autumn 1975 (USAF nuclear base wave), Rendlesham 1980 (nuclear weapons storage). The pattern holds across the U.S., USSR, France and UK.\n\nInterpretations: Various hypotheses have been proposed: UAPs monitor nuclear technology out of concern about humanity's destructive capability; nuclear tests produce energy signatures that attract UAPs; UAP recovery sites were deliberately located near nuclear facilities for research synergies; or the correlation is coincidental, reflecting the fact that nuclear facilities are among the most monitored and staffed locations, therefore generating more sightings. Researcher Robert Hastings has documented over 150 cases of UAPs over nuclear facilities, which makes the pattern hard to ignore. That the secrecy of the Manhattan Project was later reused to hide a UAP program is an interpretation, not a documented fact.",
-      "group_en": "Government Programs"
+      "group_en": "Historical Precedents",
+      "mediaCaption_en": "Historical Precedents"
     },
     {
       "id": "dumbs",
@@ -11096,7 +11382,8 @@ window.RDC_DATA = {
       "name_en": "DUMBs (Deep Underground Military Bases)",
       "role_en": "The Underground Infrastructure",
       "bio_en": "Overview: Deep Underground Military Bases (DUMBs) are classified underground military facilities constructed during the Cold War — and allegedly continuing to be built — for command-and-control continuity, classified weapons storage and advanced research. Known legitimate facilities include the Cheyenne Mountain Complex (NORAD), Raven Rock Mountain Complex, and Site R. Alleged classified facilities are far more numerous.\n\nThe UAP Connection: Multiple UAP whistleblowers have described underground facilities as key locations for UAP-related programs: storage of recovered craft, biological research on non-human entities, and reverse engineering activities. Bob Lazar described Site S-4 as a set of underground hangars. David Grusch, while not specifying locations, confirmed the existence of off-base facilities outside normal oversight.\n\nEvidentiary Status: The existence of a classified underground facility network beyond publicly acknowledged facilities is difficult to evaluate. Satellite imagery and geological surveys have identified anomalous underground construction at multiple locations. The level of secrecy applied to some nuclear and classified military sites makes independent verification practically impossible.\n\nRelevance: Whether or not DUMBs house UAP-related programs specifically, the documented existence of a parallel classified physical infrastructure — separate from the publicly acknowledged military base network — is itself significant evidence that the government's classified activities extend far beyond what is publicly acknowledged.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "hidden_wing",
@@ -11134,7 +11421,8 @@ window.RDC_DATA = {
       "name_en": "Hidden Wing",
       "role_en": "The USAF's Secret UAP Program",
       "bio_en": "Overview: 'Hidden Wing' is the alleged name of a classified USAF programme specifically dedicated to UAP reverse engineering, documented by researcher UAP Gerb in his investigative series on USAF legacy programs. The programme allegedly operates within the Air Force Material Command (AFMC) structure, using the Foreign Technology Division (now NASIC) as its analytic backbone.\n\nStructure: According to Gerb's research, Hidden Wing represents the Air Force's parallel to the Navy/DoD AATIP/AAWSAP effort — an Air Force-specific programme for studying recovered non-human technology that predates the modern disclosure era and has operated continuously since the late 1940s. Its existence would explain why multiple Air Force witnesses describe classified UAP research without being able to link it to officially acknowledged programmes.\n\nRelevance: The Hidden Wing concept illustrates the broader thesis that each military branch maintained its own classified UAP investigation and reverse engineering capacity, operating in parallel and in compartmentalised isolation from each other — which would explain why even senior officials across branches had difficulty obtaining a complete picture of the full programme scope.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "trw_systems_y_bdm_international",
@@ -11155,7 +11443,8 @@ window.RDC_DATA = {
       "name_en": "TRW Systems and BDM International",
       "role_en": "The Intelligence Contractors",
       "bio_en": "Overview: TRW Systems and BDM International were major U.S. defence contractors that, according to UAP researcher UAP Gerb, played significant roles in classified UAP legacy programmes alongside Northrop Grumman, SAIC and Lockheed Martin.\n\nTRW Systems: TRW was a major space and defence contractor, now part of Northrop Grumman (acquired 2002). It was responsible for major satellite systems and held extensive classified contracts with the NRO and other intelligence agencies. Its space intelligence work would have provided natural overlap with any programme monitoring or analysing anomalous space objects.\n\nBDM International: BDM International was a defence analytics and intelligence consulting firm (acquired by TRW in 1997). It provided classified analytical services to multiple government clients and was identified by some researchers as having participated in classified assessments of UAP-related materials.\n\nRelevance: TRW/BDM represents the intelligence analytics dimension of the UAP contractor landscape — companies providing not physical engineering but classified analysis and strategic assessment that would be essential for making sense of recovered materials and ongoing UAP activity patterns.",
-      "group_en": "Defence Contractors"
+      "group_en": "Defence Contractors",
+      "mediaCaption_en": "Defense Contractors"
     },
     {
       "id": "aawsap",
@@ -11194,7 +11483,8 @@ window.RDC_DATA = {
       "name_en": "AAWSAP",
       "role_en": "The Real Pentagon UAP Program",
       "bio_en": "Overview: AAWSAP (Advanced Aerospace Weapon System Applications Program) was the original program behind the better-known AATIP: a DIA contract worth $22 million in total, awarded to Robert Bigelow's BAASS in 2008 and active until 2010. Created and directed by Dr. James Lacatski of the DIA, it was the most comprehensive and expensive government UAP research programme ever acknowledged.\n\nScope: AAWSAP investigated not just UAP sightings but a broad range of anomalous phenomena, including cattle mutilations, poltergeist activity and the full gamut of experiences at Skinwalker Ranch. This breadth — far beyond standard aeronautical analysis — was a deliberate choice by Lacatski, who believed the phenomenon required a holistic scientific approach.\n\nThe 38 DIRDs: Under AAWSAP, 38 Defense Intelligence Reference Documents (DIRDs) were produced by leading physicists covering topics including warp drive, wormhole physics, traversable wormholes, dark energy and inertial mass reduction — effectively a classified physics crash course in UAP propulsion concepts.\n\nRelevance: AAWSAP is significant because it demonstrates the U.S. government's willingness to fund serious, expensive research into phenomena that officially did not exist — and to commission theoretical physics work that presupposes the reality of UAP propulsion.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "los_peads_de_eisenhower",
@@ -11225,7 +11515,8 @@ window.RDC_DATA = {
       "name_en": "Eisenhower's PEADs",
       "role_en": "The Presidential Emergency Action Documents",
       "bio_en": "Overview: Presidential Emergency Action Documents (PEADs) are pre-drafted executive orders and proclamations prepared for use in extreme national emergencies, allowing the President to take sweeping unilateral actions without Congressional approval. Their existence has been confirmed in general terms, but their specific contents are among the most closely held secrets in the U.S. government — reportedly never shared with Congress.\n\nThe UAP Connection: Researchers have speculated that some PEADs may contain provisions related to UAP disclosure — either authorising emergency disclosure under specific circumstances, or establishing command authority over UAP programmes in ways that bypass normal oversight. This is a hypothesis, not a proven fact. It is not far-fetched either: a type of presidential document exists that not even Congress sees, born in the years when atomic secrecy was being organised, and none has ever leaked in full. But knowing that the drawer exists does not tell us what is inside.\n\nEisenhower's Legacy: President Eisenhower's tenure (1953–1961) coincides with the period when the modern UAP secrecy structure was consolidated — post-Roswell, post-Robertson Panel, during the height of the Cold War. His farewell warning about the military-industrial complex, and accounts of his frustrated attempts to be briefed on classified programmes, suggest he may have been more personally invested in UAP matters than has been publicly acknowledged. The PEADs issued during his administration could, on that hypothesis, contain the original authorisation for the structures later whistleblowers have described. No document proves it.",
-      "group_en": "Government Programs"
+      "group_en": "Legislative Framework",
+      "mediaCaption_en": "Jim Semivan (CIA) on PEADs and the UAP file — Sol Foundation"
     },
     {
       "id": "operation_yellow_fruit",
@@ -11256,7 +11547,8 @@ window.RDC_DATA = {
       "name_en": "Operation Yellow Fruit",
       "role_en": "The Black Program That Overlaps with UAP",
       "bio_en": "Overview: Operation Yellow Fruit was a classified U.S. Army intelligence programme active in the 1980s, exposed when several of its members were prosecuted for financial fraud. The programme operated under the Army's Intelligence Support Activity (ISA) and was designed to create 'cover businesses' that could fund covert operations without congressional appropriations oversight.\n\nThe UAP Intersection: The Operation Yellow Fruit case is relevant to UAP research because it demonstrated that the U.S. military was capable of and willing to operate entirely off-budget covert programmes using commercial cover, exactly the funding mechanism that David Grusch described for UAP recovery programmes. The prosecution revealed that the programme had diverted millions of dollars into unauthorised activities while maintaining plausible deniability through complex financial structures.\n\nRelevance: Yellow Fruit is a documented historical precedent for the exact type of financial irregularity Grusch alleged in the UAP context — demonstrating that these are not hypothetical mechanisms but tested practices with documented historical precedents. The fact that similar structures existed for conventional covert operations significantly strengthens the plausibility of Grusch's allegations.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "UAP Gerb: \"Manhattan Project 2.0\" — the data masking model"
     },
     {
       "id": "stardust",
@@ -11294,7 +11586,7 @@ window.RDC_DATA = {
       "name_en": "Stardust",
       "role_en": "Alleged Advanced UAP Material Programme",
       "bio_en": "Overview: 'Stardust' is an alleged programme name that has appeared in UAP whistleblower testimonies in connection with the collection, storage and analysis of recovered non-human materials. Unlike better-documented programme names, Stardust has fewer corroborating sources but appears in the context of DOE/NNSA-connected programmes.\n\nContext: The name has surfaced in connection with the Sandia National Laboratories and Los Alamos network, suggesting that if the programme exists, it operates within the DOE laboratory infrastructure rather than the DoD contractor network. This would be consistent with the DOE's unique legal authority under the Atomic Energy Act to classify materials recovered from anomalous sources as 'transclassified foreign nuclear material'.\n\nRelevance: Stardust, like Galileo and Looking Glass, is mentioned here as an example of the programme names that appear across multiple independent testimonies — suggesting that a named programme infrastructure exists even if the specific operational details cannot be confirmed from public sources.",
-      "group_en": "Government Programs"
+      "group_en": "Disclosure Organisations"
     },
     {
       "id": "quantum_generative_materials",
@@ -11325,7 +11617,8 @@ window.RDC_DATA = {
       "name_en": "Quantum Generative Materials",
       "role_en": "The Physics of Recovered Materials",
       "bio_en": "Overview: 'Quantum Generative Materials' refers to a theoretical class of exotic materials that would be capable of generating energy from quantum vacuum fluctuations or manipulating spacetime at a local level — properties that would be required for any UAP propulsion system operating on the principles described by witnesses. The term has appeared in the context of AATIP/AAWSAP research and in the broader physics literature on exotic propulsion.\n\nScientific Context: Hal Puthoff and Eric Davis have both written about the theoretical possibility of materials that could couple to quantum vacuum energy, and the potential for such materials to enable propulsion without conventional fuel consumption. Garry Nolan's analysis of alleged UAP-origin metamaterials found isotopic ratios inconsistent with terrestrial manufacturing — raising the possibility that the materials themselves encode information about non-human manufacturing processes.\n\nRelevance: The concept of quantum generative materials represents the theoretical physics endpoint of the UAP reverse engineering hypothesis: if the recovered craft operated on principles related to zero-point energy or quantum vacuum manipulation, then the materials from which they were constructed would themselves show evidence of those principles — and their analysis would be the key to replicating the underlying technology.",
-      "group_en": "Government Programs"
+      "group_en": "Private UAP Companies",
+      "mediaCaption_en": "Deep Prasad (Jesse Michels) — 26 years old reverse-engineering UAPs"
     },
     {
       "id": "apro",
@@ -11363,7 +11656,8 @@ window.RDC_DATA = {
       "name_en": "APRO (Aerial Phenomena Research Organization)",
       "role_en": "The First Serious Civilian UAP Research Body",
       "bio_en": "Overview: The Aerial Phenomena Research Organization (APRO) was founded in 1952 by Jim and Coral Lorenzen in Tucson, Arizona, and operated until 1988. It was the first serious civilian UAP research organisation with a scientific advisory board including physicists, astronomers and medical professionals.\n\nSignificance: APRO predates NICAP and operated for 36 years, producing one of the most extensive physical evidence case files in civilian UAP research. Its advisors included figures such as Dr. James Harder (civil engineering, Berkeley) and Dr. Leo Sprinkle (psychology, University of Wyoming). The organisation's focus on physical evidence — trace marks, physiological effects, electromagnetic interference — established methodological precedents that later organisations followed.\n\nThe APRO-Intelligence Connection: FOIA documents revealed that APRO, like NICAP, was monitored by the intelligence community. Some researchers have suggested that the simultaneous monitoring and occasional apparent cooperation between APRO and government agencies suggests a more complex relationship than simple surveillance — possibly including the use of civilian organisations as collection points for UAP data that the government could access without official resources.\n\nRelevance: APRO represents the serious civilian scientific tradition of UAP research — an organisation that maintained scientific standards over three decades and accumulated evidence that continues to inform modern research, yet operated entirely outside institutional support and is now largely forgotten outside specialist circles.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCaption_en": "Allan Lavigne: Alien bodies, Carter and APRO (Dolan Show)"
     },
     {
       "id": "el_foreign_material_exploitation",
@@ -11384,7 +11678,8 @@ window.RDC_DATA = {
       "name_en": "Foreign Material Exploitation (FME)",
       "role_en": "The Official Mechanism and its UAP Extension",
       "bio_en": "Overview: Foreign Material Exploitation (FME) is the official U.S. military programme for obtaining, analysing and exploiting foreign-manufactured military equipment for intelligence and countermeasure development. It is a legitimate, well-documented programme operating through the Defense Intelligence Agency and multiple military service commands. Its relevance to UAP research is that it provides the bureaucratic and legal template within which non-human technology analysis could be conducted.\n\nThe Corso Mechanism: Colonel Philip Corso claimed that recovered UAP materials were channelled through the Army's Foreign Technology Division — a component of the FME apparatus — as 'foreign technology' to civilian contractors. Whether or not Corso's specific account is accurate, the FME structure provides exactly the kind of bureaucratic cover that would be needed: classified materials can be introduced into the FME system with a 'foreign origin' designation without specifying what country or entity they came from.\n\nCurrent Structure: Modern FME activities are coordinated through the Foreign Materiel Intelligence Branch (FMIB) of the Defense Intelligence Agency and service-specific intelligence commands. The classified budget for FME activities is substantial, and the programme operates with extensive legal authorities for acquiring and analysing foreign technology that would extend, at least technically, to materials of unknown origin.\n\nRelevance: Understanding FME is essential to understanding how UAP materials could be studied within the U.S. government structure without creating a paper trail labelled 'alien technology' — a categorisation that would trigger both legal and oversight requirements that the programme managers apparently wished to avoid.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Colonel Carl Nell: \"Zero doubt\" — NewsNation Reality Check"
     },
     {
       "id": "setka_petrozavodsk_1977",
@@ -11405,7 +11700,8 @@ window.RDC_DATA = {
       "name_en": "Petrozavodsk and the Setka Program",
       "role_en": "The Secret Soviet Investigation",
       "bio_en": "The trigger: In September 1977 a kind of giant jellyfish of light appeared over Petrozavodsk, in the Soviet Union. A great many people saw it. The most accepted view is that it was the effect of a rocket, because a satellite had been launched that morning, although some Soviet scientists were not satisfied.\n\nThe program: Moscow set up a secret investigation with two branches, one in the Academy of Sciences (Setka-AN) and one in the Ministry of Defence (Setka-MO). For some thirteen years soldiers were under orders to report anything strange in the sky.\n\nThe result: They gathered about three thousand cases. Close to ninety per cent were explained, mostly as rockets and balloons. Around ten per cent remained unresolved.\n\nRelevance: The United States and the Soviet Union, enemies who were not talking to each other, did the same thing: collect thousands of cases, explain the great majority and be left with a remainder in the drawer. That remainder may just be a lack of data. Or it may not.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "proyecto_palladium",
@@ -11426,7 +11722,8 @@ window.RDC_DATA = {
       "name_en": "Project Palladium",
       "role_en": "The CIA Builds Aircraft That Do Not Exist",
       "bio_en": "What it was: In the early sixties the CIA needed to know how far Soviet radars could see. Engineer Gene Poteat ran a system code-named Palladium. It picked up the enemy radar's signal, delayed it slightly and sent it back. On the other side's screen, an aircraft that did not exist appeared.\n\nWhat it could do: Whoever operated the device decided where that ghost aircraft flew and how fast. Years later Poteat described how it was used off Cuba, where fighters took off to chase something that existed only on radar.\n\nWhy it matters here: It shows that by the sixties false returns could be created with movements at will. When a case rests on radar alone, this has to be kept in mind.\n\nWhat it does not explain: Palladium fooled a radar, not the eyes. A case with several independent radars and witnesses who see the same thing needs another explanation. It is a tool for thinking, not an answer to everything.",
-      "group_en": "Government Programs"
+      "group_en": "Government Programs",
+      "mediaCaption_en": "Government Programs"
     },
     {
       "id": "consejo_cientifico_uap",
@@ -11457,7 +11754,8 @@ window.RDC_DATA = {
       "name_en": "UAP Science Advisory Council",
       "role_en": "Scientists for a Secret Board",
       "bio_en": "What it is: In June 2026 the office that coordinates the U.S. intelligence agencies (ODNI) asked Avi Loeb, of Harvard, to set up a council of scientists to advise the government on UAP.\n\nWho is on it: There are people convinced that the phenomenon is real, such as retired Admiral Tim Gallaudet, and well-known sceptics, such as Michael Shermer. It works only with unclassified documents.\n\nWhom it reports to: A UAP governing board with representatives of the White House, the intelligence agencies, the FBI and the Pentagon. Loeb has said that the names on that board are not public.\n\nHow to read it: That the government asks for scientific help, with believers and sceptics at the same table, is good news. That it answers to a board whose members cannot be known is a contradiction. What this council is worth will be seen in the data it is allowed to see and in what it is able to publish.",
-      "group_en": "Disclosure Organisations"
+      "group_en": "Disclosure Organisations",
+      "mediaCaption_en": "Disclosure Organizations"
     },
     {
       "id": "ch_jesse_michels",
@@ -12812,7 +13110,7 @@ window.RDC_DATA = {
       "name_en": "Third Eye Drops · Michael Phillip",
       "role_en": "Canal / Fuente",
       "bio_en": "",
-      "group_en": "Canal",
+      "group_en": "Channels",
       "youtube": {
         "url": "https://www.youtube.com/@THIRDEYEDROPS",
         "desc": "Third Eye Drops · Michael Phillip — conversaciones sobre conciencia, fenómeno y experiencia.",
@@ -12862,7 +13160,7 @@ window.RDC_DATA = {
       "name_en": "Generation Zed",
       "role_en": "Canal / Fuente",
       "bio_en": "",
-      "group_en": "Canal"
+      "group_en": "Channels"
     },
     {
       "id": "ch_the_james_fox_files",
@@ -12900,7 +13198,7 @@ window.RDC_DATA = {
       "name_en": "The James Fox Files",
       "role_en": "Canal / Fuente",
       "bio_en": "",
-      "group_en": "Canal"
+      "group_en": "Channels"
     },
     {
       "id": "ch_psicoactivo",
@@ -12923,7 +13221,7 @@ window.RDC_DATA = {
       "name_en": "Psicoactivo Podcast",
       "role_en": "Canal / Fuente",
       "bio_en": "",
-      "group_en": "Canal",
+      "group_en": "Channels",
       "youtube": {
         "url": "https://www.youtube.com/@psicoactivopodcast",
         "desc": "Psicoactivo Podcast — Pavel, reportero que sigue a diario las últimas noticias e informaciones del fenómeno y lo paranormal.",
@@ -12951,7 +13249,7 @@ window.RDC_DATA = {
       "name_en": "Safe Aerospace Podcast",
       "role_en": "Canal / Fuente",
       "bio_en": "",
-      "group_en": "Canal",
+      "group_en": "Channels",
       "youtube": {
         "url": "https://www.youtube.com/@safeaerospace",
         "desc": "Safe Aerospace Podcast — presentado por el expiloto de F/A-18 Ryan Graves (Americans for Safe Aerospace): aviadores, pilotos y controladores sobre UAP en espacio aéreo controlado.",

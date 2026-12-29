@@ -142,8 +142,8 @@ function DetailPanel({ node, data, onSelect, onClose, onSuggest, lang }) {
             <a href={node.media} target="_blank" rel="noopener" className="media-link">
               <span className="play-i">▶</span>
               <span className="ml-body">
-                <span className="ml-cred">{node.mediaCredit || "YouTube"}</span>
-                {node.mediaCaption && <span className="ml-cap">{node.mediaCaption}</span>}
+                <span className="ml-cred">{(L && node.mediaCredit_en) || node.mediaCredit || "YouTube"}</span>
+                {node.mediaCaption && <span className="ml-cap">{(L && node.mediaCaption_en) || node.mediaCaption}</span>}
               </span>
               <span className="ml-arrow">↗</span>
             </a>
