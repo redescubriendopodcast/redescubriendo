@@ -816,11 +816,18 @@ window.I18N = {
 // ── useT hook ──────────────────────────────────────────────────────────────
 // Returns { t, lang } where t(key) looks up I18N[lang][key] with ES fallback.
 // Re-renders when the 'rdcLangChange' custom event fires.
+// Idioma inicial: manda el del enlace (?lang=), luego el guardado
+window.initialLang = function initialLang() {
+  var ok = function(l) { return l === 'es' || l === 'en'; };
+  var url = new URLSearchParams(window.location.search).get('lang');
+  if (ok(url)) return url;
+  var saved = localStorage.getItem('lang');
+  return ok(saved) ? saved : 'es';
+};
+
 window.useT = function useT() {
   const [lang, setLang] = React.useState(function() {
-    return localStorage.getItem('lang') ||
-           new URLSearchParams(window.location.search).get('lang') ||
-           'es';
+    return window.initialLang();
   });
 
   React.useEffect(function() {
@@ -842,9 +849,7 @@ window.useT = function useT() {
 };
 
 // ── _rdcLang global (read by graph.jsx canvas loop without React) ──────────
-window._rdcLang = localStorage.getItem('lang') ||
-                  new URLSearchParams(window.location.search).get('lang') ||
-                  'es';
+window._rdcLang = window.initialLang();
 
 // ── changeLang ─────────────────────────────────────────────────────────────
 window.changeLang = function changeLang(newLang) {
