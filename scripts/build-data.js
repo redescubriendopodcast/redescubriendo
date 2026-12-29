@@ -445,6 +445,18 @@ function normalize(str) {
     .trim();
 }
 
+// Fichas cuyo id de la web no coincide con su titular en el Excel
+const ID_ALIAS = {
+  yasukazu_hamada: 'yasuhiro_hamada',
+  pascagoula_misisipi: 'pascagoula_1973',
+  la_noche_oficial_de_los_ovnis_brasil: 'noche_oficial_ovnis_brasil_1986',
+  usovo_ucrania: 'usovo_1982',
+  petrozavodsk_y_el_programa_setka: 'setka_petrozavodsk_1977',
+  la_hipotesis_criptoterrestre: 'hipotesis_criptoterrestre',
+  consejo_cientifico_asesor_sobre_uap: 'consejo_cientifico_uap',
+  la_nota_de_la_odni_sobre_los_acuerdos_de_silencio: 'nota_odni_acuerdos_silencio_2026',
+};
+
 function parseHeadline(headline) {
   // "Nombre: Rol"  →  { name: "Nombre", role: "Rol" }
   // "Solo headline" → { name: "Solo headline", role: "" }
@@ -506,7 +518,7 @@ function typeForGP(row) {
 function rowToNode(row, type) {
   const { name, role } = parseHeadline(String(row.Headline).trim());
   return {
-    id: slugify(name),
+    id: ID_ALIAS[slugify(name)] || slugify(name),
     name,
     role,
     type,

@@ -15,6 +15,44 @@ const START_POINTS = {
 };
 const startPoints = (q, lang) => START_RE.test(q) ? START_POINTS[lang === "en" ? "en" : "es"] : "";
 
+// Fichas que tienen que ver con la pregunta: el chat responde con los datos
+// actuales de data.js y no con lo que el modelo recuerde de su entrenamiento.
+const plain = (x) => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const STOP = new Set(("que quien quienes cual cuales como donde cuando cuanto porque para sobre este esta esto estos estas entre desde hasta tiene tienen hizo hace dice dijo paso pasa fue era eran son una unos unas los las del con por sin mas muy todo todos algo caso casos cuentame explicame hablame resume resumen puedes sabes hay ser " +
+  "what who whom which how where when why about this that these those there from into with have has had does did was were are the and for you your can could tell explain happened case cases know more all any something " +
+  "ovni ovnis uap ufo ufos fenomeno phenomenon historia story programa program proyecto project gobierno government").split(" "));
+const words = (x) => plain(x).split(" ").filter(w => (w.length > 2 || /\d/.test(w)) && !STOP.has(w));
+
+function findCards(question, data, lang, skipId) {
+  const q = " " + plain(question) + " ";
+  const qw = [...new Set(words(question))];
+  if (!qw.length) return [];
+  const EN = lang === "en";
+  const items = data.nodes.filter(n => n.id !== skipId && n.type !== "phenomenon" && n.type !== "channel").map(n => ({
+    names: [n.name, n.name_en], text: (EN && n.bio_en) || n.bio, title: (EN && n.name_en) || n.name, year: n.year, role: (EN && n.role_en) || n.role
+  })).concat(data.threads.map(h => ({
+    names: [h.title, h.title_en], text: (EN && h.desc_en) || h.desc, title: (EN && h.title_en) || h.title, thread: true
+  })));
+  // Una palabra vale más cuanto menos se repite en el mapa
+  const bodies = items.map(it => " " + plain(it.names.join(" ") + " " + it.role + " " + it.text) + " ");
+  const weight = {};
+  qw.forEach(w => { const df = bodies.filter(b => b.includes(" " + w + " ")).length; weight[w] = df ? Math.log(1 + items.length / df) : 0; });
+  return items.map((it, i) => {
+    const nameWords = new Set(words(it.names.join(" ")));
+    let score = 0;
+    qw.forEach(w => {
+      if (nameWords.has(w)) score += weight[w] * 4;
+      else if (bodies[i].includes(" " + w + " ")) score += weight[w];
+    });
+    if (it.names.some(x => x && plain(x).length > 3 && q.includes(" " + plain(x) + " "))) score += 20;
+    return { ...it, score };
+  }).filter(it => it.score > 2.5).sort((a, b) => b.score - a.score).slice(0, 5);
+}
+const cardText = (c, max) => {
+  const x = String(c.text || "");
+  return x.length <= max ? x : x.slice(0, max).replace(/\s+\S*$/, "") + "…";
+};
+
 // Render **bold** and line breaks from model output
 const renderText = (text) => {
   return String(text || "").split('\n').reduce((acc, line, lineIdx) => {
@@ -51,12 +89,13 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
   }, [messages, thinking]);
 
   // Build dense context describing what the user is seeing
-  const buildContext = () => {
+  const buildContext = (question) => {
     const parts = [];
     if (selectedNode) {
       const node = selectedNode;
       parts.push(`El usuario tiene seleccionado el nodo "${node.name}" (${node.type}${node.role ? ", " + node.role : ""}).`);
-      if (node.bio) parts.push(`Ficha: ${node.bio.substring(0, 800)}`);
+      const bio = (lang === "en" && node.bio_en) || node.bio;
+      if (bio) parts.push(`Ficha: ${cardText({ text: bio }, 3500)}`);
       const conn = [];
       for (const e of data.edges) {
         if (e[0] === node.id) { const o = data.nodes.find(n => n.id === e[1]); if (o) conn.push(o.name); }
@@ -70,7 +109,9 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
     }
     const activeBlocs = Object.entries(filters.blocs).filter(([k,v]) => v).map(([k]) => k);
     if (activeBlocs.length) parts.push(`Canales filtrados activos: ${activeBlocs.join(", ")}.`);
-    return parts.join("\n");
+    const cards = findCards(question, data, lang, selectedNode && selectedNode.id);
+    cards.forEach((c, i) => parts.push(`Ficha de "${c.title}"${c.role ? " (" + c.role + ")" : ""}${c.year ? ", " + c.year : ""}: ${cardText(c, i < 2 ? 2800 : 900)}`));
+    return parts.join("\n\n");
   };
 
   const ask = async (q) => {
@@ -80,7 +121,7 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
     setInput("");
     setThinking(true);
     try {
-      const ctx = buildContext();
+      const ctx = buildContext(text);
       const isEN = lang === "en";
       const sys = isEN
         ? "You are Redescubriendo, the internal guide of the podcast of the same name about the UAP/UFO phenomenon. " +
@@ -92,7 +133,7 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
           "- Be concise: 2–5 sentences, direct and warm language. If the question is open-ended, offer a concrete entry point.\n" +
           "- Put between double asterisks (**Name**) ONLY proper names of specific people, cases, programs or agencies. Never generic categories such as 'witnesses' or 'pilots'.\n" +
           "- If asked something outside the corpus, say what you know briefly and suggest where to look." +
-          (ctx ? "\n\nContext you have now (use it if relevant, don't expose it):\n" + ctx : "")
+          (ctx ? "\n\nContext you have now. These cards are reviewed and up to date: if they contradict what you remember, the cards win. Keep their distinction between what is documented, what is testimony and what is interpretation, and do not add names, dates or figures that are not in them. Use them if relevant, don't mention that they exist:\n" + ctx : "")
         : "Eres Redescubriendo, la guía interna del podcast del mismo nombre sobre el fenómeno UAP/OVNI. " +
           "Hablas con la gente que está explorando el mapa. " +
           "TONO: cercano y humano, como un amigo bien informado que te explica algo apasionante. Neutral en el juicio (ni creyente ni escéptico), pero NO técnico ni periodístico-distante. " +
@@ -102,7 +143,7 @@ function ChatWidget({ data, selectedNode, filters, threadId, onMode, lang }) {
           "- Sé conciso: 2–5 frases, lenguaje directo y cálido. Si la pregunta es abierta, ofrece un punto de entrada concreto.\n" +
           "- Escribe entre dobles asteriscos (**Nombre**) SOLO nombres propios de personas, casos, programas o agencias concretos. Nunca categorías genéricas como 'testigos' o 'pilotos'.\n" +
           "- Si te preguntan algo fuera del corpus, di lo que sepas brevemente y propón por dónde tirar." +
-          (ctx ? "\n\nContexto que tienes ahora (úsalo si encaja, no lo expongas):\n" + ctx : "");
+          (ctx ? "\n\nContexto que tienes ahora. Estas fichas están revisadas y al día: si contradicen lo que recuerdas, mandan las fichas. Respeta su diferencia entre lo documentado, lo que es testimonio y lo que es interpretación, y no añadas nombres, fechas ni cifras que no estén en ellas. Úsalas si encajan, sin mencionar que existen:\n" + ctx : "");
 
       const res = await fetch("https://rdc-chat.redescubriendopodcast.workers.dev", {
         method: "POST",

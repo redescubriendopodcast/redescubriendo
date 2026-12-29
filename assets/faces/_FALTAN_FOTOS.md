@@ -3,10 +3,7 @@
 Esta carpeta (`PAGINA WEB/web/assets/faces/`) contiene las fotos de cara que
 aparecen en la cabecera de cada ficha. **Aquí mismo es donde van las imágenes.**
 
-## ✅ Estado: 70 / 70 personas con foto (completo)
-
-No falta ninguna. Este archivo se queda como guía por si en el futuro añades
-nodos nuevos en las timelines.
+## Estado: no falta ninguna foto (29-12-2026)
 
 ## Cómo añadir / reemplazar una foto
 
@@ -16,6 +13,7 @@ nodos nuevos en las timelines.
 2. Desde `PAGINA WEB/web/` ejecuta:
    ```
    node enrich-data.js
+   node apply-corrections.js
    ```
    Autodetecta cualquier archivo nombrado como un id de nodo y lo asigna a su
    ficha (no hay que editar nada más).

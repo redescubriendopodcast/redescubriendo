@@ -63,7 +63,7 @@ function DetailPanel({ node, data, onSelect, onClose, onSuggest, lang }) {
   }[type] || type);
 
   // Split bio into paragraphs
-  const bioParas = (displayBio).split(/\n\n+/).filter(s => s.trim()).slice(0, 8);
+  const bioParas = (displayBio).split(/\n\n+/).filter(s => s.trim()).slice(0, 12);
 
   const videoWord = (n) => n === 1 ? t("panel.video") : t("panel.videos");
 
@@ -177,7 +177,7 @@ function DetailPanel({ node, data, onSelect, onClose, onSuggest, lang }) {
               {node.videos.map((v, i) => (
                 <li key={i}>
                   <a href={v.u} target="_blank" rel="noopener" className="video-item">
-                    <span className="vi-num">#{v.n}</span>
+                    <span className="vi-num">{v.n ? "#" + v.n : "▶"}</span>
                     <span className="vi-body">
                       <span className="vi-title">{v.t}</span>
                       <span className="vi-meta">{v.c} {v.d ? "· " + v.d : ""}</span>

@@ -55,7 +55,7 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     nodes: [],
     edges: [],
     dust: [],
-    rotX: 0.68,
+    rotX: null,                 // se fija con el tamaño de la pantalla
     rotY: 0,
     zoom: 1.0,
     pan: { x: 0, y: 0 },
@@ -85,6 +85,7 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
       const r = containerRef.current.getBoundingClientRect();
       if (r.width > 0 && r.height > 0) st.size = { w: r.width, h: r.height };
     }
+    if (st.rotX == null) st.rotX = defaultTilt(st.size);
     const activeTypes = new Set(Object.keys(filters.types).filter(k => filters.types[k]));
     const activeBlocs = new Set(Object.keys(filters.blocs).filter(k => filters.blocs[k]).map(Number));
 
@@ -200,7 +201,8 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     if (prev && !selectedId) {
       const st = stateRef.current;
       const chatActive = st.chatMode && st.chatMode !== "closed";
-      if (!chatActive) {
+      const zoomedOnPhone = st.size.w <= 760 && st.zoom > 1.1;   // no perder el sitio al cerrar una ficha
+      if (!chatActive && !zoomedOnPhone) {
         st.panAnim = { from: { x: st.pan.x, y: st.pan.y }, to: { x: 0, y: 0 }, start: null, dur: 900 };
       }
     }
@@ -219,7 +221,7 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
       const minDim = Math.min(W, H);
       const glow = st.glow;
 
-      const isInteracting = st.drag || st.rotate || st.panDrag || st.pending;
+      const isInteracting = st.drag || st.rotate || st.panDrag || st.pending || st.touching;
       const idleMs = t - (st.lastInteraction || 0);
       const chatActive = st.chatMode && st.chatMode !== "closed";
       const shouldAutoRotate = !selectedId && !isInteracting && idleMs > 1500 && !chatActive;
@@ -481,18 +483,20 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     const cv = canvasRef.current;
     const st = stateRef.current;
 
-    const pickNode = (mx, my) => {
+    const pickNode = (mx, my, finger) => {
       const hits = st.labelHits || [];
       for (const L of hits) {
         if (mx >= L.x && mx <= L.x + L.w && my >= L.y && my <= L.y + L.h) return L.node;
       }
+      // Gana el orbe cuyo borde queda más cerca del cursor: así uno pequeño junto
+      // a uno grande se puede pulsar. En pantallas táctiles, más margen.
+      const reach = finger ? 16 : 9;
       let best = null, bestD = Infinity;
       for (const n of st.nodes) {
         const vis = n.type === "phenomenon" ? CORE_R * 1.3 * n.scale : n.rad * n.scale / st.zoom * Math.pow(st.zoom, 0.4);
-        const r = Math.max(8, vis + 4);
-        const dx = n.px - mx, dy = n.py - my;
-        const d = dx * dx + dy * dy;
-        if (d < r * r && d < bestD) { best = n; bestD = d; }
+        const dist = Math.hypot(n.px - mx, n.py - my);
+        const d = dist < vis ? dist / vis - 1 : dist - vis;      // <0 = dentro del orbe
+        if (dist < Math.max(reach, vis + 5) && d < bestD) { best = n; bestD = d; }
       }
       return best;
     };
@@ -570,12 +574,79 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
       st.zoom = clamp(st.zoom * factor, 0.5, 6);
     };
 
+    // ── Táctil: un dedo mueve la galaxia, dos dedos hacen zoom, un toque abre la ficha ──
+    let touch = null;
+    const at = (t) => { const r = cv.getBoundingClientRect(); return { x: t.clientX - r.left, y: t.clientY - r.top }; };
+    const keepInView = () => {
+      // la galaxia nunca se pierde: su centro no se aleja más que su propio radio
+      const lim = (st.maxR || 200) * st.zoom;
+      st.pan.x = clamp(st.pan.x, -lim, lim);
+      st.pan.y = clamp(st.pan.y, -lim, lim);
+    };
+    const beginTouch = (e, moved) => {
+      const T = [...e.targetTouches].slice(0, 2).map(at);
+      if (!T.length) { touch = null; return; }
+      const mid = T.length === 2 ? { x: (T[0].x + T[1].x) / 2, y: (T[0].y + T[1].y) / 2 } : T[0];
+      touch = { n: T.length, x: mid.x, y: mid.y, moved,
+        dist: T.length === 2 ? Math.max(20, Math.hypot(T[0].x - T[1].x, T[0].y - T[1].y)) : 0,
+        panX: st.pan.x, panY: st.pan.y, zoom: st.zoom };
+    };
+    const onTouchStart = (e) => {
+      e.preventDefault();                      // sin zoom de página ni ratón simulado
+      st.lastInteraction = performance.now();
+      st.panAnim = null; st.hover = null;
+      st.touching = true;
+      beginTouch(e, e.targetTouches.length > 1 || !!(touch && touch.moved));
+    };
+    const onTouchMove = (e) => {
+      e.preventDefault();
+      if (!touch) return;
+      st.lastInteraction = performance.now();
+      const T = [...e.targetTouches].slice(0, 2).map(at);
+      if (T.length !== touch.n) { beginTouch(e, true); return; }
+      if (T.length === 2) {
+        const mx = (T[0].x + T[1].x) / 2, my = (T[0].y + T[1].y) / 2;
+        const d = Math.hypot(T[0].x - T[1].x, T[0].y - T[1].y);
+        st.zoom = clamp(touch.zoom * d / touch.dist, 0.5, 6);
+        const k = st.zoom / touch.zoom, cx = st.size.w / 2, cy = st.size.h / 2;
+        // el punto que hay entre los dedos se queda entre los dedos
+        st.pan.x = mx - cx - (touch.x - cx - touch.panX) * k;
+        st.pan.y = my - cy - (touch.y - cy - touch.panY) * k;
+      } else {
+        const dx = T[0].x - touch.x, dy = T[0].y - touch.y;
+        if (!touch.moved && Math.hypot(dx, dy) < 9) return;
+        touch.moved = true;
+        st.pan.x = touch.panX + dx;
+        st.pan.y = touch.panY + dy;
+      }
+      keepInView();
+    };
+    const onTouchEnd = (e) => {
+      e.preventDefault();
+      st.lastInteraction = performance.now();
+      if (e.targetTouches.length) { beginTouch(e, true); return; }
+      const tap = e.type === "touchend" && touch && !touch.moved ? touch : null;
+      touch = null; st.touching = false;
+      if (tap) { const n = pickNode(tap.x, tap.y, true); onSelect(n ? n.id : null); }
+    };
+    const noGesture = (e) => e.preventDefault();   // Safari (iPhone)
+
+    cv.addEventListener("touchstart", onTouchStart, { passive: false });
+    cv.addEventListener("touchmove", onTouchMove, { passive: false });
+    cv.addEventListener("touchend", onTouchEnd, { passive: false });
+    cv.addEventListener("touchcancel", onTouchEnd, { passive: false });
+    cv.addEventListener("gesturestart", noGesture, { passive: false });
     cv.addEventListener("mousemove", onMove);
     cv.addEventListener("mousedown", onDown);
     window.addEventListener("mouseup", onUp);
     cv.addEventListener("mouseleave", onLeave);
     cv.addEventListener("wheel", onWheel, { passive: false });
     return () => {
+      cv.removeEventListener("touchstart", onTouchStart);
+      cv.removeEventListener("touchmove", onTouchMove);
+      cv.removeEventListener("touchend", onTouchEnd);
+      cv.removeEventListener("touchcancel", onTouchEnd);
+      cv.removeEventListener("gesturestart", noGesture);
       cv.removeEventListener("mousemove", onMove);
       cv.removeEventListener("mousedown", onDown);
       window.removeEventListener("mouseup", onUp);
@@ -590,7 +661,7 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
     window.__rdcGraph = {
       zoomBy: (f) => { st.zoom = clamp(st.zoom * f, 0.4, 6); },
       reset: () => {
-        st.zoom = 1.0; st.rotX = 0.68; st.rotY = 0;
+        st.zoom = 1.0; st.rotX = defaultTilt(st.size); st.rotY = 0;
         st.panAnim = { from: { x: st.pan.x, y: st.pan.y }, to: { x: 0, y: 0 }, start: null, dur: 600 };
       },
       getZoom: () => st.zoom / 1.0
@@ -599,7 +670,7 @@ function NetworkGraph({ data, selectedId, onSelect, filters, tweaks, focusId, ch
 
   return (
     <div ref={containerRef} style={{position:"absolute", inset:0, overflow:"hidden", background:"radial-gradient(ellipse at center, #0a1830 0%, #04080f 80%)"}}>
-      <canvas ref={canvasRef} style={{display:"block"}} />
+      <canvas ref={canvasRef} style={{display:"block", touchAction:"none"}} />
       <GalaxyLegend lang={i18n.lang} />
       <div className="graph-hint">
         {i18n.lang === "en"
@@ -703,13 +774,21 @@ function hash01(str, salt) {
   return ((h >>> 0) % 100000) / 100000;
 }
 
+// Inclinación inicial: algo más abierta que de perfil para que los nodos del
+// fondo no se tapen; en vertical (móvil) hay alto de sobra y se abre más.
+function defaultTilt(size) { return size.h > size.w * 1.25 ? 1.08 : 0.82; }
+// Distancia de la cámara: crece con la pantalla para no deformar los bordes.
+function fovOf(size) { return Math.max(800, Math.min(size.w, size.h) * 1.6); }
+
 function computeGalaxyLayout(nodes, edges, data, size) {
   const minDim = Math.min(size.w, size.h);
-  const maxR = minDim * 0.47;
-  const innerR = minDim * 0.075;          // clear space around the black hole
+  // El disco aprovecha el ancho libre: más sitio por nodo sin cambiar la forma
+  const tilt = defaultTilt(size), fov = fovOf(size), half = size.h * 0.48;
+  const maxR = Math.min(size.w * 0.47, fov * half / (fov * Math.sin(tilt) + half * Math.cos(tilt)));
+  const innerR = maxR * 0.17;             // clear space around the black hole
   const thickness = minDim * 0.018;
-  const WIND = 2.6;                       // spiral twist from core to rim (rad)
-  const ARM_WARP = 0.5;                   // how strongly density gathers on two arms
+  const GAP_PX = minDim < 560 ? 4.6 : 10;   // free space between orbs (px at zoom 1)
+  const WIND = 3.4;                       // spiral twist from core to rim (rad)
 
   const items = nodes.filter(n => n.type !== "phenomenon");
   const N = items.length;
@@ -730,12 +809,21 @@ function computeGalaxyLayout(nodes, edges, data, size) {
   const maxMass = Math.max(1, ...mass);
   const imp = mass.map(m => Math.log(1 + m) / Math.log(1 + maxMass));
 
-  // --- Target radius: rank by importance (heaviest near the core) ---
+  const radOf = i => (2.5 + 7.5 * Math.pow(imp[i], 1.15)) * clamp(minDim / 760, 0.55, 1);   // 2.5..10 px; smaller on phones
+
+  // --- Target radius: rank by importance (heaviest near the core). Each node
+  //     takes the share of the disc it needs, so no ring is overcrowded. ---
   const order = items.map((n, i) => i).sort((a, b) => imp[b] - imp[a]);
   const target = new Array(N);
-  order.forEach((i, k) => {
-    const q = (k + 0.5) / N;
-    target[i] = clamp(0.06 + 0.9 * Math.pow(q, 0.85) + 0.07 * (hash01(items[i].id, 2) - 0.5), 0.04, 1);
+  const room = i => Math.pow(radOf(i) + maxR * 0.022, 2);
+  const totalRoom = items.reduce((s, n, i) => s + room(i), 0) || 1;
+  const in2 = Math.pow(innerR / maxR, 2);
+  let used = 0;
+  order.forEach(i => {
+    const q = (used + room(i) / 2) / totalRoom;
+    used += room(i);
+    const R = Math.sqrt(in2 + (1 - in2) * q);                     // 0..1 of maxR
+    target[i] = clamp(Math.pow((R - innerR / maxR) / (1 - innerR / maxR), 1.12) + 0.05 * (hash01(items[i].id, 2) - 0.5), 0.02, 1);
   });
 
   // --- Initial angle: the node's sources (blocs), else a hash ---
@@ -784,24 +872,37 @@ function computeGalaxyLayout(nodes, edges, data, size) {
     }
   }
 
-  // --- Spiral: warp toward two arms, then twist with radius ---
+  // --- Spiral: two arms with real gaps between them ---
+  // Related nodes keep their order around the disc; the crowded side shares its
+  // angle with the empty one. Each node then joins its nearest arm: most of them
+  // fill a narrow band along it and a few stay loose between the arms.
+  const byAngle = items.map((n, i) => i).sort((a, b) => Math.atan2(Y[a], X[a]) - Math.atan2(Y[b], X[b]));
+  const even = new Array(N);
+  byAngle.forEach((i, k) => { even[i] = -Math.PI + ((k + 0.5) / N) * Math.PI * 2; });
   const byId = {};
   const placed = [];
   items.forEach((n, i) => {
     const frac = clamp(Math.hypot(X[i], Y[i]), 0, 1);
     let a = Math.atan2(Y[i], X[i]);
-    a = a - ARM_WARP * Math.sin(2 * a) / 2;
-    a += WIND * frac;
+    a += (even[i] - a) * 0.85;
+    const arm = Math.abs(a) < Math.PI / 2 ? 0 : Math.PI;
+    const u = clamp((arm ? (a > 0 ? a - Math.PI : a + Math.PI) : a) / (Math.PI / 2), -1, 1);   // -1..1 across the arm
     const R = innerR + (maxR - innerR) * frac;
+    const half = maxR * (0.13 + 0.06 * frac);                                   // half width of the arm
+    const across = half * (0.8 * u + 1.7 * Math.pow(u, 5)) * (1 + 1.6 * Math.max(0, 1 - frac / 0.22));   // soft edge; round bulge
+    const loose = hash01(n.id, 5) < 0.24;                                                        // disc stars between the arms
+    const spread = loose ? u * Math.PI / 2 * 0.95 : clamp(across / Math.max(R, innerR * 1.4), -1.3, 1.3);
+    const ang = arm + WIND * frac + spread;
     const rec = {
-      hx: Math.cos(a) * R,
-      hz: Math.sin(a) * R,
+      hx: Math.cos(ang) * R,
+      hz: Math.sin(ang) * R,
       hy: (hash01(n.id, 4) - 0.5) * thickness * (frac < 0.25 ? 2.2 : 0.8),
       frac,
       imp: imp[i],
-      rad: (2.5 + 7.5 * Math.pow(imp[i], 1.15)) * clamp(minDim / 760, 0.55, 1),   // 2.5..10 px; smaller on phones
+      rad: radOf(i),
       seed: hash01(n.id, 1)
     };
+    rec.ox = rec.hx; rec.oz = rec.hz;
     byId[n.id] = rec;
     placed.push(rec);
   });
@@ -809,32 +910,39 @@ function computeGalaxyLayout(nodes, edges, data, size) {
     byId[n.id] = { hx: 0, hy: 0, hz: 0, frac: 0, imp: 1, rad: CORE_R, seed: hash01(n.id, 1) };
   });
 
-  // --- Gentle overlap relaxation in the disc plane ---
-  for (let it = 0; it < 30; it++) {
+  // --- Overlap relaxation in the disc plane: every orb gets its own free
+  //     space so it can be clicked, while a soft pull keeps it on its arm. ---
+  const outer = maxR * 1.05;
+  const flat = 0.5 + 0.5 / Math.sin(tilt);                // the tilted disc looks shorter on screen
+  const gap = GAP_PX * flat;
+  const own = placed.map(p => gap * (0.75 + 0.5 * p.seed));       // uneven spacing, no lattice
+  const RELAX = 280, HOLD = 160;
+  for (let it = 0; it < RELAX; it++) {
     for (let i = 0; i < placed.length; i++) {
       const a = placed[i];
       for (let j = i + 1; j < placed.length; j++) {
         const b = placed[j];
         const dx = b.hx - a.hx, dz = b.hz - a.hz;
-        const minD = (a.rad + b.rad) * 1.3 + 3;
+        const minD = (a.rad + b.rad) * 1.3 * flat + (own[i] + own[j]) / 2;
         const d2 = dx * dx + dz * dz;
         if (d2 >= minD * minD) continue;
         const d = Math.sqrt(d2) || 0.01;
-        const push = (minD - d) * 0.5;
+        const push = (minD - d) * 0.45;
         const ux = dx / d, uz = dz / d;
         a.hx -= ux * push; a.hz -= uz * push;
         b.hx += ux * push; b.hz += uz * push;
       }
     }
     for (const p of placed) {
-      const R = Math.hypot(p.hx, p.hz);
+      if (it < HOLD) { p.hx += (p.ox - p.hx) * 0.03; p.hz += (p.oz - p.hz) * 0.03; }
+      const R = Math.hypot(p.hx, p.hz) || 1;
       if (R < innerR) { p.hx *= innerR / R; p.hz *= innerR / R; }
-      if (R > maxR * 1.04) { p.hx *= maxR * 1.04 / R; p.hz *= maxR * 1.04 / R; }
+      if (R > outer) { p.hx *= outer / R; p.hz *= outer / R; }
     }
   }
   placed.forEach(p => { p.frac = clamp((Math.hypot(p.hx, p.hz) - innerR) / (maxR - innerR), 0, 1); });
 
-  return { byId, maxR, innerR, donutR: innerR * 0.9, WIND, ARM_WARP, minDim };
+  return { byId, maxR, innerR, donutR: innerR * 0.9, WIND, minDim };
 }
 
 // Background dust + nebulae: purely decorative. They trace two spiral arms so
@@ -846,20 +954,20 @@ function buildDust(nodes, layout) {
   const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
   const gauss = () => { let u = 0, v = 0; while (!u) u = rnd(); while (!v) v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
   const { maxR, innerR, WIND, minDim } = layout;
-  const ARM = (f) => WIND * f;                       // same twist as the nodes
+  const ARM = (R) => WIND * (R - innerR) / (maxR - innerR);      // same twist as the nodes
   // Arm dust: concentrated along two spiral arms
   for (let i = 0; i < 2200; i++) {
     const f = Math.pow(rnd(), 0.7);
     const R = innerR * 0.8 + (maxR * 1.1 - innerR * 0.8) * f;
     const arm = rnd() < 0.5 ? 0 : Math.PI;
-    const a = arm + ARM(f) + gauss() * (0.16 + 0.12 * f);
+    const a = arm + ARM(R) + gauss() * maxR * 0.1 / Math.max(R, innerR);
     const bright = rnd();
     dust.push({ x: Math.cos(a) * R, y: gauss() * minDim * 0.006 * (1 - f * 0.5), z: Math.sin(a) * R,
       s: 0.8 + bright * 0.9, a: 0.16 + bright * 0.34 * (1 - f * 0.35),
       c: bright > 0.93 ? "#ffffff" : (rnd() < 0.18 ? "#f3e6d2" : "#bfdaf5") });
   }
   // Diffuse disc between the arms
-  for (let i = 0; i < 650; i++) {
+  for (let i = 0; i < 1500; i++) {
     const f = Math.pow(rnd(), 0.8);
     const R = innerR * 0.6 + (maxR * 1.05 - innerR * 0.6) * f;
     const a = rnd() * Math.PI * 2;
@@ -879,7 +987,7 @@ function buildDust(nodes, layout) {
     const f = 0.15 + 0.85 * rnd();
     const R = innerR + (maxR - innerR) * f;
     const arm = i % 2 ? 0 : Math.PI;
-    const a = arm + ARM(f) + gauss() * 0.12;
+    const a = arm + ARM(R) + gauss() * 0.1;
     neb.push({ x: Math.cos(a) * R, z: Math.sin(a) * R, r: minDim * (0.045 + 0.06 * rnd()),
       a: 0.14 + 0.12 * rnd(), c: NEB_COL[i % NEB_COL.length] });
   }
@@ -897,7 +1005,7 @@ function drawGalaxyBody(ctx, st, introP) {
   const minDim = Math.min(st.size.w, st.size.h);
   const fade = (1 - st.convergence) * Math.min(1, introP * 1.2);
   const center = projectPoint(0, 0, 0, st);
-  const tilt = Math.max(0.12, Math.abs(Math.cos(st.rotX)));
+  const tilt = Math.max(0.12, Math.abs(Math.sin(st.rotX)));
 
   ctx.save();
   ctx.translate(center.px, center.py);
@@ -1082,7 +1190,7 @@ function drawReticle(ctx, x, y, R, color, t) {
 // The phenomenon is tied to everything: when it is selected, gravity waves
 // ripple out through the disc and light flows in from every body.
 function drawCoreBond(ctx, st, core, t, fade) {
-  const tilt = Math.max(0.12, Math.abs(Math.cos(st.rotX)));
+  const tilt = Math.max(0.12, Math.abs(Math.sin(st.rotX)));
   const maxR = (st.maxR || 300) * core.scale * 1.05;
   const inner = (st.innerR || 40) * core.scale;
   // Gravity waves (rings in the galaxy plane)
@@ -1260,7 +1368,7 @@ function drawBlackHole(ctx, n, isFocus, t, st, pass) {
   const px = n.px, py = n.py;
   const pz = projectPoint(0, 0, 40, st), mz = projectPoint(0, 0, -40, st);
   const far = pz.depth > mz.depth ? pz : mz;
-  const tilt = clamp(Math.abs(Math.cos(st.rotX)), 0.06, 1);
+  const tilt = clamp(Math.abs(Math.sin(st.rotX)), 0.06, 1);
   const farUp = far.py < py;
   const R0 = r * 1.45, R1 = r * 3.2;
   const fade = 1 - st.convergence * 0.6;
@@ -1343,7 +1451,7 @@ function projectPoint(x, y, z, st) {
   const y1 = y;
   const y2 = y1 * cosX - z1 * sinX;
   const z2 = y1 * sinX + z1 * cosX;
-  const fov = 800;
+  const fov = fovOf(st.size);
   const depth = fov + z2;
   const scale = (fov / depth) * st.zoom;
   return {
@@ -1355,7 +1463,7 @@ function projectPoint(x, y, z, st) {
 }
 
 function unprojectScreen(screenX, screenY, depth, st) {
-  const fov = 800;
+  const fov = fovOf(st.size);
   const persp = fov / (fov + depth);
   const scale = persp * st.zoom;
   const x1 = (screenX - st.size.w / 2) / scale;
